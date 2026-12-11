@@ -1,0 +1,821 @@
+/*
+ * Alcorta Shopping · piezas del UI kit (Tailwind v4) · R5, 09/12/2026
+ *
+ * R5 compacta las secciones: H1 96, H2 48, H3 28, 96 px entre secciones en desktop.
+ * Las notas abiertas mantienen la escala editorial (.t-h2-editorial, .seccion-editorial).
+ *
+ *   Tipografía   .t-display .t-h1 .t-h2 … (ya son responsivas)
+ *   Grilla       .contenedor .grilla .seccion .sec-cabecera .sec-accion
+ *   Rampa        rampa-arriba | rampa-abajo + rampa-xs|sm|md|lg   (aceptan md:, xl:…)
+ *   Tags         .tag + .tag-hero | .tag-seccion | .tag-card, .tag-contorno, .resaltado
+ *   Botones      .btn + tamaño (.btn-lg .btn-xl .btn-col .btn-sm) + variante
+ *   Chips, campos, links, listas, desplegable, foco y movimiento reducido
+ *   R5           .hero .header .menu-compacto .sabana .menu-mobile .local-card
+ *                .promo-detalle .promo-mini .newsletter .mapa .servicios .sello
+ */
+
+/* ═════════════════════════ RAMPA ═════════════════════════
+ * El corte diagonal del isotipo sobre fotos y videos. Es un RECORTE: la
+ * imagen termina en diagonal y se ve el fondo de la página.
+ * La diagonal SIEMPRE sube de izquierda a derecha:
+ *   rampa-arriba → el borde superior baja hacia la izquierda (se corta la esquina superior izquierda)
+ *   rampa-abajo  → el borde inferior sube hacia la derecha (se corta la esquina inferior derecha)
+ * El desnivel es fijo en px (no en %), así la diagonal se ve igual aunque
+ * la caja cambie de alto entre breakpoints.
+ * Uso: class="rampa-arriba rampa-md xl:rampa-lg"
+ */
+@utility rampa-arriba {
+  clip-path: polygon(0 var(--rampa, 48px), 100% 0, 100% 100%, 0 100%);
+}
+@utility rampa-abajo {
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - var(--rampa, 48px)), 0 100%);
+}
+@utility rampa-no {
+  clip-path: none;
+}
+@utility rampa-* {
+  --rampa: --value(--rampa-*);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-padding-top: 64px; /* que los anclas (#legales, #promos) no queden bajo el header */
+    @variant xl { scroll-padding-top: 88px; }
+  }
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-negro);
+    background-color: var(--color-blanco);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1, h2, h3 { overflow-wrap: break-word; }
+  img, video, iframe { display: block; max-width: 100%; }
+
+  /* Foco de teclado: contorno negro de 2 px a 4 px. Se ve sobre blanco, crudo,
+     rosa y plateado. Sobre negro o sobre foto pasa a blanco (.sobre-oscuro). */
+  :focus-visible { outline: 2px solid var(--color-negro); outline-offset: 4px; }
+  .sobre-oscuro :focus-visible,
+  .sobre-oscuro:focus-visible { outline-color: var(--color-blanco); }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer components {
+  /* ═════════════════════════ TIPOGRAFÍA ═════════════════════════
+   * Poppins en todo. Mobile → md → lg → xl. Valores: tamaño / interlineado. */
+
+  /* «Alcorta» del hero, en blanco sobre el video: 96/88 · 128/112 · 160/136 */
+  .t-display {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 96px; line-height: 88px;
+    @variant md { font-size: 128px; line-height: 112px; }
+    @variant xl { font-size: 160px; line-height: 136px; }
+  }
+  /* H1 de página interna (Marcas, Novedades, Gastronomía…): 48/52 · 64/64 · 80/80 · 96/96 */
+  .t-h1 {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 48px; line-height: 52px;
+    @variant md { font-size: 64px; line-height: 64px; }
+    @variant lg { font-size: 80px; line-height: 80px; }
+    @variant xl { font-size: 96px; line-height: 96px; }
+  }
+  /* H1 de nota: 36/40 · 48/56 · 56/64 · 64/72 */
+  .t-h1-nota {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 36px; line-height: 40px;
+    @variant md { font-size: 48px; line-height: 56px; }
+    @variant lg { font-size: 56px; line-height: 64px; }
+    @variant xl { font-size: 64px; line-height: 72px; }
+  }
+  /* H2 de sección (compacto, R5): 32/40 · 40/48 · 48/56 */
+  .t-h2 {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 32px; line-height: 40px;
+    @variant md { font-size: 40px; line-height: 48px; }
+    @variant xl { font-size: 48px; line-height: 56px; }
+  }
+  /* H2 editorial (notas abiertas): 40/48 · 48/56 · 64/72 */
+  .t-h2-editorial {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 40px; line-height: 48px;
+    @variant md { font-size: 48px; line-height: 56px; }
+    @variant lg { font-size: 64px; line-height: 72px; }
+  }
+  /* Título de detalle de promo: 36/44 · 48/56 · 56/64 */
+  .t-h1-promo {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 36px; line-height: 44px;
+    @variant md { font-size: 48px; line-height: 56px; }
+    @variant xl { font-size: 56px; line-height: 64px; }
+  }
+  /* H3 (compacto, R5): card, servicio · 22/28 · 28/36 */
+  .t-h3 {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-subtitulo);
+    font-size: 22px; line-height: 28px;
+    @variant xl { font-size: 28px; line-height: 36px; }
+  }
+  /* H3 editorial (notas, desplegable de legales) · 24/32 · 32/40 */
+  .t-h3-editorial {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-subtitulo);
+    font-size: 24px; line-height: 32px;
+    @variant lg { font-size: 32px; line-height: 40px; }
+  }
+  /* Título en listas de notas, marcas y prensa · 20/28 · 24/32 */
+  .t-lista {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-subtitulo);
+    font-size: 20px; line-height: 28px;
+    @variant md { font-size: 24px; line-height: 32px; }
+  }
+  /* Pilares de Sobre nosotros · 28/36 · 40/48 */
+  .t-pilar {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-subtitulo);
+    font-size: 28px; line-height: 36px;
+    @variant lg { font-size: 40px; line-height: 48px; }
+  }
+  /* Párrafo grande de Sobre nosotros · 24/34 · 32/44 · 36/48 */
+  .t-statement {
+    margin: 0; font-weight: 300; letter-spacing: -0.01em;
+    font-size: 24px; line-height: 34px;
+    @variant md { font-size: 32px; line-height: 44px; }
+    @variant lg { font-size: 36px; line-height: 48px; letter-spacing: var(--tracking-subtitulo); }
+  }
+  /* Cita destacada · 24/32 · 36/48 */
+  .t-cita {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-subtitulo);
+    font-size: 24px; line-height: 32px;
+    @variant lg { font-size: 36px; line-height: 48px; }
+  }
+  /* Cierre «No es un paseo, es un destino.» · 40/52 · 56/72 · 72/88 */
+  .t-cierre {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 40px; line-height: 52px;
+    @variant md { font-size: 56px; line-height: 72px; }
+    @variant lg { font-size: 72px; line-height: 88px; }
+  }
+  /* Título del bloque ¡appa! (rosa, R5) «Cada visita suma.» · 40/44 · 56/56 · 64/64 */
+  .t-appa {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-titulo);
+    font-size: 40px; line-height: 44px;
+    @variant md { font-size: 56px; line-height: 56px; }
+    @variant xl { font-size: 64px; line-height: 64px; }
+  }
+  /* Texto blanco sobre foto («La temporada empieza acá.») · 32/40 · 56/64 */
+  .t-claim {
+    margin: 0; font-weight: 300; letter-spacing: var(--tracking-subtitulo); color: var(--color-blanco);
+    font-size: 32px; line-height: 40px;
+    @variant lg { font-size: 56px; line-height: 64px; }
+  }
+  /* Título en mayúsculas sobre la nota destacada · Medium 32/40 · 56/64 */
+  .t-caption {
+    margin: 0; font-weight: 500; text-transform: uppercase; letter-spacing: -0.01em; color: var(--color-blanco);
+    font-size: 32px; line-height: 40px;
+    @variant lg { font-size: 56px; line-height: 64px; }
+  }
+  /* Bajada de sección (compacta, R5) · 16/24 · 18/28, máx. 640 */
+  .t-bajada {
+    margin: 0; color: var(--color-tinta); max-width: 640px;
+    font-size: 16px; line-height: 24px;
+    @variant xl { font-size: 18px; line-height: 28px; }
+  }
+  /* Bajada del hero, blanca sobre el video · oculta en mobile · 18/28 · 22/32, máx. 520 */
+  .t-bajada-hero {
+    display: none; margin: 0; max-width: 520px; color: var(--color-blanco);
+    text-shadow: 0 1px 2px rgb(0 0 0 / 0.35), 0 2px 16px rgb(0 0 0 / 0.45);
+    @variant md { display: block; font-size: 18px; line-height: 28px; }
+    @variant xl { font-size: 22px; line-height: 32px; }
+  }
+  /* Bajada de nota (primer párrafo) · 18/28 · 22/36 */
+  .t-bajada-nota {
+    margin: 0; color: var(--color-negro);
+    font-size: 18px; line-height: 28px;
+    @variant lg { font-size: 22px; line-height: 36px; }
+  }
+  /* Cuerpo de nota · 16/28 · 18/32 */
+  .t-nota {
+    margin: 0; color: var(--color-tinta);
+    font-size: 16px; line-height: 28px;
+    @variant lg { font-size: 18px; line-height: 32px; }
+  }
+  /* Texto general · 16/24 */
+  .t-texto { margin: 0; color: var(--color-tinta); font-size: 16px; line-height: 24px; }
+  /* Datos · 16/24 · 18/28 (recuadro de nota) */
+  .t-dato {
+    margin: 0; font-size: 16px; line-height: 24px;
+    @variant lg { font-size: 18px; line-height: 28px; }
+  }
+  /* Datos grandes · 18/28 · 20/32 (Cómo llegar, Contacto) */
+  .t-dato-lg {
+    margin: 0; font-size: 18px; line-height: 28px;
+    @variant lg { font-size: 20px; line-height: 32px; }
+  }
+  /* Metadatos, ruta, fecha, pie de foto · 14/24 gris */
+  .t-meta { margin: 0; color: var(--color-tinta-secundaria); font-size: 14px; line-height: 24px; }
+  /* Eyebrow · Medium 12/16, mayúsculas, +0,14 em */
+  .t-eyebrow {
+    margin: 0; font-weight: 500; text-transform: uppercase; letter-spacing: var(--tracking-eyebrow);
+    color: var(--color-tinta-secundaria); font-size: 12px; line-height: 16px;
+  }
+  /* Legales · 12/20 · 13/22. Títulos de cada parte en <b> semibold negro */
+  .t-legal {
+    margin: 0; color: var(--color-tinta); font-size: 12px; line-height: 20px;
+    @variant lg { font-size: 13px; line-height: 22px; }
+    & b, & strong { font-weight: 600; color: var(--color-negro); }
+  }
+  /* Logotipo en texto del header · Medium 18/24 · 20/24 */
+  .t-logo {
+    font-weight: 500; letter-spacing: var(--tracking-subtitulo); text-decoration: none;
+    font-size: 18px; line-height: 24px;
+    @variant xl { font-size: 20px; }
+  }
+  /* Sobre rosa o plateado el gris #6B6B6B no da contraste (3,1:1): se pasa a tinta */
+  :is(.sobre-rosa, .sobre-plata) :is(.t-eyebrow, .t-meta) { color: var(--color-tinta); }
+
+  /* ═════════════════════════ GRILLA ═════════════════════════
+   * Mobile 4 col (margen 16, medianil 16) · md 8 col (32/16) · lg 12 col (32/24)
+   * · xl 12 col (48/24). Desde 1440 el contenedor queda centrado y no crece;
+   * los fondos de color de sección sí van a todo el ancho de la ventana. */
+  .contenedor {
+    width: 100%; max-width: var(--container-sitio); margin-inline: auto; padding-inline: 16px;
+    @variant md { padding-inline: 32px; }
+    @variant xl { padding-inline: 48px; }
+  }
+  .grilla {
+    display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 16px;
+    @variant md { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+    @variant lg { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; }
+  }
+  /* Separación entre secciones (compacta, R5): 64 · 96 */
+  .seccion {
+    margin-bottom: 64px;
+    @variant xl { margin-bottom: 96px; }
+  }
+  /* En notas abiertas: 80 · 128 */
+  .seccion-editorial {
+    margin-bottom: 80px;
+    @variant xl { margin-bottom: 128px; }
+  }
+  /* Encabezado de sección (R5): H2 → 8 · 12 → bajada (debajo, nunca al costado) → 24 · 32 → contenido.
+     Las secciones de la Home ya no llevan eyebrow; si lo llevan: eyebrow → 8 → H2. */
+  .sec-cabecera {
+    display: flex; flex-direction: column; margin-bottom: 24px;
+    & > .t-eyebrow { margin-bottom: 8px; }
+    & > .t-bajada { margin-top: 8px; }
+    @variant xl { margin-bottom: 32px; & > .t-bajada { margin-top: 12px; } }
+  }
+  /* Variante con algo a la derecha (contador de Marcas, flechas de #MuyAlcorta) */
+  .sec-cabecera-fila {
+    @variant md { flex-direction: row; justify-content: space-between; align-items: flex-end; gap: 24px; }
+  }
+  /* Acción al final de la sección, a la izquierda: 32 · 48 */
+  .sec-accion {
+    margin-top: 32px; align-self: flex-start;
+    @variant xl { margin-top: 48px; }
+  }
+  /* Bloque de color a todo el ancho (newsletter rosa, ¡appa! rosa, promos en crudo): 40 · 56 · 64 */
+  .bloque-color {
+    padding-block: 40px;
+    @variant md { padding-block: 56px; }
+    @variant xl { padding-block: 64px; }
+  }
+  .fondo-plata {
+    background-image: linear-gradient(120deg, var(--color-plata-1) 0%, var(--color-plata-2) 38%, var(--color-plata-3) 62%, var(--color-plata-4) 100%);
+  }
+  /* Degradé para que el texto blanco se lea sobre foto o video · 240 · 320 de alto */
+  .velo-foto {
+    position: absolute; inset-inline: 0; bottom: 0; height: 240px; pointer-events: none;
+    background-image: linear-gradient(180deg, rgb(0 0 0 / 0) 0%, rgb(0 0 0 / 0.6) 100%);
+    @variant lg { height: 320px; }
+  }
+  /* Caja de medios: alto fijo por breakpoint + object-fit: cover con el punto focal del CMS */
+  .media {
+    position: relative; overflow: hidden; background-color: var(--color-crudo-placeholder);
+    & > img, & > video, & > picture > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  }
+  /* Foto provisoria: si falta la imagen, nunca un cuadro vacío */
+  .media-provisoria {
+    display: flex; flex-direction: column; justify-content: space-between; padding: 16px;
+    background-color: var(--color-crudo-placeholder); color: #4D4D4D; font-size: 14px; line-height: 24px;
+  }
+
+  /* ═════════════════════════ TAGS ═════════════════════════
+   * Bloque rosa con corte diagonal a la izquierda. Nunca rotado.
+   * El corte mide 1/3 del alto: el ángulo es el mismo en todos los tamaños.
+   * Texto en una línea, máximo 28 caracteres (límite del CMS). */
+  .tag {
+    display: inline-flex; align-items: center; flex-shrink: 0; max-width: 100%;
+    white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+    background-color: var(--color-rosa); color: var(--color-negro); font-weight: 500;
+    clip-path: polygon(var(--corte) 0, 100% 0, 100% 100%, 0 100%);
+    --corte: 11px; height: 32px; padding: 0 14px 0 22px; font-size: 14px; line-height: 24px;
+    @variant xl { --corte: 14px; height: 40px; padding: 0 20px 0 28px; font-size: 16px; }
+  }
+  /* Hero «Shopping», grande sobre el video: 72 · 96 */
+  .tag-hero {
+    --corte: 24px; height: 72px; padding: 0 28px 0 48px; font-size: 44px; line-height: 48px; letter-spacing: var(--tracking-titulo);
+    @variant md { --corte: 32px; height: 96px; padding: 0 48px 0 72px; font-size: 68px; line-height: 76px; }
+  }
+  /* Sobre rosa (bloque ¡appa!): el tag va en blanco */
+  .tag-blanco { background-color: var(--color-blanco); }
+  /* Tag de bloque (¡appa!): 56 · 80 */
+  .tag-seccion {
+    --corte: 16px; height: 56px; padding: 0 24px 0 40px; font-size: 24px; line-height: 32px; letter-spacing: var(--tracking-subtitulo);
+    @variant lg { --corte: 24px; height: 80px; padding: 0 32px 0 48px; font-size: 40px; line-height: 48px; }
+  }
+  /* Tag de card (compacto, R5): 32 · 40, las medidas de .tag. Se deja el nombre por compatibilidad. */
+  .tag-card { }
+  /* Tag de nota abierta y de detalle de promo: 40 · 48 */
+  .tag-nota {
+    --corte: 13px; height: 40px; padding: 0 16px 0 24px; font-size: 16px; line-height: 24px;
+    @variant md { --corte: 16px; height: 48px; padding: 0 24px 0 32px; font-size: 18px; }
+  }
+  /* Sin rosa (ej. «Nuevo local»): blanco, borde negro, sin corte */
+  .tag-contorno {
+    background-color: var(--color-blanco); clip-path: none; box-shadow: inset 0 0 0 1px var(--color-negro);
+    padding-left: 24px;
+  }
+  /* Resaltado tipo marcador dentro de un título («es un destino.») */
+  .resaltado {
+    font-weight: 500; background-color: var(--color-rosa); padding-inline: 8px;
+    -webkit-box-decoration-break: clone; box-decoration-break: clone;
+    @variant lg { padding-inline: 12px; }
+  }
+
+  /* ═════════════════════════ BOTONES ═════════════════════════
+   * Radio 0. Solo los grandes llevan flecha (Carbon arrow--up-right, 20 px).
+   * Estados: normal · hover · presionado · foco · deshabilitado · cargando. */
+  .btn {
+    position: relative; display: inline-flex; align-items: center; justify-content: space-between; gap: 16px;
+    box-sizing: border-box; border: 1px solid transparent; font-weight: 500; text-decoration: none;
+    cursor: pointer; white-space: nowrap;
+    transition: background-color 150ms var(--ease-alcorta), color 150ms var(--ease-alcorta),
+      border-color 150ms var(--ease-alcorta), box-shadow 150ms var(--ease-alcorta);
+    & .btn-flecha { width: 20px; height: 20px; flex-shrink: 0; transition: transform 150ms var(--ease-alcorta); }
+    &:hover .btn-flecha { transform: translate(2px, -2px); }
+    &:disabled, &[aria-disabled="true"] { cursor: not-allowed; pointer-events: none; }
+    &[aria-busy="true"] { cursor: progress; }
+  }
+  /* Tamaños */
+  .btn-lg {
+    height: 52px; padding-inline: 20px; font-size: 16px; line-height: 24px;
+    @variant md { height: 56px; padding-inline: 24px; }
+  }
+  .btn-xl {
+    height: 56px; padding-inline: 24px; font-size: 16px; line-height: 24px;
+    @variant md { height: 64px; padding-inline: 32px; font-size: 18px; min-width: 320px; }
+  }
+  .btn-col {
+    display: flex; width: 100%; height: 56px; padding-inline: 24px; font-size: 16px; line-height: 24px;
+    @variant lg { height: 72px; padding-inline: 32px; font-size: 18px; }
+  }
+  .btn-sm {
+    height: 40px; padding-inline: 16px; font-size: 14px; line-height: 24px; gap: 8px;
+    &::after { content: ""; position: absolute; inset: -4px 0; } /* área táctil de 48 */
+  }
+  /* En mobile los botones grandes ocupan las 4 columnas */
+  .btn-ancho-m {
+    width: 100%;
+    @variant md { width: auto; }
+  }
+
+  /* Variantes */
+  .btn-principal {
+    background-color: var(--color-negro); color: var(--color-blanco);
+    &:hover { background-color: var(--color-tinta-hover); }
+    &:active { background-color: var(--color-negro); box-shadow: inset 0 -4px 0 var(--color-rosa); }
+    &:disabled, &[aria-disabled="true"] { background-color: var(--color-linea); color: var(--color-tinta-deshabilitada); }
+  }
+  .btn-destacado { /* rosa · máximo uno por sección */
+    background-color: var(--color-rosa); color: var(--color-negro);
+    &:hover { background-color: var(--color-rosa-hover); }
+    &:active { background-color: var(--color-rosa); box-shadow: inset 0 -4px 0 var(--color-negro); }
+    &:disabled, &[aria-disabled="true"] { background-color: var(--color-linea); color: var(--color-tinta-deshabilitada); }
+  }
+  .btn-contorno {
+    background-color: var(--color-blanco); color: var(--color-negro); border-color: var(--color-negro);
+    &:hover { background-color: var(--color-crudo); }
+    &:active { background-color: var(--color-crudo-presionado); }
+    &:disabled, &[aria-disabled="true"] { background-color: var(--color-blanco); color: var(--color-tinta-deshabilitada); border-color: var(--color-linea-deshabilitada); }
+  }
+  .btn-contorno-transparente { /* sobre plateado o rosa */
+    background-color: transparent; color: var(--color-negro); border-color: var(--color-negro);
+    &:hover { background-color: rgb(0 0 0 / 0.06); }
+    &:active { background-color: rgb(0 0 0 / 0.12); }
+  }
+  .btn-invertido { /* sobre negro o foto */
+    background-color: var(--color-blanco); color: var(--color-negro);
+    &:hover { background-color: var(--color-crudo); }
+    &:active { box-shadow: inset 0 -4px 0 var(--color-rosa); }
+  }
+  /* Cuadrado de ícono 48 × 48 (carrusel, compartir, pausa). Nunca circular. */
+  .btn-icono {
+    display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+    width: 48px; height: 48px; box-sizing: border-box; border: 1px solid var(--color-negro);
+    background-color: var(--color-blanco); color: var(--color-negro); cursor: pointer;
+    transition: background-color 150ms var(--ease-alcorta);
+    & svg { width: 20px; height: 20px; }
+    &:hover { background-color: var(--color-crudo); }
+    &:active { background-color: var(--color-crudo-presionado); }
+    &:disabled { color: var(--color-tinta-deshabilitada); border-color: var(--color-linea-deshabilitada); cursor: not-allowed; }
+  }
+  /* Ícono de cabecera (Instagram, buscar, menú): 48 × 48 sin borde, ícono 24 */
+  .btn-icono-plano {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 48px; height: 48px; border: 0; background: transparent; color: inherit; cursor: pointer;
+    & svg { width: 24px; height: 24px; }
+  }
+  /* Cargando: mismo ancho; la flecha pasa a este círculo que gira */
+  .spinner {
+    width: 20px; height: 20px; flex-shrink: 0; border-radius: 9999px;
+    border: 2px solid currentColor; border-right-color: transparent; animation: var(--animate-giro);
+  }
+
+  /* ═════════════════════ LINKS Y NAVEGACIÓN ═════════════════════ */
+  /* Link subrayado: SOLO en Servicios */
+  .link-subrayado {
+    font-size: 14px; line-height: 24px; font-weight: 500; color: var(--color-negro);
+    text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px;
+    @variant md { font-size: 16px; }
+    &:hover { text-decoration-thickness: 2px; }
+  }
+  /* Ítem del menú: 48 de alto, flecha Carbon chevron--down de 12 px al 60 %.
+     Hover, abierto y activo: línea rosa de 2 px abajo; activo en Medium. */
+  .nav-link {
+    display: inline-flex; align-items: center; gap: 6px; height: 48px; font-size: 16px; line-height: 24px;
+    color: inherit; text-decoration: none; white-space: nowrap;
+    box-shadow: inset 0 -2px 0 transparent; transition: box-shadow 200ms var(--ease-alcorta);
+    & svg { width: 12px; height: 12px; opacity: 0.6; transition: transform 200ms var(--ease-alcorta); }
+    &:hover, &[aria-expanded="true"] { box-shadow: inset 0 -2px 0 var(--color-rosa); }
+    &[aria-expanded="true"] svg { transform: rotate(180deg); }
+    &[aria-current="page"] { font-weight: 500; box-shadow: inset 0 -2px 0 var(--color-rosa); }
+  }
+  /* Ruta (breadcrumb) */
+  .ruta {
+    display: flex; flex-wrap: wrap; gap: 8px; font-size: 14px; line-height: 24px; color: var(--color-tinta-secundaria);
+    & a { color: var(--color-tinta-secundaria); }
+    & [aria-current="page"] { color: var(--color-negro); }
+  }
+
+  /* ═════════════════════ CHIPS Y BARRA DE FILTRO ═════════════════════
+   * Un solo chip para todos los filtros (Home, Novedades, Gastronomía, Directorio, plano). */
+  .chip {
+    display: inline-flex; align-items: center; flex-shrink: 0; height: 40px; padding-inline: 14px;
+    box-sizing: border-box; border: 1px solid var(--color-negro); background-color: var(--color-blanco); color: var(--color-negro);
+    font-size: 14px; line-height: 24px; white-space: nowrap; cursor: pointer;
+    transition: background-color 150ms var(--ease-alcorta), color 150ms var(--ease-alcorta);
+    @variant md { height: 48px; padding-inline: 16px; font-size: 16px; }
+    &:hover { background-color: var(--color-crudo); }
+    &:active { background-color: var(--color-crudo-presionado); }
+    &[aria-selected="true"], &[aria-pressed="true"], &.is-activo {
+      background-color: var(--color-negro); color: var(--color-blanco); font-weight: 500;
+    }
+    &:disabled { color: var(--color-tinta-deshabilitada); border-color: var(--color-linea-deshabilitada); background-color: var(--color-blanco); cursor: not-allowed; }
+  }
+  /* Barra con filetes grises arriba y abajo. En mobile se desliza de costado. */
+  .barra-filtro {
+    display: flex; gap: 8px; padding-block: 12px; overflow-x: auto;
+    border-top: 1px solid var(--color-linea); border-bottom: 1px solid var(--color-linea);
+    scrollbar-width: none; scroll-snap-type: x proximity;
+    &::-webkit-scrollbar { display: none; }
+    & > * { scroll-snap-align: start; }
+    @variant md { padding-block: 16px; flex-wrap: wrap; overflow-x: visible; }
+  }
+  /* Fija al hacer scroll (Novedades), debajo del header */
+  .barra-filtro-fija {
+    position: sticky; top: var(--spacing-header); z-index: 30; background-color: var(--color-blanco);
+  }
+
+  /* ═════════════════════════ CAMPOS ═════════════════════════
+   * Campo de línea: sin caja, solo filete inferior negro de 1 px. */
+  .campo-grupo { display: flex; flex-direction: column; gap: 8px; }
+  .campo-etiqueta {
+    font-weight: 500; text-transform: uppercase; letter-spacing: var(--tracking-eyebrow);
+    font-size: 12px; line-height: 16px; color: var(--color-negro);
+  }
+  .campo {
+    width: 100%; min-width: 0; height: 48px; box-sizing: border-box; padding: 0;
+    border: 0; border-bottom: 1px solid var(--color-negro); background: transparent;
+    font-family: inherit; font-size: 16px; line-height: 24px; color: var(--color-negro);
+    transition: box-shadow 150ms var(--ease-alcorta), border-color 150ms var(--ease-alcorta);
+    &::placeholder { color: var(--color-tinta-secundaria); opacity: 1; }
+    &:hover { border-bottom-color: var(--color-tinta-hover); }
+    /* Foco: filete de 2 px (1 de borde + 1 de sombra), sin outline para no tapar el texto */
+    &:focus, &:focus-visible { outline: none; box-shadow: inset 0 -1px 0 var(--color-negro); }
+    &[aria-invalid="true"] { border-bottom-color: var(--color-error); box-shadow: inset 0 -1px 0 var(--color-error); }
+    &:disabled { color: var(--color-tinta-deshabilitada); border-bottom-color: var(--color-linea-deshabilitada); cursor: not-allowed; }
+  }
+  .campo-lg { @variant md { height: 56px; } }
+  .campo-area { height: auto; min-height: 144px; padding-block: 12px; resize: vertical; }
+  .campo-ayuda { font-size: 12px; line-height: 16px; color: var(--color-tinta); }
+  .campo-error {
+    display: flex; align-items: center; gap: 8px; font-size: 14px; line-height: 24px; color: var(--color-error);
+    & svg { width: 16px; height: 16px; flex-shrink: 0; }
+  }
+  /* Sobre rosa el rojo no contrasta: el error va en negro, con el ícono */
+  .sobre-rosa .campo[aria-invalid="true"] { border-bottom-color: var(--color-negro); box-shadow: inset 0 -1px 0 var(--color-negro); }
+  .sobre-rosa .campo-error { color: var(--color-negro); }
+
+  /* ═════════════════════════ LISTAS Y DATOS ═════════════════════════ */
+  /* Fila de dato: eyebrow + valor, filete gris abajo */
+  .dato { display: flex; flex-direction: column; gap: 8px; padding-block: 16px; border-bottom: 1px solid var(--color-linea); }
+  /* Recuadro de datos (columna lateral de la nota) */
+  .recuadro {
+    display: flex; flex-direction: column; background-color: var(--color-crudo); padding: 24px 16px;
+    @variant lg { padding: 32px; }
+  }
+  /* Cita destacada: barra rosa de 4 px a la izquierda */
+  .cita {
+    margin: 8px 0; padding-left: 20px; border-left: 4px solid var(--color-rosa);
+    @variant lg { margin: 16px 0; padding-left: 32px; }
+  }
+  /* Desplegable (legales): línea negra arriba y abajo */
+  .desplegable { border-top: 1px solid var(--color-negro); border-bottom: 1px solid var(--color-negro); }
+  .desplegable-boton {
+    display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 16px;
+    min-height: 88px; padding-block: 16px; background: transparent; border: 0; text-align: left;
+    cursor: pointer; color: var(--color-negro);
+    @variant lg { min-height: 96px; }
+  }
+  /* Cuadrado de 48: rosa con «+» cerrado, negro con «–» abierto */
+  .desplegable-icono {
+    display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex-shrink: 0;
+    background-color: var(--color-rosa); color: var(--color-negro);
+    transition: background-color 240ms var(--ease-alcorta);
+    [aria-expanded="true"] & { background-color: var(--color-negro); color: var(--color-blanco); }
+  }
+  .desplegable-panel {
+    padding-block: 24px; border-top: 1px solid var(--color-linea);
+    @variant lg { padding-block: 32px; }
+  }
+
+  /* ═══════════════════════ R5 · HERO A PANTALLA COMPLETA ═══════════════════════
+   * Video como cover, a todo el ancho y alto de la pantalla, con el header encima.
+   * Alto: 100svh, mínimo 600 (mobile) · 640 (desktop), máximo 960.
+   * Dos velos: uno arriba (para el header) y otro a la izquierda (para el texto).
+   * Sin rampa. */
+  .hero {
+    position: relative; overflow: hidden; background-color: var(--color-negro);
+    height: 100svh; min-height: 600px; max-height: 960px;
+    @variant xl { min-height: 640px; }
+    & > video, & > picture, & > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  }
+  .hero-velo {
+    position: absolute; inset: 0; pointer-events: none;
+    background-image: linear-gradient(180deg, rgb(0 0 0 / 0.6) 0%, rgb(0 0 0 / 0.2) 18%, rgb(0 0 0 / 0.15) 50%, rgb(0 0 0 / 0.15) 85%, rgb(0 0 0 / 0.3) 100%);
+    @variant xl {
+      background-image:
+        linear-gradient(180deg, rgb(0 0 0 / 0.62) 0%, rgb(0 0 0 / 0.28) 12%, rgb(0 0 0 / 0) 28%, rgb(0 0 0 / 0) 70%, rgb(0 0 0 / 0.15) 100%),
+        linear-gradient(90deg, rgb(0 0 0 / 0.45) 0%, rgb(0 0 0 / 0.12) 45%, rgb(0 0 0 / 0) 70%);
+    }
+  }
+  /* Bloque de texto: «Alcorta» → tag «Shopping» → bajada → botón.
+     Mobile: a 16 de los lados y 160 del borde de arriba. Desktop: a 48 y 132. */
+  .hero-contenido {
+    position: absolute; z-index: 2; left: 16px; right: 16px; top: 160px;
+    display: flex; flex-direction: column; align-items: flex-start; gap: 16px;
+    & > .tag-hero { margin-top: -8px; }
+    & > .btn { margin-top: 8px; width: 100%; }
+    @variant md { right: auto; gap: 0; & > .tag-hero { margin-top: 12px; } & > .t-bajada-hero { margin-top: 28px; } & > .btn { margin-top: 24px; width: auto; min-width: 320px; } }
+    @variant xl { left: 48px; top: 132px; }
+  }
+  /* Entrada del texto del hero: sube 32 px y aparece, escalonado cada 120 ms */
+  .hero-contenido > * { animation: hero-sube 900ms cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+  .hero-contenido > :nth-child(2) { animation-delay: 120ms; }
+  .hero-contenido > :nth-child(3) { animation-delay: 240ms; }
+  .hero-contenido > :nth-child(4) { animation-delay: 360ms; }
+  @keyframes hero-sube { from { opacity: 0; transform: translateY(32px); } to { opacity: 1; transform: none; } }
+
+  /* ═══════════════════════ R5 · HEADER ═══════════════════════
+   * Mobile 64 (logo + botón menú 48 × 48) · desktop 80, grilla 3 / 6 / 3: logo, menú centrado, ES / EN.
+   * En la Home va ENCIMA del video, en blanco (.header-sobre-video). */
+  .header {
+    position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between;
+    height: var(--spacing-header); padding: 0 8px 0 16px;
+    @variant xl {
+      display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px;
+      height: var(--spacing-header-xl); padding: 0 48px;
+    }
+  }
+  .header-logo { @variant xl { grid-column: span 3; } }
+  .header-nav { display: none; @variant xl { grid-column: span 6; display: flex; justify-content: center; gap: 32px; } }
+  .header-acciones { display: flex; align-items: center; justify-content: flex-end; @variant xl { grid-column: span 3; } }
+  .header-sobre-video { color: var(--color-blanco); }
+
+  /* ═══════════════════════ R5 · MENÚ COMPACTO AL SCROLLEAR ═══════════════════════
+   * Referencia: Aventura Mall. Barra fija de 64 que baja cuando el hero sale de la
+   * pantalla (y sube al volver arriba). Logo a la izquierda, botón «Menú» a la derecha.
+   * El botón abre un desplegable con las secciones (48/64 light) y los datos de visita. */
+  .menu-compacto {
+    position: fixed; inset-inline: 0; top: 0; z-index: 900;
+    background-color: var(--color-blanco); border-bottom: 1px solid var(--color-linea);
+    transform: translateY(-100%); transition: transform 300ms ease;
+    &[data-visible="true"] { transform: translateY(0); }
+  }
+  .menu-compacto-barra {
+    display: flex; align-items: center; justify-content: space-between; height: var(--spacing-header);
+    max-width: var(--container-sitio); margin-inline: auto; padding: 0 8px 0 16px;
+    @variant xl { padding: 0 48px; }
+  }
+  .menu-compacto-boton {
+    display: inline-flex; align-items: center; gap: 10px; height: 44px; padding-inline: 16px;
+    border: 1px solid var(--color-negro); background-color: var(--color-blanco); color: var(--color-negro);
+    font-size: 14px; font-weight: 500; cursor: pointer;
+    & svg { width: 16px; height: 16px; }
+    &[aria-expanded="true"] { background-color: var(--color-negro); color: var(--color-blanco); }
+  }
+  .menu-compacto-panel {
+    border-top: 1px solid var(--color-linea); background-color: var(--color-blanco);
+    &[hidden] { display: none; }
+  }
+  .menu-compacto-panel-in {
+    max-width: var(--container-sitio); margin-inline: auto; padding: 24px 16px 32px;
+    display: grid; gap: 32px;
+    @variant xl { grid-template-columns: 2fr 1fr; gap: 48px; padding: 32px 48px 40px; }
+  }
+  .menu-compacto-link {
+    display: block; border-bottom: 1px solid var(--color-linea); color: var(--color-negro); text-decoration: none;
+    font-weight: 300; letter-spacing: var(--tracking-titulo); font-size: 32px; line-height: 48px;
+    @variant xl { font-size: 48px; line-height: 64px; }
+    &:hover { background-color: var(--color-rosa); }
+  }
+  .menu-compacto-datos { display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 24px; color: var(--color-tinta-secundaria);
+    & .t-eyebrow { color: var(--color-negro); margin-bottom: 8px; } }
+
+  /* ═══════════════════════ R5 · SÁBANA (MENÚ DESKTOP POR SECCIONES) ═══════════════════════
+   * Al pasar el mouse por un ítem del header se abre una sábana blanca a pantalla completa.
+   * Arriba repite el header (80) con el ítem activo subrayado en rosa y la X para cerrar.
+   * Cuerpo en grilla de 12: columnas de links (24/32 light, filete gris) y una nota destacada.
+   * Solo desktop (xl). En mobile se usa .menu-mobile. */
+  .sabana {
+    position: fixed; inset: 0; z-index: 1050; overflow-y: auto; background-color: var(--color-blanco);
+    animation: sabana-entra 220ms ease;
+    &[hidden] { display: none; }
+  }
+  @keyframes sabana-entra { from { opacity: 0; } to { opacity: 1; } }
+  .sabana-cuerpo {
+    max-width: var(--container-sitio); margin-inline: auto; box-sizing: border-box;
+    display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 40px;
+    padding: 56px 48px 80px; animation: sabana-sube 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+  @keyframes sabana-sube { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
+  .sabana-lista {
+    border-top: 1px solid var(--color-linea);
+    & a {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 0;
+      border-bottom: 1px solid var(--color-linea); color: var(--color-negro); text-decoration: none;
+      font-weight: 300; font-size: 24px; line-height: 32px; letter-spacing: var(--tracking-subtitulo);
+      transition: padding 200ms var(--ease-alcorta);
+      & svg { opacity: 0; transform: translateX(-6px); transition: 200ms var(--ease-alcorta); }
+      &:hover { padding-left: 8px; & svg { opacity: 1; transform: none; } }
+    }
+  }
+  /* Columna angosta (ej. «Más secciones»): 18/24 */
+  .sabana-lista-sm a { font-size: 18px; line-height: 24px; }
+  /* Máximo 5 links por columna; después, botón «Ver todo» negro de 56 */
+  .sabana-ver-todo { margin-top: 24px; }
+  /* Nota destacada de la sábana: foto 320 de alto con rampa arriba (8 %), tag de card a 40 del borde */
+  .sabana-destacada {
+    display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--color-negro);
+    & .media { height: 320px; clip-path: polygon(0 8%, 100% 0, 100% 100%, 0 100%); }
+    & .tag { position: absolute; left: 0; top: 40px; z-index: 1; }
+  }
+
+  /* ═══════════════════════ R5 · MENÚ MOBILE ═══════════════════════
+   * Pantalla blanca completa. Arriba: logo + X (64). Cada sección es un desplegable:
+   * título 32/40 light y cuadrado rosa de 40 con «+» (negro con «–» abierto).
+   * Adentro, links 16/24 con línea gris de 2 px a la izquierda (rosa al pasar). */
+  .menu-mobile { position: fixed; inset: 0; z-index: 1000; display: flex; flex-direction: column; background-color: var(--color-blanco);
+    &[hidden] { display: none; } }
+  .menu-mobile-seccion { border-bottom: 1px solid var(--color-linea); }
+  .menu-mobile-titulo {
+    display: flex; width: 100%; align-items: center; justify-content: space-between; padding: 16px 0;
+    background: transparent; border: 0; text-align: left; cursor: pointer; color: var(--color-negro);
+    font-weight: 300; font-size: 32px; line-height: 40px; letter-spacing: var(--tracking-titulo);
+  }
+  .menu-mobile-icono {
+    display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px;
+    background-color: var(--color-rosa); color: var(--color-negro);
+    [aria-expanded="true"] & { background-color: var(--color-negro); color: var(--color-blanco); }
+  }
+  .menu-mobile-links {
+    display: flex; flex-direction: column; padding-bottom: 16px;
+    &[hidden] { display: none; }
+    & a { padding: 10px 0 10px 12px; border-left: 2px solid var(--color-linea); color: var(--color-negro);
+      text-decoration: none; font-size: 16px; line-height: 24px;
+      &:hover { border-left-color: var(--color-rosa); } }
+  }
+  .menu-mobile-pie { margin-top: auto; padding: 24px 16px 32px; display: flex; justify-content: space-between;
+    font-size: 14px; line-height: 24px; color: var(--color-tinta-secundaria); }
+
+  /* ═══════════════════════ R5 · TARJETA DE LOCAL (versión A) ═══════════════════════
+   * Logo + nombre + nivel + rubro (+ sello «Góndola» si corresponde).
+   * Caja del logo: crudo claro con borde de 1 px; logo en negro, centrado, sin recortar.
+   *   mobile: 112 de alto, padding 16, logo hasta 44 de alto
+   *   xl:     160 de alto, padding 24/32, logo hasta 64 de alto y 78 % del ancho
+   * Sin logo: el nombre en Medium 20 dentro de la caja.
+   * Debajo: nombre Medium 16/22 · 18/24 → 8 → nivel (Medium 10 · 11, mayúsculas) | rubro (13 · 14 gris). */
+  .local-card { display: flex; flex-direction: column; gap: 8px; min-width: 0; color: var(--color-negro); text-decoration: none; }
+  .local-logo {
+    display: flex; align-items: center; justify-content: center; box-sizing: border-box; overflow: hidden;
+    height: 112px; padding: 16px;
+    background-color: var(--color-logo-fondo); border: 1px solid var(--color-logo-borde);
+    transition: background-color 200ms var(--ease-alcorta);
+    & img { display: block; width: auto; height: auto; max-width: 78%; max-height: 44px; object-fit: contain; transition: transform 500ms ease; }
+    @variant xl { height: 160px; padding: 24px 32px; & img { max-height: 64px; } }
+  }
+  .local-card:hover .local-logo img { transform: scale(1.04); }
+  .local-logo-texto { font-weight: 500; font-size: 18px; line-height: 24px; letter-spacing: 0.02em; text-align: center;
+    @variant xl { font-size: 20px; } }
+  .local-nombre { font-weight: 500; font-size: 16px; line-height: 22px;
+    @variant xl { font-size: 18px; line-height: 24px; } }
+  .local-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 2px; }
+  .local-nivel { font-weight: 500; text-transform: uppercase; letter-spacing: var(--tracking-eyebrow); font-size: 10px; line-height: 16px;
+    @variant xl { font-size: 11px; } }
+  .local-separador { width: 1px; height: 14px; background-color: var(--color-separador); }
+  .local-rubro { font-size: 13px; line-height: 20px; color: var(--color-tinta-secundaria);
+    @variant xl { font-size: 14px; } }
+  .local-gondola { font-weight: 500; text-transform: uppercase; letter-spacing: 0.12em; font-size: 10px; line-height: 18px;
+    border: 1px solid var(--color-negro); padding: 0 6px; }
+  /* Grilla de locales: 2 por fila (24/16) · 3 en md · 4 en xl (32/24 en la Home; 40/24 en Marcas) */
+  .grilla-locales {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 16px;
+    @variant md { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px 24px; }
+    @variant xl { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  }
+  .grilla-locales-amplia { @variant xl { row-gap: 40px; } }
+  /* Separador vertical entre grupos de chips (Marcas: niveles | rubros | locales/góndolas) */
+  .barra-filtro-separador { width: 1px; align-self: stretch; flex-shrink: 0; background-color: var(--color-linea); margin-inline: 8px; }
+  /* Cabecera de grupo en Marcas: filete negro arriba, H2 del nivel y contador a la derecha */
+  .grupo-nivel { border-top: 1px solid var(--color-negro); padding-top: 24px; }
+
+  /* ═══════════════════════ R5 · DETALLE DE PROMO (página propia) ═══════════════════════
+   * Ya no es un panel lateral. Ruta → placa (6 col) y datos (5 col, desde la 8).
+   * Placa: entera, sobre crudo, sin recortar (alto máx. 760). Sin placa: banco + % grande.
+   * Datos: tag de nota con los días → eyebrow «Promo bancaria» → H1 → bajada → filas de dato
+   * → desplegable de legales cerrado. Debajo, «Más promociones» en tarjetas crudas. */
+  .promo-detalle { display: grid; gap: 32px;
+    @variant lg { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: start; } }
+  .promo-placa { grid-column: span 6; display: flex; justify-content: center; background-color: var(--color-crudo);
+    & img { max-width: 100%; max-height: 760px; } }
+  .promo-placa-sin-imagen { display: flex; flex-direction: column; justify-content: flex-end; height: 400px; padding: 32px;
+    box-sizing: border-box; background-color: var(--color-crudo);
+    @variant xl { height: 560px; padding: 48px; } }
+  .promo-pct { font-weight: 300; letter-spacing: -0.04em; font-size: 120px; line-height: 112px;
+    @variant xl { font-size: 200px; line-height: 184px; } }
+  .promo-datos { display: flex; flex-direction: column; gap: 16px;
+    @variant lg { grid-column: 8 / span 5; } }
+  /* Tarjeta de «Más promociones» (y de la lista de promos): crudo, 260 de alto mínimo */
+  .promo-mini {
+    display: flex; flex-direction: column; gap: 8px; box-sizing: border-box; min-height: 220px; padding: 24px;
+    background-color: var(--color-crudo); border: 0; text-align: left; color: var(--color-negro); cursor: pointer; text-decoration: none;
+    @variant xl { min-height: 260px; padding: 32px; }
+  }
+  .promo-mini-banco { font-weight: 500; font-size: 18px; line-height: 24px; @variant xl { font-size: 20px; line-height: 28px; } }
+  .promo-mini-pct { margin-top: 8px; font-weight: 300; letter-spacing: -0.04em; font-size: 56px; line-height: 56px;
+    @variant xl { font-size: 72px; line-height: 72px; } }
+  .promo-mini-dias { margin-top: auto; padding-top: 16px; border-top: 1px solid rgb(0 0 0 / 0.12); font-weight: 500; font-size: 15px; line-height: 24px; }
+
+  /* ═══════════════════════ R5 · NEWSLETTER ═══════════════════════
+   * Fondo rosa. Mobile: título, bajada, campo de 48, botón a todo el ancho, nota.
+   * Desktop: dos columnas (6 + 6). A la derecha el campo (56) y «Suscribite» (216 de ancho)
+   * en la misma línea, con la nota de privacidad (12/16) debajo. */
+  .newsletter { display: grid; gap: 24px;
+    @variant xl { grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; align-items: end; } }
+  .newsletter-texto { @variant xl { grid-column: span 6; } }
+  .newsletter-form { display: flex; flex-direction: column; gap: 12px; @variant xl { grid-column: 7 / span 6; } }
+  .newsletter-fila { display: flex; flex-direction: column; gap: 16px;
+    @variant md { flex-direction: row; align-items: flex-end; gap: 24px; & .campo-grupo { flex-grow: 1; } & .btn { width: 216px; flex-shrink: 0; } } }
+  .newsletter-nota { font-size: 12px; line-height: 16px; color: var(--color-negro); }
+
+  /* ═══════════════════════ R5 · MAPA (Cómo llegar) ═══════════════════════
+   * Google Maps embebido, en escala de grises, mientras no esté el plano interactivo.
+   * Mobile: 100 % × 280 · desktop: 8 col × 456. Nota de 12/18 · 13/20 debajo. */
+  .mapa {
+    position: relative; overflow: hidden; background-color: var(--color-crudo); height: 280px;
+    @variant xl { height: 456px; }
+    & iframe { width: 100%; height: 100%; border: 0; filter: grayscale(1); }
+  }
+  .mapa-nota { margin-top: 8px; font-size: 12px; line-height: 18px; color: var(--color-tinta-secundaria);
+    @variant xl { margin-top: 12px; font-size: 13px; line-height: 20px; } }
+
+  /* ═══════════════════════ R5 · «TODO LO QUE NECESITÁS EN ALCORTA» ═══════════════════════
+   * (antes «Servicios»). Tres columnas separadas por un filete vertical gris.
+   * Ícono Carbon 32 → H3 → texto → link subrayado. En mobile, una debajo de la otra con filete arriba. */
+  .servicios { display: grid;
+    @variant md { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  .servicio { display: flex; flex-direction: column; gap: 12px; padding: 16px 0; border-top: 1px solid var(--color-linea);
+    &:first-child { border-top: 0; padding-top: 0; }
+    @variant md { padding: 8px 24px; border-top: 0; border-left: 1px solid var(--color-linea);
+      &:first-child { padding-left: 0; border-left: 0; } } }
+
+  /* ═══════════════════════ R5 · PIE ═══════════════════════ */
+  /* Sello Verde: 72 · 88 */
+  .sello { width: 72px; height: 72px; @variant xl { width: 88px; height: 88px; } }
+}

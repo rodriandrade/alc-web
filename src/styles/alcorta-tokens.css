@@ -1,0 +1,95 @@
+/*
+ * Alcorta Shopping · tokens del UI kit (Opción A · R5, 09/12/2026)
+ * Tailwind CSS v4: la configuración vive acá, en CSS. No hay tailwind.config.js.
+ *
+ * Regla general: todo en múltiplos de 8 px (4 solo en ajustes finos).
+ * Mobile first: sin prefijo = mobile · md = tablet · lg = tablet horizontal /
+ * laptop chica · xl = desktop · 2xl = 1440 (ancho de diseño).
+ */
+
+@theme {
+  /* ── Breakpoints (se reemplazan los de Tailwind) ── */
+  --breakpoint-*: initial;
+  --breakpoint-md: 768px;   /* tablet vertical · 8 columnas */
+  --breakpoint-lg: 1024px;  /* tablet horizontal · 12 columnas */
+  --breakpoint-xl: 1280px;  /* desktop · header con menú completo */
+  --breakpoint-2xl: 1440px; /* ancho de diseño · desde acá el contenido queda centrado */
+
+  /* ── Color (se reemplaza la paleta de Tailwind: solo existen estos) ── */
+  --color-*: initial;
+  --color-negro: #000000;
+  --color-blanco: #FFFFFF;
+  /* Rosa Alcorta: el pastel elegido. Se cambia SOLO acá. */
+  --color-rosa: #F7B2D4;
+  --color-rosa-hover: #E8A7C7;          /* 6 % menos de luz: hover del botón destacado */
+  --color-crudo: #F2F1EF;               /* recuadros de datos, promos bancarias, hover de contorno */
+  --color-crudo-presionado: #E6E4E0;
+  --color-crudo-placeholder: #E6E5E2;   /* caja de foto provisoria */
+  --color-tinta: #2B2B2B;               /* párrafos; texto secundario sobre rosa y plateado */
+  --color-tinta-hover: #333333;         /* hover del botón principal negro */
+  --color-velo: rgb(0 0 0 / 0.45);      /* fondo detrás de paneles abiertos */
+  --color-tinta-secundaria: #6B6B6B;    /* metadatos, eyebrows, ruta. Solo sobre blanco o crudo */
+  --color-tinta-deshabilitada: #8C8C8C;
+  --color-linea: #E6E6E6;               /* filetes de listas y barras de filtro */
+  --color-linea-deshabilitada: #D9D9D9;
+  --color-linea-plata: rgb(0 0 0 / 0.16);
+  --color-separador: #BDBDBD;           /* rayita vertical entre nivel y rubro (tarjeta de local) */
+  --color-logo-fondo: #F8F7F5;          /* caja del logo en la tarjeta de local */
+  --color-logo-borde: #EFEDEA;
+  --color-plata-1: #EDEDEE;
+  --color-plata-2: #D5D6D9;
+  --color-plata-3: #EFEFF0;
+  --color-plata-4: #CDCED2;
+  --color-error: #B3261E;               /* solo sobre blanco o crudo */
+  --color-exito: #1E7A3C;
+
+  /* ── Tipografía ── */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --tracking-titulo: -0.03em;
+  --tracking-subtitulo: -0.02em;
+  --tracking-eyebrow: 0.14em;
+
+  /* ── Radio 0 en todo el sistema (sin botones ni cajas redondeadas) ── */
+  --radius-*: initial;
+
+  /* ── Anchos ── */
+  --container-sitio: 1440px;   /* contenido 1344 + 2 × 48 */
+  --container-lectura: 660px;  /* bajadas: 6 columnas de desktop */
+  --container-nota: 774px;     /* cuerpo de nota: 7 columnas de desktop */
+
+  /* ── Rampa: desnivel fijo en px por tamaño de pieza ── */
+  --rampa-xs: 16px;  /* miniaturas de lista */
+  --rampa-sm: 24px;  /* foto de nota y de Sobre nosotros en mobile, escalones de niveles */
+  --rampa-md: 48px;  /* foto de nota desktop; destacada en mobile y tablet */
+  --rampa-lg: 80px;  /* nota destacada en desktop (el hero R5 no lleva rampa) */
+
+  /* ── Proporciones fijas (para que el CMS recorte siempre igual) ── */
+  --aspect-cuadrado: 1 / 1;
+  --aspect-retrato: 4 / 5;
+  --aspect-horizontal: 4 / 3;
+  --aspect-vertical: 9 / 16;
+  /* aspect-video (16 / 9) ya viene con Tailwind */
+
+  /* ── Alturas fijas de navegación ── */
+  --spacing-header: 64px;          /* header mobile y menú compacto */
+  --spacing-header-xl: 80px;       /* header desktop */
+
+  /* ── Movimiento ── */
+  --ease-alcorta: cubic-bezier(0.2, 0, 0, 1);
+  /* Duraciones: duration-150 (rápido: hover, chips) · duration-240 (base: desplegable)
+     · duration-400 (lento: menú mobile). Nada más largo. */
+
+  --animate-giro: giro 0.8s linear infinite;
+  @keyframes giro {
+    to { transform: rotate(360deg); }
+  }
+}
+
+/* La fuente viene de next/font (variable --font-poppins). "inline" para que
+   la utilidad use la variable directamente. */
+@theme inline {
+  --font-sans: var(--font-poppins), Poppins, system-ui, sans-serif;
+}

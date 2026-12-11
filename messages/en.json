@@ -1,0 +1,29 @@
+
+{
+    "navigation": {
+      "brands": "Brands",
+      "news": "News",
+      "exclusive": "Alcorta Exclusive",
+      "gastronomy": "Gastronomy",
+      "about": "About us"
+    },
+    "home": {
+      "hero": {
+        "title": "Alcorta",
+        "tag": "Shopping",
+        "brands": "Discover our brands",
+        "directions": "How to get here"
+      },
+      "news": {
+        "title": "News",
+        "viewAll": "View all news"
+      },
+      "newsletter": {
+        "title": "Stay informed"
+      },
+      "contact": {
+        "title": "Contact us"
+      }
+    }
+  }
+  

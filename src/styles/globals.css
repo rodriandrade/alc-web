@@ -1,0 +1,7 @@
+/*
+ * Alcorta Shopping · hoja de estilos de entrada (Tailwind CSS v4)
+ * Se importa una sola vez en src/app/[lang]/layout.tsx.
+ */
+@import "tailwindcss";
+@import "./alcorta-tokens.css";
+@import "./alcorta-componentes.css";
