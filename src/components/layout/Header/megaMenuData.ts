@@ -130,7 +130,7 @@ export type MegaMenuLink = {
           ],
           action: {
             label: "Conocé Alcorta Exclusive",
-            href: "/exclusive",
+            href: "/alcorta-exclusive",
           },
         },
         {
@@ -149,7 +149,7 @@ export type MegaMenuLink = {
         title: "Cada visita suma",
         description:
           "Descargá ¡appa!, elegí Alcorta y empezá a sumar.",
-        href: "/exclusive",
+        href: "/alcorta-exclusive",
       },
     },
     {
