@@ -1,37 +1,51 @@
-
 {
-    "navigation": {
-      "brands": "Marcas",
-      "news": "Novedades",
-      "exclusive": "Alcorta Exclusive",
-      "gastronomy": "Gastronomía",
-      "about": "Nosotros"
+  "navigation": {
+    "brands": "Marcas",
+    "news": "Novedades",
+    "exclusive": "Alcorta Exclusive",
+    "gastronomy": "Gastronomía",
+    "about": "Nosotros"
+  },
+  "home": {
+    "hero": {
+      "title": "Alcorta",
+      "tag": "Shopping",
+      "brands": "Descubrí las marcas",
+      "directions": "Cómo llegar"
     },
-    "home": {
-      "hero": {
-        "title": "Alcorta",
-        "tag": "Shopping",
-        "brands": "Descubrí las marcas",
-        "directions": "Cómo llegar"
-      },
-      "news": {
-        "title": "Novedades",
-        "viewAll": "Ver todas las novedades"
-      },
-      "newsletter": {
-        "title": "Enterate primero"
-      },
-      "contact": {
-        "title": "Escribinos"
-      }
+    "news": {
+      "title": "Novedades",
+      "viewAll": "Ver todas las novedades"
     },
-    "footer": {
-      "contact": "Contacto",
-      "address": "Jerónimo Salguero 3172 (C1425), Buenos Aires",
-      "phone": "Tel. 0800 222 2299",
-      "hours": "De 10 a 21 h",
-      "legal": "Legales",
-      "copyright": "© 2026 Alcorta Shopping"
+    "newsletter": {
+      "title": "Enterate primero"
+    },
+    "contact": {
+      "title": "Escribinos"
     }
+  },
+  "footer": {
+    "contact": "Contacto",
+    "address": "Jerónimo Salguero 3172 (C1425), Buenos Aires",
+    "phone": "Tel. 0800 222 2299",
+    "hours": "De 10 a 21 h",
+    "legal": "Legales",
+    "copyright": "© 2026 Alcorta Shopping"
+  },
+  "alcortaExclusive": {
+    "cta": {
+      "title": "Sumate a Alcorta Exclusive",
+      "description": "Descargá ¡appa! y empezá a sumar desde tu próxima visita.",
+      "appStore": "App Store",
+      "googlePlay": "Google Play"
+    }
+  },
+  "newsletter": {
+    "title": "Enterate primero",
+    "description": "Eventos, lanzamientos y beneficios, directo a tu mail.",
+    "emailLabel": "Tu email",
+    "emailPlaceholder": "nombre@mail.com",
+    "submitLabel": "Suscribite",
+    "privacyText": "Al suscribirte aceptás la política de privacidad."
   }
-  
+}

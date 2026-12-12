@@ -1,16 +1,18 @@
 
 "use client";
 
-import { useId, useState } from "react";
+import { useId } from "react";
 import type { ReactNode } from "react";
 import { Add, Subtract } from "@carbon/icons-react";
+
 import { Eyebrow } from "./Eyebrow";
 
 type AccordionProps = {
   eyebrow?: string;
   title: string;
   children: ReactNode;
-  defaultOpen?: boolean;
+  isOpen: boolean;
+  onToggle: () => void;
   className?: string;
 };
 
@@ -18,10 +20,10 @@ export function Accordion({
   eyebrow,
   title,
   children,
-  defaultOpen = false,
+  isOpen,
+  onToggle,
   className = "",
 }: AccordionProps) {
-  const [isOpen, setIsOpen] = useState(defaultOpen);
   const panelId = useId();
 
   return (
@@ -31,15 +33,11 @@ export function Accordion({
         className="desplegable-boton"
         aria-expanded={isOpen}
         aria-controls={panelId}
-        onClick={() => setIsOpen((previous) => !previous)}
+        onClick={onToggle}
       >
-        <span>
+        <span className="flex flex-col gap-1">
           {eyebrow && <Eyebrow>{eyebrow}</Eyebrow>}
           <span className="t-h3">{title}</span>
-        </span>
-
-        <span className="desplegable-label">
-          {isOpen ? "Ocultar legales" : "Ver legales"}
         </span>
 
         <span className="desplegable-icono" aria-hidden="true">
@@ -48,7 +46,10 @@ export function Accordion({
       </button>
 
       {isOpen && (
-        <div id={panelId} className="desplegable-panel">
+        <div
+          id={panelId}
+          className="desplegable-panel"
+        >
           {children}
         </div>
       )}

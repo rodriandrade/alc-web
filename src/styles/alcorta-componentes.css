@@ -555,6 +555,33 @@
     @variant lg { padding-block: 32px; }
   }
 
+  /* FAQ · Alcorta Exclusive */
+.desplegable--faq {
+  border: 0;
+}
+
+.desplegable--faq .desplegable-boton {
+  min-height: auto;
+  padding-block: 20px;
+  border-bottom: 1px solid var(--color-linea);
+}
+
+.desplegable--faq .desplegable-boton[aria-expanded="true"] {
+  border-bottom: 0;
+}
+
+.desplegable--faq .desplegable-boton .t-h3 {
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 300;
+}
+
+.desplegable--faq .desplegable-panel {
+  padding: 4px 0 20px;
+  border-top: 0;
+  border-bottom: 1px solid var(--color-linea);
+}
+
   /* ═══════════════════════ R5 · HERO A PANTALLA COMPLETA ═══════════════════════
    * Video como cover, a todo el ancho y alto de la pantalla, con el header encima.
    * Alto: 100svh, mínimo 600 (mobile) · 640 (desktop), máximo 960.
