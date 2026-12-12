@@ -6,6 +6,7 @@ import { poppins } from "../fonts";
 import { isLocale } from "@/lib/i18n";
 
 import "../../styles/globals.css";
+import { Header } from "@/components/layout/Header/Header";
 
 export const metadata: Metadata = {
   title: "Alcorta Shopping",
@@ -31,7 +32,10 @@ export default async function LocaleLayout({
 
   return (
     <html lang={locale} className={poppins.variable}>
-      <body>{children}</body>
+      <body>
+        <Header locale={locale} />
+        {children}
+      </body>
     </html>
   );
 }

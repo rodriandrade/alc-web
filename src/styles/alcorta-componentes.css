@@ -608,6 +608,152 @@
   .header-acciones { display: flex; align-items: center; justify-content: flex-end; @variant xl { grid-column: span 3; } }
   .header-sobre-video { color: var(--color-blanco); }
 
+/* Header: navegación */
+.header-logo {
+  color: inherit;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.header-nav-link {
+  color: inherit;
+  text-decoration: none;
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  transition: color 200ms ease;
+}
+
+.header-nav-link:hover {
+  color: var(--color-rosa);
+}
+
+.header-idiomas {
+  display: none;
+}
+
+.header-menu-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+}
+
+.header-menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  width: 24px;
+}
+
+.header-menu-icon span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: currentColor;
+}
+
+.header-menu-close,
+.menu-mobile-close {
+  font-size: 32px;
+  line-height: 1;
+  font-weight: 300;
+}
+
+.menu-mobile-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+  height: 64px;
+  padding: 0 8px 0 16px;
+}
+
+.menu-mobile-top a {
+  color: var(--color-negro);
+  text-decoration: none;
+}
+
+.menu-mobile-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  background: transparent;
+  color: var(--color-negro);
+  cursor: pointer;
+}
+
+.menu-mobile-nav {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 16px;
+  border-top: 1px solid var(--color-linea);
+  overflow-y: auto;
+}
+
+.menu-mobile-nav a {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-linea);
+  color: var(--color-negro);
+  text-decoration: none;
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 300;
+  letter-spacing: var(--tracking-titulo);
+}
+
+.menu-mobile-nav a:hover {
+  font-weight: 400;
+}
+
+.menu-mobile-languages {
+  display: flex;
+  gap: 8px;
+}
+
+.menu-mobile-languages a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Visibilidad según breakpoint */
+@variant xl {
+  .header-idiomas {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+
+  .header-idiomas a {
+    color: inherit;
+    text-decoration: none;
+    opacity: 0.65;
+  }
+
+  .header-idiomas a[aria-current="page"] {
+    opacity: 1;
+  }
+
+  .header-menu-toggle,
+  .menu-mobile {
+    display: none;
+  }
+}
+
+
   /* ═══════════════════════ R5 · MENÚ COMPACTO AL SCROLLEAR ═══════════════════════
    * Referencia: Aventura Mall. Barra fija de 64 que baja cuando el hero sale de la
    * pantalla (y sube al volver arriba). Logo a la izquierda, botón «Menú» a la derecha.
@@ -648,44 +794,228 @@
   .menu-compacto-datos { display: flex; flex-direction: column; gap: 8px; font-size: 14px; line-height: 24px; color: var(--color-tinta-secundaria);
     & .t-eyebrow { color: var(--color-negro); margin-bottom: 8px; } }
 
-  /* ═══════════════════════ R5 · SÁBANA (MENÚ DESKTOP POR SECCIONES) ═══════════════════════
-   * Al pasar el mouse por un ítem del header se abre una sábana blanca a pantalla completa.
-   * Arriba repite el header (80) con el ítem activo subrayado en rosa y la X para cerrar.
-   * Cuerpo en grilla de 12: columnas de links (24/32 light, filete gris) y una nota destacada.
-   * Solo desktop (xl). En mobile se usa .menu-mobile. */
-  .sabana {
-    position: fixed; inset: 0; z-index: 1050; overflow-y: auto; background-color: var(--color-blanco);
-    animation: sabana-entra 220ms ease;
-    &[hidden] { display: none; }
+ 
+/* ═══════════════════════ R5 · SÁBANA (MENÚ DESKTOP POR SECCIONES) ═══════════════════════
+ * Menú de pantalla completa. Header de 80 px y cuerpo en grilla de 12 columnas.
+ * Solo desktop (xl). En mobile se utiliza .menu-mobile.
+ */
+
+.sabana {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  overflow-y: auto;
+  background-color: var(--color-blanco);
+  animation: sabana-entra 220ms ease;
+
+  &[hidden] {
+    display: none;
   }
-  @keyframes sabana-entra { from { opacity: 0; } to { opacity: 1; } }
-  .sabana-cuerpo {
-    max-width: var(--container-sitio); margin-inline: auto; box-sizing: border-box;
-    display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: 40px;
-    padding: 56px 48px 80px; animation: sabana-sube 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
+
+  & > .header {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 24px;
+    align-items: center;
+    width: 100%;
+    max-width: var(--container-sitio);
+    height: var(--spacing-header-xl);
+    margin-inline: auto;
+    padding-inline: 48px;
+    border-bottom: 1px solid var(--color-linea);
+    box-sizing: border-box;
   }
-  @keyframes sabana-sube { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
-  .sabana-lista {
-    border-top: 1px solid var(--color-linea);
-    & a {
-      display: flex; justify-content: space-between; align-items: center; padding: 10px 0;
-      border-bottom: 1px solid var(--color-linea); color: var(--color-negro); text-decoration: none;
-      font-weight: 300; font-size: 24px; line-height: 32px; letter-spacing: var(--tracking-subtitulo);
-      transition: padding 200ms var(--ease-alcorta);
-      & svg { opacity: 0; transform: translateX(-6px); transition: 200ms var(--ease-alcorta); }
-      &:hover { padding-left: 8px; & svg { opacity: 1; transform: none; } }
+
+  & > .header .header-logo {
+    grid-column: span 3;
+  }
+
+  & > .header .header-nav {
+    grid-column: span 6;
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    height: 100%;
+  }
+
+  & > .header .header-nav-link {
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    box-sizing: border-box;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 400;
+    box-shadow: inset 0 -2px 0 transparent;
+    transition:
+      color 200ms var(--ease-alcorta),
+      box-shadow 200ms var(--ease-alcorta);
+
+    &:hover,
+    &.is-active {
+      color: var(--color-negro);
+      box-shadow: inset 0 -2px 0 var(--color-rosa);
+    }
+
+    &.is-active {
+      font-weight: 500;
     }
   }
-  /* Columna angosta (ej. «Más secciones»): 18/24 */
-  .sabana-lista-sm a { font-size: 18px; line-height: 24px; }
-  /* Máximo 5 links por columna; después, botón «Ver todo» negro de 56 */
-  .sabana-ver-todo { margin-top: 24px; }
-  /* Nota destacada de la sábana: foto 320 de alto con rampa arriba (8 %), tag de card a 40 del borde */
-  .sabana-destacada {
-    display: flex; flex-direction: column; gap: 12px; text-decoration: none; color: var(--color-negro);
-    & .media { height: 320px; clip-path: polygon(0 8%, 100% 0, 100% 100%, 0 100%); }
-    & .tag { position: absolute; left: 0; top: 40px; z-index: 1; }
+
+  & > .header .sabana-header-acciones {
+    grid-column: span 3;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 24px;
   }
+
+  & .sabana-cerrar {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--color-negro);
+    cursor: pointer;
+  }
+}
+
+@keyframes sabana-entra {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.sabana-cuerpo {
+  width: 100%;
+  max-width: var(--container-sitio);
+  margin-inline: auto;
+  box-sizing: border-box;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  column-gap: 24px;
+  row-gap: 40px;
+  padding: 48px 48px 80px;
+  animation: sabana-sube 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+@keyframes sabana-sube {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.sabana-titulo-columna {
+  margin: 0;
+  padding-bottom: 12px;
+  color: var(--color-tinta-secundaria);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: var(--tracking-eyebrow);
+}
+
+.sabana-lista {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-linea);
+
+  & a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--color-linea);
+    color: var(--color-negro);
+    text-decoration: none;
+    font-weight: 300;
+    font-size: 24px;
+    line-height: 32px;
+    letter-spacing: var(--tracking-subtitulo);
+    transition: padding 200ms var(--ease-alcorta);
+
+    & svg {
+      flex-shrink: 0;
+      opacity: 0;
+      transform: translateX(-6px);
+      transition: 200ms var(--ease-alcorta);
+    }
+
+    &:hover {
+      padding-left: 8px;
+
+      & svg {
+        opacity: 1;
+        transform: none;
+      }
+    }
+  }
+}
+
+/* Columna secundaria: 18/24 */
+.sabana-lista-sm a {
+  font-size: 18px;
+  line-height: 24px;
+}
+
+/* CTA de columna */
+.sabana-ver-todo {
+  margin-top: 24px;
+}
+
+/* Tarjeta destacada */
+.sabana-destacada {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  min-width: 0;
+  color: var(--color-negro);
+  text-decoration: none;
+
+  & .media {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    overflow: hidden;
+    background-color: var(--color-crudo-placeholder);
+    clip-path: polygon(0 8%, 100% 0, 100% 100%, 0 100%);
+  }
+
+  & .tag {
+    position: absolute;
+    left: 0;
+    top: 40px;
+    z-index: 1;
+  }
+
+  & h2 {
+    margin: 0;
+    font-size: 28px;
+    line-height: 36px;
+    font-weight: 300;
+    letter-spacing: var(--tracking-titulo);
+  }
+
+  & p {
+    margin: 0;
+    color: var(--color-tinta);
+    font-size: 15px;
+    line-height: 22px;
+  }
+}
+
 
   /* ═══════════════════════ R5 · MENÚ MOBILE ═══════════════════════
    * Pantalla blanca completa. Arriba: logo + X (64). Cada sección es un desplegable:
