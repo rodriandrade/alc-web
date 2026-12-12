@@ -24,6 +24,14 @@
       "contact": {
         "title": "Contact us"
       }
+    },
+    "footer": {
+      "contact": "Contact",
+      "address": "Jerónimo Salguero 3172 (C1425), Buenos Aires",
+      "phone": "Tel. 0800 222 2299",
+      "hours": "10 AM to 9 PM",
+      "legal": "Legal",
+      "copyright": "© 2026 Alcorta Shopping"
     }
   }
   
