@@ -47,5 +47,192 @@
     "emailPlaceholder": "nombre@mail.com",
     "submitLabel": "Suscribite",
     "privacyText": "Al suscribirte aceptás la política de privacidad."
+  },
+  "breadcrumb": {
+    "home": "Inicio"
+  },
+  "newsPage": {
+    "title": "Novedades",
+    "description": "La temporada se vive en Alcorta.",
+    "tabsLabel": "Categorías",
+    "categories": {
+      "all": "Todo",
+      "promos": "Promos",
+      "wishBox": "Wish Box",
+      "events": "Eventos",
+      "tourists": "Turistas",
+      "kids": "Alcorta Kids",
+      "press": "Prensa"
+    },
+    "events": {
+      "title": "Eventos",
+      "description": "Charlas, activaciones y experiencias en Alcorta.",
+      "events": [
+        {
+          "date": "Jueves de octubre",
+          "category": "CHARLAS",
+          "title": "Alcorta Sessions",
+          "description": "Cuatro charlas gratuitas con referentes de la moda y los negocios."
+        },
+        {
+          "date": "Sábado 8/11",
+          "category": "BEAUTY",
+          "title": "Beauty day con Anastasia Beverly Hills",
+          "description": "Una jornada beauty con la marca, en Alcorta."
+        },
+        {
+          "date": "16/10",
+          "category": "MODA",
+          "title": "Activación Lacoste",
+          "description": "La marca presentó su temporada en el shopping."
+        },
+        {
+          "date": "Septiembre",
+          "category": "MODA",
+          "title": "Alcorta en BAFWeek",
+          "description": "El living rosa y La Casita de Alcorta en la semana de la moda."
+        }
+      ]
+    },
+  "tourists": {
+    "title": "Turistas",
+    "description": "Beneficios y novedades para quienes nos visitan.",
+    "feature": {
+      "title": "Alcorta Destination",
+      "description": "Beneficios para turistas. Pasá por el Concierge del Nivel 1 con tu pasaporte o documento.",
+      "items": [
+        {
+          "title": "Café de bienvenida",
+          "description": "Un café Nespresso de regalo en el local del Nivel 1."
+        },
+        {
+          "title": "Hasta 20% de descuento",
+          "description": "En marcas adheridas como GNZ, Samsonite, 47 Street y Ginebra."
+        },
+        {
+          "title": "Tax Free",
+          "description": "Recuperá el IVA en marcas adheridas con Global Blue."
+        },
+        {
+          "title": "Un regalo por tus compras",
+          "description": "Mostrá tus facturas en el Concierge y llevate un obsequio o una experiencia."
+        }
+      ]
+    },
+    "news": [
+      {
+        "date": "Todo el año",
+        "category": "Alcorta Destination",
+        "title": "Tax Free: cómo recuperar el IVA de tus compras",
+        "description": "Pedí la factura con Global Blue en las marcas adheridas y hacé el trámite en el aeropuerto."
+      },
+      {
+        "date": "Temporada de verano",
+        "category": "Beneficio",
+        "title": "Hasta 20% de descuento para turistas",
+        "description": "Mostrá tu pasaporte en el Concierge y recibí la tarjeta de beneficios."
+      },
+      {
+        "date": "Nivel 1",
+        "category": "Bienvenida",
+        "title": "Un café de bienvenida en Nespresso",
+        "description": "Retirá tu voucher en el Concierge y disfrutalo en el local del Nivel 1."
+      }
+    ]
+  },
+  "kids": {
+  "title": "Alcorta Kids",
+  "description": "Planes y actividades para los más chicos.",
+  "feature": {
+    "title": "Alcorta Kids",
+    "description": "Juegos, entretenimiento y espacios al aire libre para los más chicos.",
+    "items": [
+      {
+        "title": "Plaza Alcorta",
+        "description": "Juegos al aire libre para los más chicos."
+      },
+      {
+        "title": "Juegos y calesita",
+        "description": "Entretenimiento para toda la familia."
+      },
+      {
+        "title": "Baby Rides",
+        "description": "Cochecitos para pasear. Pedilos en el Concierge del Nivel 1."
+      }
+    ]
+  },
+  "news": [
+    {
+      "date": "Domingos de diciembre",
+      "category": "Alcorta Kids",
+      "title": "Calesita sin cargo todos los domingos",
+      "description": "Una vuelta de regalo para los más chicos, de 15 a 19 h en la Plaza Alcorta."
+    },
+    {
+      "date": "Sábado 13/12",
+      "category": "Taller",
+      "title": "Taller de adornos navideños",
+      "description": "Una tarde para crear y decorar. Cupos limitados, inscripción en ¡appa!."
+    },
+    {
+      "date": "Vacaciones",
+      "category": "Shows",
+      "title": "Títeres y cuentos en el Nivel 3",
+      "description": "Funciones para toda la familia durante las vacaciones de verano."
+    }
+  ]
+},
+"press": {
+  "title": "Alcorta en los medios",
+  "description": "Las últimas notas que salieron sobre Alcorta.",
+  "contactLabel": "Contacto de prensa",
+  "contactUrl": "#",
+  "articles": [
+    {
+      "date": "18/11/2026",
+      "outlet": "La Nación",
+      "title": "Tesla suma un segundo espacio en la Argentina y desembarca en Alcorta",
+      "url": "https://www.lanacion.com.ar/economia/negocios/tesla-suma-un-segundo-espacio-en-la-argentina-y-desembarca-en-un-shopping-porteno-nid18112026/"
+    },
+    {
+      "date": "11/2026",
+      "outlet": "El Economista",
+      "title": "Tesla también tendrá un espacio en Alcorta Shopping",
+      "url": "https://eleconomista.com.ar/autos/tesla-tambien-tendra-una-espacio-alcorta-shopping-n99756"
+    },
+    {
+      "date": "15/10/2026",
+      "outlet": "FashionNetwork",
+      "title": "El shopping Alcorta lanza un ciclo de encuentros con referentes de la moda y los negocios",
+      "url": "https://ar.fashionnetwork.com/news/El-shopping-alcorta-de-buenos-aires-lanza-un-ciclo-de-encuentros-con-referentes-de-la-moda-y-los-negocios,1876007.html"
+    },
+    {
+      "date": "01/10/2026",
+      "outlet": "enRetail",
+      "title": "Alcorta Shopping y X LA VIDA celebraron desfile a beneficio de la AAOC",
+      "url": "https://www.enretail.com/2026/10/01/alcorta-shopping-y-x-la-vida-celebraron-desfile-a-beneficio-de-la-aaoc/"
+    },
+    {
+      "date": "03/09/2026",
+      "outlet": "El Planeta Urbano",
+      "title": "El living rosa de BAFWEEK: el espacio de charlas y tendencias que marcó la semana de la moda",
+      "url": "https://elplanetaurbano.com/2026/09/el-living-rosa-de-bafweek-el-espacio-de-charlas-y-tendencias-que-marco-la-semana-de-la-moda/"
+    },
+    {
+      "date": "04/08/2026",
+      "outlet": "Dossier",
+      "title": "Bullpadel llegó a Alcorta Shopping con Carlos Tevez como embajador",
+      "url": "https://dossiernet.com/articulo/bullpadel-llego-a-alcorta-shopping-con-carlos-tevez-como-embajador/40662"
+    },
+    {
+      "date": "02/04/2026",
+      "outlet": "Mercado",
+      "title": "Alcorta Shopping les da la bienvenida a más de diez marcas internacionales",
+      "url": "https://mercado.com.ar/protagonistas/alcorta-shopping-les-da-la-bienvenida-a-mas-de-diez-marcas-internacionales"
+    }
+  ]
+}
+
+
   }
 }
