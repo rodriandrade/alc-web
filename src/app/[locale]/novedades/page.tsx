@@ -38,13 +38,24 @@ export default async function NovedadesPage({
           homeHref: `/${localeParam}`,
         }}
         content={dictionary.newsPage}
+        sections={{
+          promos: <PromosSection />,
+          wishBox: <WishBoxSection />,
+          events: (
+            <EventsSection content={dictionary.newsPage.events} />
+          ),
+          tourists: (
+            <TouristsSection content={dictionary.newsPage.tourists} />
+          ),
+          kids: (
+            <KidsSection content={dictionary.newsPage.kids} />
+          ),
+          press: (
+            <PressSection content={dictionary.newsPage.press} />
+          ),
+        }}
       />
-      <PromosSection />
-      <WishBoxSection />
-      <EventsSection content={dictionary.newsPage.events} />
-      <TouristsSection content={dictionary.newsPage.tourists} />
-      <KidsSection content={dictionary.newsPage.kids} />
-      <PressSection content={dictionary.newsPage.press} />
+
       <Newsletter content={dictionary.newsletter} />
     </main>
   );
