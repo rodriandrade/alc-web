@@ -49,30 +49,32 @@ export function PromotionInfo({
   return (
     <aside
       aria-label={title}
-      className="bg-[#F2F1EF] p-4 xl:p-8"
+      className="flex flex-col bg-[#F2F1EF] p-8"
     >
       <h2 className="t-eyebrow mb-2 text-negro">
         {title}
       </h2>
 
-      <dl>
-        {items.map((item) => (
+      <dl className="flex flex-col">
+        {items.map((item, index) => (
           <div
             key={item.label}
-            className="flex flex-col gap-2 border-b border-linea py-4 last:border-b-0 xl:gap-1 xl:py-3"
+            className={`flex flex-col gap-2 border-b border-linea py-4 ${
+              index === items.length - 1 ? "border-b-0" : ""
+            }`}
           >
-            <dt className="t-meta text-negro">
+            <dt className="t-eyebrow text-negro">
               {item.label}
             </dt>
 
-            <dd className="text-sm leading-6 text-negro xl:text-base xl:leading-7">
+            <dd className="text-lg leading-7 text-negro">
               {item.value}
             </dd>
           </div>
         ))}
       </dl>
 
-      <div className="mt-8 flex flex-col gap-4 xl:mt-6">
+      <div className="mt-6 flex flex-col gap-4">
         <Button
           href={appHref}
           variant="principal"
@@ -87,6 +89,7 @@ export function PromotionInfo({
           href={legalHref}
           variant="contorno"
           size="xl"
+          showArrow={false}
           fullWidthMobile
         >
           {legalButtonLabel}
