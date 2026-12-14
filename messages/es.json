@@ -94,145 +94,355 @@
         }
       ]
     },
-  "tourists": {
-    "title": "Turistas",
-    "description": "Beneficios y novedades para quienes nos visitan.",
-    "feature": {
-      "title": "Alcorta Destination",
-      "description": "Beneficios para turistas. Pasá por el Concierge del Nivel 1 con tu pasaporte o documento.",
-      "items": [
+    "tourists": {
+      "title": "Turistas",
+      "description": "Beneficios y novedades para quienes nos visitan.",
+      "feature": {
+        "title": "Alcorta Destination",
+        "description": "Beneficios para turistas. Pasá por el Concierge del Nivel 1 con tu pasaporte o documento.",
+        "items": [
+          {
+            "title": "Café de bienvenida",
+            "description": "Un café Nespresso de regalo en el local del Nivel 1."
+          },
+          {
+            "title": "Hasta 20% de descuento",
+            "description": "En marcas adheridas como GNZ, Samsonite, 47 Street y Ginebra."
+          },
+          {
+            "title": "Tax Free",
+            "description": "Recuperá el IVA en marcas adheridas con Global Blue."
+          },
+          {
+            "title": "Un regalo por tus compras",
+            "description": "Mostrá tus facturas en el Concierge y llevate un obsequio o una experiencia."
+          }
+        ]
+      },
+      "news": [
         {
-          "title": "Café de bienvenida",
-          "description": "Un café Nespresso de regalo en el local del Nivel 1."
+          "date": "Todo el año",
+          "category": "Alcorta Destination",
+          "title": "Tax Free: cómo recuperar el IVA de tus compras",
+          "description": "Pedí la factura con Global Blue en las marcas adheridas y hacé el trámite en el aeropuerto."
         },
         {
-          "title": "Hasta 20% de descuento",
-          "description": "En marcas adheridas como GNZ, Samsonite, 47 Street y Ginebra."
+          "date": "Temporada de verano",
+          "category": "Beneficio",
+          "title": "Hasta 20% de descuento para turistas",
+          "description": "Mostrá tu pasaporte en el Concierge y recibí la tarjeta de beneficios."
         },
         {
-          "title": "Tax Free",
-          "description": "Recuperá el IVA en marcas adheridas con Global Blue."
-        },
-        {
-          "title": "Un regalo por tus compras",
-          "description": "Mostrá tus facturas en el Concierge y llevate un obsequio o una experiencia."
+          "date": "Nivel 1",
+          "category": "Bienvenida",
+          "title": "Un café de bienvenida en Nespresso",
+          "description": "Retirá tu voucher en el Concierge y disfrutalo en el local del Nivel 1."
         }
       ]
     },
-    "news": [
-      {
-        "date": "Todo el año",
-        "category": "Alcorta Destination",
-        "title": "Tax Free: cómo recuperar el IVA de tus compras",
-        "description": "Pedí la factura con Global Blue en las marcas adheridas y hacé el trámite en el aeropuerto."
+    "kids": {
+      "title": "Alcorta Kids",
+      "description": "Planes y actividades para los más chicos.",
+      "feature": {
+        "title": "Alcorta Kids",
+        "description": "Juegos, entretenimiento y espacios al aire libre para los más chicos.",
+        "items": [
+          {
+            "title": "Plaza Alcorta",
+            "description": "Juegos al aire libre para los más chicos."
+          },
+          {
+            "title": "Juegos y calesita",
+            "description": "Entretenimiento para toda la familia."
+          },
+          {
+            "title": "Baby Rides",
+            "description": "Cochecitos para pasear. Pedilos en el Concierge del Nivel 1."
+          }
+        ]
       },
-      {
-        "date": "Temporada de verano",
-        "category": "Beneficio",
-        "title": "Hasta 20% de descuento para turistas",
-        "description": "Mostrá tu pasaporte en el Concierge y recibí la tarjeta de beneficios."
+      "news": [
+        {
+          "date": "Domingos de diciembre",
+          "category": "Alcorta Kids",
+          "title": "Calesita sin cargo todos los domingos",
+          "description": "Una vuelta de regalo para los más chicos, de 15 a 19 h en la Plaza Alcorta."
+        },
+        {
+          "date": "Sábado 13/12",
+          "category": "Taller",
+          "title": "Taller de adornos navideños",
+          "description": "Una tarde para crear y decorar. Cupos limitados, inscripción en ¡appa!."
+        },
+        {
+          "date": "Vacaciones",
+          "category": "Shows",
+          "title": "Títeres y cuentos en el Nivel 3",
+          "description": "Funciones para toda la familia durante las vacaciones de verano."
+        }
+      ]
+    },
+    "press": {
+      "title": "Alcorta en los medios",
+      "description": "Las últimas notas que salieron sobre Alcorta.",
+      "contactLabel": "Contacto de prensa",
+      "contactUrl": "#",
+      "articles": [
+        {
+          "date": "18/11/2026",
+          "outlet": "La Nación",
+          "title": "Tesla suma un segundo espacio en la Argentina y desembarca en Alcorta",
+          "url": "https://www.lanacion.com.ar/economia/negocios/tesla-suma-un-segundo-espacio-en-la-argentina-y-desembarca-en-un-shopping-porteno-nid18112026/"
+        },
+        {
+          "date": "11/2026",
+          "outlet": "El Economista",
+          "title": "Tesla también tendrá un espacio en Alcorta Shopping",
+          "url": "https://eleconomista.com.ar/autos/tesla-tambien-tendra-una-espacio-alcorta-shopping-n99756"
+        },
+        {
+          "date": "15/10/2026",
+          "outlet": "FashionNetwork",
+          "title": "El shopping Alcorta lanza un ciclo de encuentros con referentes de la moda y los negocios",
+          "url": "https://ar.fashionnetwork.com/news/El-shopping-alcorta-de-buenos-aires-lanza-un-ciclo-de-encuentros-con-referentes-de-la-moda-y-los-negocios,1876007.html"
+        },
+        {
+          "date": "01/10/2026",
+          "outlet": "enRetail",
+          "title": "Alcorta Shopping y X LA VIDA celebraron desfile a beneficio de la AAOC",
+          "url": "https://www.enretail.com/2026/10/01/alcorta-shopping-y-x-la-vida-celebraron-desfile-a-beneficio-de-la-aaoc/"
+        },
+        {
+          "date": "03/09/2026",
+          "outlet": "El Planeta Urbano",
+          "title": "El living rosa de BAFWEEK: el espacio de charlas y tendencias que marcó la semana de la moda",
+          "url": "https://elplanetaurbano.com/2026/09/el-living-rosa-de-bafweek-el-espacio-de-charlas-y-tendencias-que-marco-la-semana-de-la-moda/"
+        },
+        {
+          "date": "04/08/2026",
+          "outlet": "Dossier",
+          "title": "Bullpadel llegó a Alcorta Shopping con Carlos Tevez como embajador",
+          "url": "https://dossiernet.com/articulo/bullpadel-llego-a-alcorta-shopping-con-carlos-tevez-como-embajador/40662"
+        },
+        {
+          "date": "02/04/2026",
+          "outlet": "Mercado",
+          "title": "Alcorta Shopping les da la bienvenida a más de diez marcas internacionales",
+          "url": "https://mercado.com.ar/protagonistas/alcorta-shopping-les-da-la-bienvenida-a-mas-de-diez-marcas-internacionales"
+        }
+      ]
+    },
+    "publications": {
+      "events": {
+        "alcortaSessions": {
+          "slug": "alcorta-sessions-maria-cher",
+          "category": "EVENTOS",
+          "title": "Alcorta Sessions: una charla de styling con María Cher",
+          "description": "En octubre, Alcorta abrió un ciclo de encuentros gratuitos con referentes de la moda y los negocios. Así fue la charla de María Cher.",
+          "date": "15 de octubre de 2026",
+          "readingTime": "3 min de lectura",
+          "backLabel": "Volver a Novedades",
+          "shareLabel": "Compartir",
+          "copyLinkLabel": "Copiar enlace",
+
+          "article": {
+            "intro": "Alcorta Sessions es el nuevo ciclo de encuentros de Alcorta Shopping: cuatro jueves de octubre, cuatro charlas gratuitas con mujeres que son referentes de la moda y los negocios, con la moderación de Nicole Marcuzzi.",
+            "paragraphs": {
+              "desktop": [
+                "En una de las fechas, la diseñadora María Cher subió al escenario para hablar de styling: cómo se arma un look, qué lugar ocupan las prendas que se vuelven fetiche y por qué editar el vestidor también es una forma de diseñar. La charla recorrió imágenes de sus colecciones y de su manera de mezclar lo clásico con lo urbano."
+              ],
+              "mobile": [
+                "En una de las fechas, la diseñadora María Cher subió al escenario para hablar de styling: cómo se arma un look, qué lugar ocupan las prendas que se vuelven fetiche y por qué editar el vestidor también es una forma de diseñar.",
+                "La charla recorrió imágenes de sus colecciones y de su manera de mezclar lo clásico con lo urbano."
+              ]
+            },
+            "quote": "Cuatro jueves, cuatro referentes y una misma conversación: cómo se construyen una marca y un estilo.",
+            "videoLabel": "Fragmento de la charla de María Cher",
+            "heroCaption": "Styling Talk, la charla de María Cher en Alcorta Sessions.",
+            "photoAlt": "María Cher hablando con el micrófono en la mano",
+            "closing": "La entrada fue libre y la inscripción se hizo desde ¡appa!, la app de Alcorta, donde además se suma una estrella de Alcorta Exclusive por asistir.",
+            "finalNote": "¿Te la perdiste? Seguí la agenda en Novedades y activá las notificaciones de ¡appa! para enterarte de las próximas fechas."
+          },
+          "eventInfo": {
+            "title": "Datos del evento",
+            "dateLabel": "Cuándo",
+            "dateValue": "Todos los jueves de octubre",
+            "locationLabel": "Dónde",
+            "locationValue": "Alcorta Shopping\nJerónimo Salguero 3172",
+            "entryLabel": "Entrada",
+            "entryValue": "Libre y gratuita, con inscripción en ¡appa!",
+            "starsLabel": "Suma en Alcorta Exclusive",
+            "starsValue": "+1 estrella por asistir",
+            "buttonLabel": "Descargá ¡appa!"
+          },
+          "relatedTitle": "Seguí leyendo",
+          "allNewsLabel": "Ver todas las novedades",
+          "relatedPublications": {
+            "desktop": [
+              {
+                "categoryDate": "BEAUTY, SÁBADO 8/11",
+                "title": "Beauty day con Anastasia Beverly Hills",
+                "href": ""
+              },
+              {
+                "categoryDate": "MODA, 16/10",
+                "title": "Activación Lacoste",
+                "href": ""
+              },
+              {
+                "categoryDate": "MODA, SEPTIEMBRE",
+                "title": "Alcorta en BAFWeek",
+                "href": ""
+              }
+            ],
+            "mobile": [
+              {
+                "categoryDate": "EVENTOS",
+                "title": "Styling Talk, la charla de María Cher en Alcorta Sessions",
+                "href": ""
+              },
+              {
+                "categoryDate": "PROMOCIONES",
+                "title": "Santander: hasta 25% y 6 cuotas",
+                "href": ""
+              },
+              {
+                "categoryDate": "MODA, 16/10",
+                "title": "Activación Lacoste",
+                "href": ""
+              }
+            ]
+          }
+        }
       },
-      {
-        "date": "Nivel 1",
-        "category": "Bienvenida",
-        "title": "Un café de bienvenida en Nespresso",
-        "description": "Retirá tu voucher en el Concierge y disfrutalo en el local del Nivel 1."
-      }
-    ]
-  },
-  "kids": {
-  "title": "Alcorta Kids",
-  "description": "Planes y actividades para los más chicos.",
-  "feature": {
-    "title": "Alcorta Kids",
-    "description": "Juegos, entretenimiento y espacios al aire libre para los más chicos.",
-    "items": [
-      {
-        "title": "Plaza Alcorta",
-        "description": "Juegos al aire libre para los más chicos."
-      },
-      {
-        "title": "Juegos y calesita",
-        "description": "Entretenimiento para toda la familia."
-      },
-      {
-        "title": "Baby Rides",
-        "description": "Cochecitos para pasear. Pedilos en el Concierge del Nivel 1."
-      }
-    ]
-  },
-  "news": [
-    {
-      "date": "Domingos de diciembre",
-      "category": "Alcorta Kids",
-      "title": "Calesita sin cargo todos los domingos",
-      "description": "Una vuelta de regalo para los más chicos, de 15 a 19 h en la Plaza Alcorta."
-    },
-    {
-      "date": "Sábado 13/12",
-      "category": "Taller",
-      "title": "Taller de adornos navideños",
-      "description": "Una tarde para crear y decorar. Cupos limitados, inscripción en ¡appa!."
-    },
-    {
-      "date": "Vacaciones",
-      "category": "Shows",
-      "title": "Títeres y cuentos en el Nivel 3",
-      "description": "Funciones para toda la familia durante las vacaciones de verano."
-    }
-  ]
-},
-"press": {
-  "title": "Alcorta en los medios",
-  "description": "Las últimas notas que salieron sobre Alcorta.",
-  "contactLabel": "Contacto de prensa",
-  "contactUrl": "#",
-  "articles": [
-    {
-      "date": "18/11/2026",
-      "outlet": "La Nación",
-      "title": "Tesla suma un segundo espacio en la Argentina y desembarca en Alcorta",
-      "url": "https://www.lanacion.com.ar/economia/negocios/tesla-suma-un-segundo-espacio-en-la-argentina-y-desembarca-en-un-shopping-porteno-nid18112026/"
-    },
-    {
-      "date": "11/2026",
-      "outlet": "El Economista",
-      "title": "Tesla también tendrá un espacio en Alcorta Shopping",
-      "url": "https://eleconomista.com.ar/autos/tesla-tambien-tendra-una-espacio-alcorta-shopping-n99756"
-    },
-    {
-      "date": "15/10/2026",
-      "outlet": "FashionNetwork",
-      "title": "El shopping Alcorta lanza un ciclo de encuentros con referentes de la moda y los negocios",
-      "url": "https://ar.fashionnetwork.com/news/El-shopping-alcorta-de-buenos-aires-lanza-un-ciclo-de-encuentros-con-referentes-de-la-moda-y-los-negocios,1876007.html"
-    },
-    {
-      "date": "01/10/2026",
-      "outlet": "enRetail",
-      "title": "Alcorta Shopping y X LA VIDA celebraron desfile a beneficio de la AAOC",
-      "url": "https://www.enretail.com/2026/10/01/alcorta-shopping-y-x-la-vida-celebraron-desfile-a-beneficio-de-la-aaoc/"
-    },
-    {
-      "date": "03/09/2026",
-      "outlet": "El Planeta Urbano",
-      "title": "El living rosa de BAFWEEK: el espacio de charlas y tendencias que marcó la semana de la moda",
-      "url": "https://elplanetaurbano.com/2026/09/el-living-rosa-de-bafweek-el-espacio-de-charlas-y-tendencias-que-marco-la-semana-de-la-moda/"
-    },
-    {
-      "date": "04/08/2026",
-      "outlet": "Dossier",
-      "title": "Bullpadel llegó a Alcorta Shopping con Carlos Tevez como embajador",
-      "url": "https://dossiernet.com/articulo/bullpadel-llego-a-alcorta-shopping-con-carlos-tevez-como-embajador/40662"
-    },
-    {
-      "date": "02/04/2026",
-      "outlet": "Mercado",
-      "title": "Alcorta Shopping les da la bienvenida a más de diez marcas internacionales",
-      "url": "https://mercado.com.ar/protagonistas/alcorta-shopping-les-da-la-bienvenida-a-mas-de-diez-marcas-internacionales"
-    }
-  ]
-}
 
 
+  "wishbox": {
+    "category": "Muy Alcorta",
+    "title": "Wish Box: cargá tus facturas y participá por un total look de Magma On The Road",
+    "description": "Cada vez más cerca de tu deseo. Del 1 al 30 de septiembre, cada factura que cargás en ¡appa! te suma deseos.",
+    "date": {
+      "desktop": "1 de septiembre de 2026. Vigencia: del 1 al 30/9/2026",
+      "mobile": "Vigencia: 1 al 30/9/2026"
+    },
+    "backLabel": "Volver a Novedades",
+    "article": {
+      "heroCaption": "Magma On The Road, en Alcorta.",
+      "intro": "Este septiembre, Wish Box te lleva un paso más cerca de tu deseo: cargá tus facturas en ¡appa! y participá por un total look de Magma On The Road.",
+      "participation": {
+        "title": "Cómo participar",
+        "steps": [
+          {
+            "title": "Descargá ¡appa!",
+            "description": {
+              "desktop": "La app de Alcorta, en App Store y Google Play.",
+              "mobile": "La app de Alcorta."
+            }
+          },
+          {
+            "title": "Cargá tus facturas",
+            "description": {
+              "desktop": "Al menos 3 facturas de locales de Alcorta, por un total de $2.000.000 o más. Escaneá el QR del local o cargalas desde Beneficios.",
+              "mobile": "Al menos 3, por $2.000.000 o más, con el QR del local o desde Beneficios."
+            }
+          },
+          {
+            "title": "Sumá deseos",
+            "description": {
+              "desktop": "Cada peso suma 1 deseo. En Magma On The Road, cada peso suma 2.",
+              "mobile": "Cada peso suma 1 deseo; en Magma On The Road, 2."
+            }
+          }
+        ]
+      },
+      "closing": {
+        "desktop": "El 1 de octubre a las 12 h, ante escribano, se cuentan los deseos y gana quien haya sumado más. Si no comprás, también podés participar: mirá cómo en los legales.",
+        "mobile": "El 1 de octubre a las 12 h, ante escribano, se cuentan los deseos y gana quien haya sumado más. También se puede participar sin comprar: mirá cómo en los legales."
+      },
+      "prize": {
+        "title": "El premio: total look Magma On The Road",
+        "products": [
+          "Botas negras de Airstep",
+          "Buzo azul de Anine Bing",
+          "Camisa azul de Anine Bing",
+          "Pantalón khaki arena de Mesdemoiselles",
+          "Vestido Balma de Mesdemoiselles",
+          "Cinturón de cuero de Free People",
+          "Cartera negra de Free People"
+        ]
+      }
+    },
+    "promotionInfo": {
+      "title": "Datos de la promoción",
+      "details": {
+        "validityLabel": "Vigencia",
+        "validity": "Del 1 al 30 de septiembre de 2026",
+        "winnerLabel": "Ganador",
+        "winner": "1 de octubre, 12 h, ante escribano",
+        "minimumLabel": "Mínimo",
+        "minimum": "3 facturas por $2.000.000 o más",
+        "participantsLabel": "Quiénes",
+        "participants": "Mayores de 18 residentes en Argentina"
+      },
+      "appButtonLabel": "Cargá tus facturas en ¡appa!",
+      "appHref": "#",
+      "legalButtonLabel": "Ver legales"
+    },
+    "legal": {
+      "title": "Información legal",
+      "heading": "Términos y condiciones",
+      "content": "Promoción: «Wish Box Alcorta», sin obligación de compra. Organizador: IRSA Inversiones y Representaciones S.A., CUIT 30-52532274-9, con domicilio en Carlos Della Paolera 261, piso 8, Ciudad Autónoma de Buenos Aires (el «Organizador»). Vigencia: desde el 1 de septiembre de 2026 hasta el 30 de septiembre de 2026 inclusive, en Alcorta Shopping, Jerónimo Salguero 3172, CABA. Participantes: personas humanas mayores de 18 años, residentes en la República Argentina, usuarias de la aplicación ¡appa!, que durante la vigencia carguen al menos 3 facturas de compra emitidas por locales del shopping por un monto total mínimo de $2.000.000; el Organizador podrá solicitar la exhibición del DNI para verificar la edad. Mecánica: por cada peso del monto final de cada factura cargada se otorgará 1 (un) deseo; las compras realizadas en Magma On The Road otorgarán 2 (dos) deseos por cada peso. Las facturas se cargan escaneando el código QR del local desde ¡appa! o ingresándolas en la sección «Beneficios», y cada factura podrá cargarse una única vez. Solo serán válidas las facturas emitidas por locales del shopping dentro de la vigencia y cargadas al momento de la compra; quedan excluidas las facturas de Carrefour y Megatlon. Participación sin obligación de compra: quienes no realicen compras podrán acercarse a la administración del shopping, de 14 a 16 h, con un dibujo coloreado del logo del shopping, informar nombre y apellido, DNI, correo electrónico y teléfono, y seguir las redes sociales del shopping; obtendrán 1 (un) deseo, una vez por persona por día. Determinación del ganador: el 1 de octubre de 2026 a las 12 h, en la administración del shopping y ante escribano público, se contabilizarán los deseos acumulados y resultará ganador el participante que haya obtenido la mayor cantidad. No podrán resultar ganadores quienes hayan ganado ediciones anteriores de Wish Box. Premio: un total look de Magma On The Road compuesto por botas negras Airstep (cód. lml01a0322100), buzo azul Aninebing (cód. L0200410801), pantalón khaki arena Mesdemoiselles (cód. lml0210114307), camisa azul Aninebing (cód. L0220011800), vestido Balma Mesdemoiselles (cód. LML0250007301), cinturón de cuero Freepeople (cód. L01A2609100) y cartera negra Freepeople (cód. L0112609100). El premio es personal e intransferible; los gastos e impuestos asociados quedan a cargo del ganador. Los cambios de talle, modelo o color se realizarán por el valor de la prenda y dentro del mes de recibido el premio. El premio no reclamado en término quedará en poder del Organizador. Notificación y entrega: el ganador será notificado por correo electrónico dentro de los 7 días hábiles posteriores al conteo y deberá presentar las facturas cargadas hasta el 15 de octubre de 2026, responder correctamente una pregunta de interés general y exhibir su DNI para acreditar la edad y firmar la recepción del premio; si no respondiera correctamente, perderá el derecho al premio. Responsabilidad: el Organizador no será responsable por daños o perjuicios vinculados con la participación, el retiro o el uso del premio, y el ganador lo libera de toda responsabilidad a esos efectos. Datos personales e imagen: los datos podrán incorporarse a la base de datos de IRSA y utilizarse con fines promocionales con el consentimiento de su titular, en los términos de la Ley 25.326. Los participantes autorizan el uso de su nombre, tipo y número de documento e imagen (fotografía y video) durante un año, sin derecho a compensación. El titular podrá ejercer los derechos de acceso, rectificación y supresión escribiendo a clientes@irsacp.com.ar; la Agencia de Acceso a la Información Pública, órgano de control de la Ley 25.326, atiende las denuncias y reclamos. Facultades del Organizador: podrá modificar la promoción o reemplazar el premio por otro de igual o similar valor, o suspenderla por causas ajenas a su voluntad, sin derecho a reclamo ni compensación; sus decisiones sobre situaciones no previstas serán definitivas. Exclusiones: no podrán participar menores de 18 años, personas no residentes en la República Argentina, empleados del Organizador, locatarios del shopping y sus empleados, personal de las agencias de publicidad vinculadas, ni sus familiares directos en primer grado. Ley aplicable y jurisdicción: la promoción se rige por las leyes de la República Argentina y cualquier controversia se someterá a los Tribunales Nacionales en lo Comercial de la Ciudad Autónoma de Buenos Aires."
+    },
+    "relatedTitle": "Seguí leyendo",
+    "allNewsLabel": "Ver todas las novedades",
+    "relatedPublications": {
+      "desktop": [
+        {
+          "categoryDate": "Eventos, jueves de octubre",
+          "title": "Alcorta Sessions con María Cher",
+          "href": "/es/novedades/evento/alcorta-sessions"
+        },
+        {
+          "categoryDate": "Promociones de los miércoles",
+          "title": "Santander: hasta 25% y 6 cuotas",
+          "href": "#"
+        },
+        {
+          "categoryDate": "Moda, 16/10",
+          "title": "Activación Lacoste",
+          "href": "#"
+        }
+      ],
+      "mobile": [
+        {
+          "categoryDate": "Eventos de octubre",
+          "title": "Alcorta Sessions con María Cher",
+          "href": "/es/novedades/evento/alcorta-sessions"
+        },
+        {
+          "categoryDate": "Promociones de los miércoles",
+          "title": "Santander: hasta 25% y 6 cuotas",
+          "href": "#"
+        },
+        {
+          "categoryDate": "Moda, 16/10",
+          "title": "Activación Lacoste",
+          "href": "#"
+        }
+      ]
+    }
+  }
+
+
+    },
+    "eventInfo": {
+      "title": "Datos del evento",
+      "dateLabel": "Cuándo",
+      "dateValue": "Todos los jueves de octubre",
+      "entryLabel": "Entrada",
+      "entryValue": "Libre y gratuita",
+      "starsLabel": "Estrellas",
+      "starsValue": "1 estrella de Alcorta Exclusive por asistir"
+    }
   }
 }
