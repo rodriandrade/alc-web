@@ -622,16 +622,30 @@
   /* ═══════════════════════ R5 · HEADER ═══════════════════════
    * Mobile 64 (logo + botón menú 48 × 48) · desktop 80, grilla 3 / 6 / 3: logo, menú centrado, ES / EN.
    * En la Home va ENCIMA del video, en blanco (.header-sobre-video). */
-  .header {
-    position: relative; z-index: 3; display: flex; align-items: center; justify-content: space-between;
-    height: var(--spacing-header); padding: 0 8px 0 16px;
+   .header {
+    position: relative;
+    z-index: 3;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: var(--spacing-header);
+    padding: 0 8px 0 16px;
+  
     @variant xl {
-      display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px;
-      height: var(--spacing-header-xl); padding: 0 48px;
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+      height: var(--spacing-header-xl);
+      padding: 0 48px;
+  
+      max-width: 1440px;
+      width: 100%;
+      margin-inline: auto;
+      box-sizing: border-box;
     }
   }
   .header-logo { @variant xl { grid-column: span 3; } }
-  .header-nav { display: none; @variant xl { grid-column: span 6; display: flex; justify-content: center; gap: 24px; } }
+  .header-nav { display: none; @variant xl { grid-column: span 6; display: flex; justify-content: center; gap: 32px; } }
   .header-acciones { display: flex; align-items: center; justify-content: flex-end; @variant xl { grid-column: span 3; } }
   .header-sobre-video { color: var(--color-blanco); }
 
@@ -642,17 +656,20 @@
   white-space: nowrap;
 }
 
+/* Header: navegación */
 .header-nav-link {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
+  height: 48px;
   color: inherit;
   text-decoration: none;
   font-size: 16px;
   line-height: 24px;
   font-weight: 400;
   white-space: nowrap;
-  transition: color 200ms ease;
+  box-shadow: inset 0 -2px 0 transparent;
+  transition: box-shadow 200ms ease;
 }
 
 /* Indicador desplegable */
@@ -660,10 +677,11 @@
   content: "";
   width: 6px;
   height: 6px;
+  flex-shrink: 0;
   border-right: 1px solid currentColor;
   border-bottom: 1px solid currentColor;
   transform: rotate(45deg) translateY(-2px);
-  opacity: 0.55;
+  opacity: 0.6;
   transition:
     transform 200ms ease,
     opacity 200ms ease;
@@ -671,6 +689,7 @@
 
 .header-nav-link:hover {
   color: inherit;
+  box-shadow: inset 0 -2px 0 var(--color-rosa);
 }
 
 .header-nav-link:hover::after {
@@ -785,7 +804,7 @@
     align-items: center;
     justify-content: flex-end;
     gap: 8px;
-    font-size: 12px;
+    font-size: 14px;
     font-weight: 500;
   }
 
@@ -899,7 +918,7 @@
     align-items: center;
     height: 100%;
     box-sizing: border-box;
-    padding-inline: 4px;
+    padding-inline: 0;
     color: var(--color-negro);
     font-size: 16px;
     line-height: 24px;
@@ -943,9 +962,20 @@
     cursor: pointer;
   }
 
-  & > .header .header-nav-link::after {
-    display: none;
+
+  & > .header .header-nav-link {
+    gap: 6px;
   }
+  
+  & > .header .header-nav-link::after {
+    display: block;
+    opacity: 0.6;
+  }
+  
+  & > .header .header-nav-link.is-active::after {
+    transform: rotate(225deg) translateY(-2px);
+  }
+  
 }
 
 @keyframes sabana-entra {

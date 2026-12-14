@@ -11,6 +11,8 @@ type WishBoxLegalProps = {
   };
   heading: string;
   content: string;
+  openLabel: string;
+  closeLabel: string;
 };
 
 const legalHeadings = [
@@ -34,7 +36,9 @@ function renderLegalContent(content: string) {
   const pattern = new RegExp(
     `(${legalHeadings
       .sort((a, b) => b.length - a.length)
-      .map((heading) => heading.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"))
+      .map((heading) =>
+        heading.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+      )
       .join("|")})`,
     "g"
   );
@@ -42,7 +46,7 @@ function renderLegalContent(content: string) {
   return content.split(pattern).map((part, index) => {
     if (legalHeadings.includes(part)) {
       return (
-        <strong key={index} className="font-semibold text-negro">
+        <strong key={index} className="font-bold text-negro">
           {part}
         </strong>
       );
@@ -56,49 +60,74 @@ export function WishBoxLegal({
   title,
   heading,
   content,
+  openLabel,
+  closeLabel,
 }: WishBoxLegalProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
     <section
       id="legales"
-      className="contenedor mb-20 flex flex-col xl:mb-24"
+      className="contenedor mb-20 xl:mb-24"
     >
-      <button
-        type="button"
-        aria-expanded={isOpen}
-        aria-controls="legales-texto"
-        onClick={() => setIsOpen((prev) => !prev)}
-        className={`flex min-h-20 w-full items-center justify-between gap-4 border-y border-negro py-4 text-left xl:min-h-24 ${
-          isOpen ? "border-b-linea" : ""
-        }`}
-      >
-        <span className="flex flex-col gap-1 xl:gap-2">
-          <span className="t-eyebrow text-tinta-secundaria xl:hidden">
-            {title.mobile}
-          </span>
+      {/* Encabezado del acordeón */}
+      <div className="flex min-h-[176px] items-center justify-center bg-[#F7F6F4] px-4 py-8">
+        <div className="flex flex-wrap items-center justify-center gap-6">
+          {/* Títulos */}
+          <div className="flex flex-col gap-2">
+            <span className="t-eyebrow text-center text-tinta-secundaria">
+              <span className="hidden xl:inline">
+                {title.desktop}
+              </span>
 
-          <span className="t-eyebrow hidden text-tinta-secundaria xl:block">
-            {title.desktop}
-          </span>
+              <span className="xl:hidden">
+                {title.mobile}
+              </span>
+            </span>
 
-          <span className="text-[22px] leading-7 font-light tracking-[-0.02em] text-negro xl:text-2xl xl:leading-8">
-            {heading}
-          </span>
-        </span>
+            <h2 className="m-0 text-center text-[28px] leading-9 font-light tracking-[-0.02em] text-negro xl:text-[32px] xl:leading-10">
+              {heading}
+            </h2>
+          </div>
 
-        <span className="flex size-10 shrink-0 items-center justify-center bg-rosa xl:size-12">
-          {isOpen ? (
-            <Subtract size={20} aria-hidden="true" />
-          ) : (
-            <Add size={20} aria-hidden="true" />
-          )}
-        </span>
-      </button>
+          {/* Acciones */}
+          <div className="flex items-center gap-4">
+            <button
+              type="button"
+              aria-expanded={isOpen}
+              aria-controls="legales-texto"
+              onClick={() => setIsOpen((prev) => !prev)}
+              className="text-sm text-tinta-secundaria transition-colors hover:text-negro"
+            >
+              {isOpen ? closeLabel : openLabel}
+            </button>
 
+            <button
+              type="button"
+              aria-label={isOpen ? closeLabel : openLabel}
+              aria-expanded={isOpen}
+              aria-controls="legales-texto"
+              onClick={() => setIsOpen((prev) => !prev)}
+              className={`flex size-16 shrink-0 items-center justify-center transition-colors ${
+                isOpen
+                  ? "bg-negro text-white"
+                  : "bg-rosa text-negro"
+              }`}
+            >
+              {isOpen ? (
+                <Subtract size={20} aria-hidden="true" />
+              ) : (
+                <Add size={20} aria-hidden="true" />
+              )}
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Contenido legal */}
       {isOpen && (
-        <div id="legales-texto">
-          <p className="m-0 border-b border-negro py-6 text-xs leading-5 text-[#2B2B2B] xl:py-8 xl:text-[13px] xl:leading-[22px]">
+        <div id="legales-texto" className="pt-8">
+          <p className="m-0 text-xs leading-5 text-[#2B2B2B] xl:text-[13px] xl:leading-[22px]">
             {renderLegalContent(content)}
           </p>
         </div>

@@ -74,6 +74,7 @@ export default function MegaMenu({
           href={homeHref}
           className="header-logo t-logo"
           aria-label="Alcorta Shopping - Inicio"
+          onClick={onClose}
         >
           Alcorta Shopping
         </Link>
@@ -96,6 +97,7 @@ export default function MegaMenu({
                 aria-expanded={isActive}
                 onMouseEnter={() => onSectionChange(item.id)}
                 onFocus={() => onSectionChange(item.id)}
+                onClick={onClose}
               >
                 {item.label}
               </Link>
@@ -137,7 +139,7 @@ export default function MegaMenu({
             >
               {column.links.map((link) => (
                 <li key={`${link.href}-${link.label}`}>
-                  <Link href={getLocalizedHref(link.href, locale)}>
+                  <Link href={getLocalizedHref(link.href, locale)} onClick={onClose}>
                     {link.label}
                     <ArrowUpRight
                       size={18}
@@ -152,6 +154,7 @@ export default function MegaMenu({
               <Link
                 href={getLocalizedHref(column.action.href, locale)}
                 className="btn btn-lg btn-principal sabana-ver-todo"
+                onClick={onClose}
               >
                 {column.action.label}
                 <ArrowUpRight
@@ -168,6 +171,7 @@ export default function MegaMenu({
             href={getLocalizedHref(section.featured.href, locale)}
             className="sabana-destacada"
             style={{ gridColumn: "span 3" }}
+            onClick={onClose}
           >
             <div className="media">
                 {section.featured.tag && (

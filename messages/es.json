@@ -316,124 +316,126 @@
         }
       },
 
-
-  "wishbox": {
-    "category": "Muy Alcorta",
-    "title": "Wish Box: cargá tus facturas y participá por un total look de Magma On The Road",
-    "description": "Cada vez más cerca de tu deseo. Del 1 al 30 de septiembre, cada factura que cargás en ¡appa! te suma deseos.",
-    "date": {
-      "desktop": "1 de septiembre de 2026. Vigencia: del 1 al 30/9/2026",
-      "mobile": "Vigencia: 1 al 30/9/2026"
-    },
-    "backLabel": "Volver a Novedades",
-    "article": {
-      "heroCaption": "Magma On The Road, en Alcorta.",
-      "intro": "Este septiembre, Wish Box te lleva un paso más cerca de tu deseo: cargá tus facturas en ¡appa! y participá por un total look de Magma On The Road.",
-      "participation": {
-        "title": "Cómo participar",
-        "steps": [
-          {
-            "title": "Descargá ¡appa!",
-            "description": {
-              "desktop": "La app de Alcorta, en App Store y Google Play.",
-              "mobile": "La app de Alcorta."
-            }
+      "wishbox": {
+        "category": "Muy Alcorta",
+        "title": "Wish Box: cargá tus facturas y participá por un total look de Magma On The Road",
+        "description": "Cada vez más cerca de tu deseo. Del 1 al 30 de septiembre, cada factura que cargás en ¡appa! te suma deseos.",
+        "date": {
+          "desktop": "1 de septiembre de 2026. Vigencia: del 1 al 30/9/2026",
+          "mobile": "Vigencia: 1 al 30/9/2026"
+        },
+        "backLabel": "Volver a Novedades",
+        "article": {
+          "heroCaption": "Magma On The Road, en Alcorta.",
+          "intro": "Este septiembre, Wish Box te lleva un paso más cerca de tu deseo: cargá tus facturas en ¡appa! y participá por un total look de Magma On The Road.",
+          "participation": {
+            "title": "Cómo participar",
+            "steps": [
+              {
+                "title": "Descargá ¡appa!",
+                "description": {
+                  "desktop": "La app de Alcorta, en App Store y Google Play.",
+                  "mobile": "La app de Alcorta."
+                }
+              },
+              {
+                "title": "Cargá tus facturas",
+                "description": {
+                  "desktop": "Al menos 3 facturas de locales de Alcorta, por un total de $2.000.000 o más. Escaneá el QR del local o cargalas desde Beneficios.",
+                  "mobile": "Al menos 3, por $2.000.000 o más, con el QR del local o desde Beneficios."
+                }
+              },
+              {
+                "title": "Sumá deseos",
+                "description": {
+                  "desktop": "Cada peso suma 1 deseo. En Magma On The Road, cada peso suma 2.",
+                  "mobile": "Cada peso suma 1 deseo; en Magma On The Road, 2."
+                }
+              }
+            ]
           },
-          {
-            "title": "Cargá tus facturas",
-            "description": {
-              "desktop": "Al menos 3 facturas de locales de Alcorta, por un total de $2.000.000 o más. Escaneá el QR del local o cargalas desde Beneficios.",
-              "mobile": "Al menos 3, por $2.000.000 o más, con el QR del local o desde Beneficios."
-            }
+          "closing": {
+            "desktop": "El 1 de octubre a las 12 h, ante escribano, se cuentan los deseos y gana quien haya sumado más. Si no comprás, también podés participar: mirá cómo en los legales.",
+            "mobile": "El 1 de octubre a las 12 h, ante escribano, se cuentan los deseos y gana quien haya sumado más. También se puede participar sin comprar: mirá cómo en los legales."
           },
-          {
-            "title": "Sumá deseos",
-            "description": {
-              "desktop": "Cada peso suma 1 deseo. En Magma On The Road, cada peso suma 2.",
-              "mobile": "Cada peso suma 1 deseo; en Magma On The Road, 2."
-            }
+          "prize": {
+            "title": "El premio: total look Magma On The Road",
+            "products": [
+              "Botas negras de Airstep",
+              "Buzo azul de Anine Bing",
+              "Camisa azul de Anine Bing",
+              "Pantalón khaki arena de Mesdemoiselles",
+              "Vestido Balma de Mesdemoiselles",
+              "Cinturón de cuero de Free People",
+              "Cartera negra de Free People"
+            ]
           }
-        ]
-      },
-      "closing": {
-        "desktop": "El 1 de octubre a las 12 h, ante escribano, se cuentan los deseos y gana quien haya sumado más. Si no comprás, también podés participar: mirá cómo en los legales.",
-        "mobile": "El 1 de octubre a las 12 h, ante escribano, se cuentan los deseos y gana quien haya sumado más. También se puede participar sin comprar: mirá cómo en los legales."
-      },
-      "prize": {
-        "title": "El premio: total look Magma On The Road",
-        "products": [
-          "Botas negras de Airstep",
-          "Buzo azul de Anine Bing",
-          "Camisa azul de Anine Bing",
-          "Pantalón khaki arena de Mesdemoiselles",
-          "Vestido Balma de Mesdemoiselles",
-          "Cinturón de cuero de Free People",
-          "Cartera negra de Free People"
-        ]
+        },
+        "promotionInfo": {
+          "title": "Datos de la promoción",
+          "details": {
+            "validityLabel": "Vigencia",
+            "validity": "Del 1 al 30 de septiembre de 2026",
+            "winnerLabel": "Ganador",
+            "winner": "1 de octubre, 12 h, ante escribano",
+            "minimumLabel": "Mínimo",
+            "minimum": "3 facturas por $2.000.000 o más",
+            "participantsLabel": "Quiénes",
+            "participants": "Mayores de 18 residentes en Argentina"
+          },
+          "appButtonLabel": "Cargá tus facturas en ¡appa!",
+          "appHref": "#",
+          "legalButtonLabel": "Ver legales"
+        },
+        "legal": {
+          "title": {
+            "desktop": "Legales de Wish Box Alcorta",
+            "mobile": "Legales"
+          },
+          "heading": "Términos y condiciones",
+          "openLabel": "Ver legales",
+          "closeLabel": "Cerrar",
+          "content": "..."
+        },
+        "relatedTitle": "Seguí leyendo",
+        "allNewsLabel": "Ver todas las novedades",
+        "relatedPublications": {
+          "desktop": [
+            {
+              "categoryDate": "Eventos, jueves de octubre",
+              "title": "Alcorta Sessions con María Cher",
+              "href": "/es/novedades/evento/alcorta-sessions"
+            },
+            {
+              "categoryDate": "Promociones de los miércoles",
+              "title": "Santander: hasta 25% y 6 cuotas",
+              "href": "#"
+            },
+            {
+              "categoryDate": "Moda, 16/10",
+              "title": "Activación Lacoste",
+              "href": "#"
+            }
+          ],
+          "mobile": [
+            {
+              "categoryDate": "Eventos de octubre",
+              "title": "Alcorta Sessions con María Cher",
+              "href": "/es/novedades/evento/alcorta-sessions"
+            },
+            {
+              "categoryDate": "Promociones de los miércoles",
+              "title": "Santander: hasta 25% y 6 cuotas",
+              "href": "#"
+            },
+            {
+              "categoryDate": "Moda, 16/10",
+              "title": "Activación Lacoste",
+              "href": "#"
+            }
+          ]
+        }
       }
-    },
-    "promotionInfo": {
-      "title": "Datos de la promoción",
-      "details": {
-        "validityLabel": "Vigencia",
-        "validity": "Del 1 al 30 de septiembre de 2026",
-        "winnerLabel": "Ganador",
-        "winner": "1 de octubre, 12 h, ante escribano",
-        "minimumLabel": "Mínimo",
-        "minimum": "3 facturas por $2.000.000 o más",
-        "participantsLabel": "Quiénes",
-        "participants": "Mayores de 18 residentes en Argentina"
-      },
-      "appButtonLabel": "Cargá tus facturas en ¡appa!",
-      "appHref": "#",
-      "legalButtonLabel": "Ver legales"
-    },
-    "legal": {
-      "title": "Información legal",
-      "heading": "Términos y condiciones",
-      "content": "Promoción: «Wish Box Alcorta», sin obligación de compra. Organizador: IRSA Inversiones y Representaciones S.A., CUIT 30-52532274-9, con domicilio en Carlos Della Paolera 261, piso 8, Ciudad Autónoma de Buenos Aires (el «Organizador»). Vigencia: desde el 1 de septiembre de 2026 hasta el 30 de septiembre de 2026 inclusive, en Alcorta Shopping, Jerónimo Salguero 3172, CABA. Participantes: personas humanas mayores de 18 años, residentes en la República Argentina, usuarias de la aplicación ¡appa!, que durante la vigencia carguen al menos 3 facturas de compra emitidas por locales del shopping por un monto total mínimo de $2.000.000; el Organizador podrá solicitar la exhibición del DNI para verificar la edad. Mecánica: por cada peso del monto final de cada factura cargada se otorgará 1 (un) deseo; las compras realizadas en Magma On The Road otorgarán 2 (dos) deseos por cada peso. Las facturas se cargan escaneando el código QR del local desde ¡appa! o ingresándolas en la sección «Beneficios», y cada factura podrá cargarse una única vez. Solo serán válidas las facturas emitidas por locales del shopping dentro de la vigencia y cargadas al momento de la compra; quedan excluidas las facturas de Carrefour y Megatlon. Participación sin obligación de compra: quienes no realicen compras podrán acercarse a la administración del shopping, de 14 a 16 h, con un dibujo coloreado del logo del shopping, informar nombre y apellido, DNI, correo electrónico y teléfono, y seguir las redes sociales del shopping; obtendrán 1 (un) deseo, una vez por persona por día. Determinación del ganador: el 1 de octubre de 2026 a las 12 h, en la administración del shopping y ante escribano público, se contabilizarán los deseos acumulados y resultará ganador el participante que haya obtenido la mayor cantidad. No podrán resultar ganadores quienes hayan ganado ediciones anteriores de Wish Box. Premio: un total look de Magma On The Road compuesto por botas negras Airstep (cód. lml01a0322100), buzo azul Aninebing (cód. L0200410801), pantalón khaki arena Mesdemoiselles (cód. lml0210114307), camisa azul Aninebing (cód. L0220011800), vestido Balma Mesdemoiselles (cód. LML0250007301), cinturón de cuero Freepeople (cód. L01A2609100) y cartera negra Freepeople (cód. L0112609100). El premio es personal e intransferible; los gastos e impuestos asociados quedan a cargo del ganador. Los cambios de talle, modelo o color se realizarán por el valor de la prenda y dentro del mes de recibido el premio. El premio no reclamado en término quedará en poder del Organizador. Notificación y entrega: el ganador será notificado por correo electrónico dentro de los 7 días hábiles posteriores al conteo y deberá presentar las facturas cargadas hasta el 15 de octubre de 2026, responder correctamente una pregunta de interés general y exhibir su DNI para acreditar la edad y firmar la recepción del premio; si no respondiera correctamente, perderá el derecho al premio. Responsabilidad: el Organizador no será responsable por daños o perjuicios vinculados con la participación, el retiro o el uso del premio, y el ganador lo libera de toda responsabilidad a esos efectos. Datos personales e imagen: los datos podrán incorporarse a la base de datos de IRSA y utilizarse con fines promocionales con el consentimiento de su titular, en los términos de la Ley 25.326. Los participantes autorizan el uso de su nombre, tipo y número de documento e imagen (fotografía y video) durante un año, sin derecho a compensación. El titular podrá ejercer los derechos de acceso, rectificación y supresión escribiendo a clientes@irsacp.com.ar; la Agencia de Acceso a la Información Pública, órgano de control de la Ley 25.326, atiende las denuncias y reclamos. Facultades del Organizador: podrá modificar la promoción o reemplazar el premio por otro de igual o similar valor, o suspenderla por causas ajenas a su voluntad, sin derecho a reclamo ni compensación; sus decisiones sobre situaciones no previstas serán definitivas. Exclusiones: no podrán participar menores de 18 años, personas no residentes en la República Argentina, empleados del Organizador, locatarios del shopping y sus empleados, personal de las agencias de publicidad vinculadas, ni sus familiares directos en primer grado. Ley aplicable y jurisdicción: la promoción se rige por las leyes de la República Argentina y cualquier controversia se someterá a los Tribunales Nacionales en lo Comercial de la Ciudad Autónoma de Buenos Aires."
-    },
-    "relatedTitle": "Seguí leyendo",
-    "allNewsLabel": "Ver todas las novedades",
-    "relatedPublications": {
-      "desktop": [
-        {
-          "categoryDate": "Eventos, jueves de octubre",
-          "title": "Alcorta Sessions con María Cher",
-          "href": "/es/novedades/evento/alcorta-sessions"
-        },
-        {
-          "categoryDate": "Promociones de los miércoles",
-          "title": "Santander: hasta 25% y 6 cuotas",
-          "href": "#"
-        },
-        {
-          "categoryDate": "Moda, 16/10",
-          "title": "Activación Lacoste",
-          "href": "#"
-        }
-      ],
-      "mobile": [
-        {
-          "categoryDate": "Eventos de octubre",
-          "title": "Alcorta Sessions con María Cher",
-          "href": "/es/novedades/evento/alcorta-sessions"
-        },
-        {
-          "categoryDate": "Promociones de los miércoles",
-          "title": "Santander: hasta 25% y 6 cuotas",
-          "href": "#"
-        },
-        {
-          "categoryDate": "Moda, 16/10",
-          "title": "Activación Lacoste",
-          "href": "#"
-        }
-      ]
-    }
-  }
-
-
     },
     "eventInfo": {
       "title": "Datos del evento",
