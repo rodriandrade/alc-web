@@ -13,89 +13,89 @@
       "brands": "Descubrí las marcas",
       "directions": "Cómo llegar"
     },
-"brands": {
-  "title": "Encontrá tu marca",
-  "description": "Filtrá por nivel, rubro o para quién buscás",
-  "searchLabel": "Buscar",
-  "searchPlaceholder": "Buscá una marca o local",
-  "levelLabel": "Nivel",
-  "categoryLabel": "Rubro",
-  "audienceLabel": "Para quién",
-  "allLevelsLabel": "Todos",
-  "resultsLabel": "marcas",
-  "loadMoreLabel": "Ver todas",
-  "emptyMessage": "No encontramos marcas con esos filtros.",
-  "levels": [
-    { "label": "0", "value": "0" },
-    { "label": "1", "value": "1" },
-    { "label": "2", "value": "2" },
-    { "label": "3", "value": "3" }
-  ],
-  "categories": [
-    { "label": "Moda", "value": "fashion" },
-    { "label": "Gastronomía", "value": "gastronomy" },
-    { "label": "Autocuidado", "value": "personal-care" },
-    { "label": "Entretenimiento", "value": "entertainment" },
-    { "label": "Deco", "value": "home" },
-    { "label": "Servicios", "value": "services" },
-    { "label": "Góndolas", "value": "gondolas" }
-  ],
-  "audiences": [
-    { "label": "Mujer", "value": "women" },
-    { "label": "Hombre", "value": "men" },
-    { "label": "Niños", "value": "kids" },
-    { "label": "Unisex", "value": "unisex" }
-  ]
-},
-"news": {
-  "title": "Novedades",
-  "description": "Eventos, lanzamientos y beneficios de la temporada.",
-  "tabsLabel": "Categorías de novedades",
-  "categories": [
-    { "label": "Promos", "href": "/novedades?categoria=promos" },
-    { "label": "Wish Box", "href": "/novedades?categoria=wishBox" },
-    { "label": "Eventos", "href": "/novedades?categoria=events" },
-    { "label": "Turistas", "href": "/novedades?categoria=tourists" },
-    { "label": "Alcorta Kids", "href": "/novedades?categoria=kids" },
-    { "label": "Prensa", "href": "/novedades?categoria=press" }
-  ],
-  "feature": {
-    "dateLabel": "Jueves de octubre",
-    "title": "Alcorta Sessions",
-    "image": "",
-    "imageAlt": "María Cher en Alcorta Sessions",
-    "readLabel": "Leer la nota",
-    "href": "/novedades"
-  },
-  "items": [
-    {
-      "category": "Novedades",
-      "title": "PV27 — Season of Icons",
-      "image": "",
-      "imageAlt": "Novedades PV27",
-      "imagePosition": "50% 70%",
-      "href": "/novedades"
+    "brands": {
+      "title": "Encontrá tu marca",
+      "description": "Filtrá por nivel, rubro o para quién buscás",
+      "searchLabel": "Buscar",
+      "searchPlaceholder": "Buscá una marca o local",
+      "levelLabel": "Nivel",
+      "categoryLabel": "Rubro",
+      "audienceLabel": "Para quién",
+      "allLevelsLabel": "Todos",
+      "resultsLabel": "marcas",
+      "loadMoreLabel": "Ver todas",
+      "emptyMessage": "No encontramos marcas con esos filtros.",
+      "levels": [
+        { "label": "0", "value": "0" },
+        { "label": "1", "value": "1" },
+        { "label": "2", "value": "2" },
+        { "label": "3", "value": "3" }
+      ],
+      "categories": [
+        { "label": "Moda", "value": "fashion" },
+        { "label": "Gastronomía", "value": "gastronomy" },
+        { "label": "Autocuidado", "value": "personal-care" },
+        { "label": "Entretenimiento", "value": "entertainment" },
+        { "label": "Deco", "value": "home" },
+        { "label": "Servicios", "value": "services" },
+        { "label": "Góndolas", "value": "gondolas" }
+      ],
+      "audiences": [
+        { "label": "Mujer", "value": "women" },
+        { "label": "Hombre", "value": "men" },
+        { "label": "Niños", "value": "kids" },
+        { "label": "Unisex", "value": "unisex" }
+      ]
     },
-    {
-      "category": "Promociones",
-      "title": "Las promos bancarias del mes",
-      "image": "",
-      "imageAlt": "Promociones bancarias",
-      "imagePosition": "50% 6%",
-      "href": "/novedades"
+    "news": {
+      "title": "Novedades",
+      "description": "Eventos, lanzamientos y beneficios de la temporada.",
+      "tabsLabel": "Categorías de novedades",
+      "categories": [
+        { "label": "Promos", "href": "/novedades?categoria=promos" },
+        { "label": "Wish Box", "href": "/novedades?categoria=wishBox" },
+        { "label": "Eventos", "href": "/novedades?categoria=events" },
+        { "label": "Turistas", "href": "/novedades?categoria=tourists" },
+        { "label": "Alcorta Kids", "href": "/novedades?categoria=kids" },
+        { "label": "Prensa", "href": "/novedades?categoria=press" }
+      ],
+      "feature": {
+        "dateLabel": "Jueves de octubre",
+        "title": "Alcorta Sessions",
+        "image": "",
+        "imageAlt": "María Cher en Alcorta Sessions",
+        "readLabel": "Leer la nota",
+        "href": "/novedades"
+      },
+      "items": [
+        {
+          "category": "Novedades",
+          "title": "PV27 — Season of Icons",
+          "image": "",
+          "imageAlt": "Novedades PV27",
+          "imagePosition": "50% 70%",
+          "href": "/novedades"
+        },
+        {
+          "category": "Promociones",
+          "title": "Las promos bancarias del mes",
+          "image": "",
+          "imageAlt": "Promociones bancarias",
+          "imagePosition": "50% 6%",
+          "href": "/novedades"
+        },
+        {
+          "category": "Prensa",
+          "title": "Más de diez marcas internacionales llegan a Alcorta",
+          "image": "",
+          "imageAlt": "Marcas internacionales en Alcorta Shopping",
+          "imagePosition": "50% 45%",
+          "href": "/novedades"
+        }
+      ],
+      "viewAllLabel": "Ver todas las novedades",
+      "viewAllHref": "/novedades"
     },
-    {
-      "category": "Prensa",
-      "title": "Más de diez marcas internacionales llegan a Alcorta",
-      "image": "",
-      "imageAlt": "Marcas internacionales en Alcorta Shopping",
-      "imagePosition": "50% 45%",
-      "href": "/novedades"
-    }
-  ],
-  "viewAllLabel": "Ver todas las novedades",
-  "viewAllHref": "/novedades"
-},
     "alcortaExclusive": {
       "label": "Alcorta Exclusive × ¡appa!",
       "title": "Cada visita suma.",

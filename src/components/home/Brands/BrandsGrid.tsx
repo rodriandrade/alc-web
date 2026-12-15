@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useEffect, useState } from "react";
+import { useState } from "react";
 
 import type { Brand, BrandsContent } from "./types";
 
@@ -12,10 +12,6 @@ type BrandsGridProps = {
 
 export function BrandsGrid({ content, brands }: BrandsGridProps) {
   const [expanded, setExpanded] = useState(false);
-
-  useEffect(() => {
-    setExpanded(false);
-  }, [brands]);
 
   const showMore = brands.length > 8;
   const loadMoreClass =

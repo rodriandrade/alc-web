@@ -103,6 +103,10 @@ export function Brands({ content, brands }: BrandsProps) {
         />
 
         <BrandsGrid
+          key={JSON.stringify([
+            filters,
+            filteredBrands.map((brand) => brand.id),
+          ])}
           content={content}
           brands={filteredBrands}
         />

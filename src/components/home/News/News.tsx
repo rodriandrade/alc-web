@@ -1,5 +1,6 @@
 
 import { SectionHeader } from "@/components/ui/SectionHeader";
+import { Button } from "@/components/ui/Button";
 import { NewsFeature } from "./NewsFeature";
 import { NewsList } from "./NewsList";
 import { NewsTabs } from "./NewsTabs";
@@ -24,15 +25,21 @@ export function News({ content }: NewsProps) {
 
       <div className="home-news-layout">
         <NewsFeature content={content.feature} />
-        <NewsList items={content.items} />
-      </div>
 
-      <a
-        href={content.viewAllHref}
-        className="home-news-view-all"
-      >
-        {content.viewAllLabel}
-      </a>
+        <div className="home-news-secondary">
+          <NewsList items={content.items} />
+
+          <Button
+            href={content.viewAllHref}
+            variant="destacado"
+            size="lg"
+            showArrow
+            fullWidthMobile
+          >
+            {content.viewAllLabel}
+          </Button>
+        </div>
+      </div>
     </section>
   );
 }
