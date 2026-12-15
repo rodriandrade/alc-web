@@ -13,16 +13,110 @@
       "brands": "Discover our brands",
       "directions": "How to get here"
     },
+    "brands": {
+  "title": "Find your brand",
+  "description": "Filter by level, category or who you're shopping for",
+  "searchLabel": "Search",
+  "searchPlaceholder": "Search for a brand or store",
+  "levelLabel": "Level",
+  "categoryLabel": "Category",
+  "audienceLabel": "Who it's for",
+  "allLevelsLabel": "All",
+  "resultsLabel": "brands",
+  "loadMoreLabel": "View all",
+  "emptyMessage": "We couldn't find any brands matching those filters.",
+  "levels": [
+    { "label": "0", "value": "0" },
+    { "label": "1", "value": "1" },
+    { "label": "2", "value": "2" },
+    { "label": "3", "value": "3" }
+  ],
+  "categories": [
+    { "label": "Fashion", "value": "fashion" },
+    { "label": "Food & Dining", "value": "gastronomy" },
+    { "label": "Personal Care", "value": "personal-care" },
+    { "label": "Entertainment", "value": "entertainment" },
+    { "label": "Home & Decor", "value": "home" },
+    { "label": "Services", "value": "services" },
+    { "label": "Gondolas", "value": "gondolas" }
+  ],
+  "audiences": [
+    { "label": "Women", "value": "women" },
+    { "label": "Men", "value": "men" },
+    { "label": "Kids", "value": "kids" },
+    { "label": "Unisex", "value": "unisex" }
+  ]
+},
     "news": {
       "title": "News",
       "viewAll": "View all news"
     },
+
+    "alcortaExclusive": {
+      "label": "Alcorta Exclusive × ¡appa!",
+      "title": "Every visit adds up.",
+      "description": "Earn stars with the things you already do at Alcorta and unlock benefits at your favorite brands.",
+      "primaryButton": "Discover Alcorta Exclusive",
+      "secondaryButton": "Download ¡appa!",
+      "appaUrl": "#",
+      "steps": [
+        {
+          "title": "Download ¡appa!",
+          "description": "And choose Alcorta as your shopping destination.",
+          "mobileDescription": "and choose Alcorta.",
+          "icon": "download"
+        },
+        {
+          "title": "Earn stars",
+          "description": "With your receipts, parking and events.",
+          "mobileDescription": "with receipts, parking and events.",
+          "icon": "star"
+        },
+        {
+          "title": "Level up",
+          "description": "And unlock more discounts and benefits.",
+          "mobileDescription": "and unlock benefits.",
+          "icon": "tag"
+        }
+      ]
+    },
     "newsletter": {
       "title": "Stay informed"
     },
-    "contact": {
-      "title": "Contact us"
+"contact": {
+  "title": "Get in touch",
+  "description": "You can also visit us at the Level 1 Concierge.",
+  "items": [
+    {
+      "label": "Phone",
+      "mobileLabel": "Phone",
+      "value": "0800 222 2299",
+      "mobileValue": "0800 222 2299",
+      "href": "tel:08002222299"
+    },
+    {
+      "label": "Address",
+      "mobileLabel": "Address",
+      "value": "3172 Jerónimo Salguero Street\nC1425, Buenos Aires",
+      "mobileValue": "3172 Jerónimo Salguero St., C1425",
+      "href": ""
+    },
+    {
+      "label": "Business hours",
+      "mobileLabel": "Hours",
+      "value": "Every day\n10 am to 9 pm",
+      "mobileValue": "Every day, 10 am to 9 pm",
+      "href": ""
+    },
+    {
+      "label": "Indoor and outdoor dining",
+      "mobileLabel": "Dining",
+      "value": "Every day\n9 am to 1 am",
+      "mobileValue": "Every day, 9 am to 1 am",
+      "href": ""
     }
+  ]
+}
   },
   "footer": {
     "contact": "Contact",
@@ -276,127 +370,125 @@
           "starsLabel": "Earn with Alcorta Exclusive",
           "starsValue": "+1 star for attending",
           "buttonLabel": "Download ¡appa!"
-        },        
+        },
         "relatedTitle": "Keep reading"
       }
     },
-  "wishbox": {
-    "category": "Very Alcorta",
-    "title": "Wish Box: upload your receipts and enter to win a complete Magma On The Road look",
-    "description": "One step closer to your wish. From September 1 to 30, every receipt you upload to ¡appa! earns you entries.",
-    "date": {
-      "desktop": "September 1, 2026. Promotion valid from September 1 to 30, 2026",
-      "mobile": "Valid from September 1 to 30, 2026"
-    },
-    "backLabel": "Back to News",
-    "article": {
-      "heroCaption": "Magma On The Road, at Alcorta.",
-      "intro": "This September, Wish Box brings you one step closer to your wish: upload your receipts to ¡appa! and enter to win a complete Magma On The Road look.",
-      "participation": {
-        "title": "How to participate",
-        "steps": [
-          {
-            "title": "Download ¡appa!",
-            "description": {
-              "desktop": "Alcorta's app, available on the App Store and Google Play.",
-              "mobile": "Alcorta's app."
+    "wishbox": {
+      "category": "Very Alcorta",
+      "title": "Wish Box: upload your receipts and enter to win a complete Magma On The Road look",
+      "description": "One step closer to your wish. From September 1 to 30, every receipt you upload to ¡appa! earns you entries.",
+      "date": {
+        "desktop": "September 1, 2026. Promotion valid from September 1 to 30, 2026",
+        "mobile": "Valid from September 1 to 30, 2026"
+      },
+      "backLabel": "Back to News",
+      "article": {
+        "heroCaption": "Magma On The Road, at Alcorta.",
+        "intro": "This September, Wish Box brings you one step closer to your wish: upload your receipts to ¡appa! and enter to win a complete Magma On The Road look.",
+        "participation": {
+          "title": "How to participate",
+          "steps": [
+            {
+              "title": "Download ¡appa!",
+              "description": {
+                "desktop": "Alcorta's app, available on the App Store and Google Play.",
+                "mobile": "Alcorta's app."
+              }
+            },
+            {
+              "title": "Upload your receipts",
+              "description": {
+                "desktop": "At least 3 receipts from Alcorta stores, totaling $2,000,000 or more. Scan the store's QR code or upload them through Benefits.",
+                "mobile": "At least 3 receipts totaling $2,000,000 or more, using the store's QR code or the Benefits section."
+              }
+            },
+            {
+              "title": "Earn entries",
+              "description": {
+                "desktop": "Every peso earns 1 entry. At Magma On The Road, every peso earns 2.",
+                "mobile": "Every peso earns 1 entry; at Magma On The Road, 2."
+              }
             }
+          ]
+        },
+        "closing": {
+          "desktop": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: find out how in the legal terms.",
+          "mobile": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: see the legal terms."
+        },
+        "prize": {
+          "title": "The prize: a complete Magma On The Road look",
+          "products": [
+            "Black Airstep boots",
+            "Blue Anine Bing sweatshirt",
+            "Blue Anine Bing shirt",
+            "Sand khaki Mesdemoiselles trousers",
+            "Mesdemoiselles Balma dress",
+            "Free People leather belt",
+            "Black Free People bag"
+          ]
+        }
+      },
+      "promotionInfo": {
+        "title": "Promotion details",
+        "details": {
+          "validityLabel": "Validity",
+          "validity": "September 1 to 30, 2026",
+          "winnerLabel": "Winner",
+          "winner": "October 1, 12 pm, in the presence of a notary",
+          "minimumLabel": "Minimum",
+          "minimum": "3 receipts totaling $2,000,000 or more",
+          "participantsLabel": "Eligibility",
+          "participants": "Argentina residents aged 18 or over"
+        },
+        "appButtonLabel": "Upload your receipts to ¡appa!",
+        "appHref": "#",
+        "legalButtonLabel": "View legal terms"
+      },
+      "legal": {
+        "title": "Legal information",
+        "heading": "Terms and conditions",
+        "content": "Promotion: “Wish Box Alcorta”, with no purchase necessary. Organizer: IRSA Inversiones y Representaciones S.A., CUIT 30-52532274-9, with registered address at Carlos Della Paolera 261, 8th floor, Autonomous City of Buenos Aires (the “Organizer”). Validity: from September 1, 2026 through September 30, 2026 inclusive, at Alcorta Shopping, Jerónimo Salguero 3172, CABA. Participants: individuals over 18 years of age, residing in the Argentine Republic and users of the ¡appa! application, who during the promotion period upload at least 3 purchase receipts issued by shopping center stores for a minimum total amount of $2,000,000; the Organizer may request presentation of an ID to verify age. Mechanics: each peso of the final amount of each uploaded receipt will grant 1 (one) entry; purchases made at Magma On The Road will grant 2 (two) entries for each peso. Receipts must be uploaded by scanning the store's QR code through ¡appa! or entering them in the “Benefits” section. Each receipt may be uploaded only once. Only receipts issued by shopping center stores during the promotion period and uploaded at the time of purchase will be valid; Carrefour and Megatlon receipts are excluded. Participation without purchase: people who do not make purchases may visit the shopping center administration between 2 pm and 4 pm with a colored drawing of the shopping center logo, provide their first and last name, ID number, email address and telephone number, and follow the shopping center's social media accounts; they will receive 1 (one) entry, once per person per day. Winner selection: on October 1, 2026 at 12 pm, at the shopping center administration and in the presence of a public notary, the accumulated entries will be counted and the participant with the highest number of entries will be declared the winner. Previous Wish Box winners are not eligible to win. Prize: a complete Magma On The Road look consisting of black Airstep boots (code lml01a0322100), blue Aninebing sweatshirt (code L0200410801), sand khaki Mesdemoiselles trousers (code lml0210114307), blue Aninebing shirt (code L0220011800), Mesdemoiselles Balma dress (code LML0250007301), Freepeople leather belt (code L01A2609100) and black Freepeople bag (code L0112609100). The prize is personal and non-transferable; any related expenses and taxes will be borne by the winner. Size, model or color exchanges will be made for the value of the garment and within one month of receiving the prize. Any prize not claimed within the established period will remain the property of the Organizer. Notification and delivery: the winner will be notified by email within 7 business days following the count and must present the receipts uploaded by October 15, 2026, correctly answer a general knowledge question, present their ID to verify their age and sign the prize receipt; if they do not answer correctly, they will forfeit the right to the prize. Liability: the Organizer shall not be liable for damages or losses related to participation, collection or use of the prize, and the winner releases the Organizer from all liability in this regard. Personal data and image: data may be incorporated into IRSA's database and used for promotional purposes with the data subject's consent, under the terms of Law 25,326. Participants authorize the use of their name, type and number of identification document, and image (photography and video) for one year, without compensation. Data subjects may exercise their rights of access, rectification and deletion by writing to clientes@irsacp.com.ar; the Agency for Access to Public Information, the supervisory authority under Law 25,326, handles complaints and claims. Organizer's powers: the Organizer may modify the promotion or replace the prize with another of equal or similar value, or suspend it for reasons beyond its control, without any right to claim or compensation; its decisions on unforeseen situations will be final. Exclusions: persons under 18, non-residents of the Argentine Republic, employees of the Organizer, shopping center tenants and their employees, personnel of associated advertising agencies, and their direct first-degree relatives may not participate. Governing law and jurisdiction: the promotion is governed by the laws of the Argentine Republic and any dispute will be submitted to the National Commercial Courts of the Autonomous City of Buenos Aires."
+      },
+      "relatedTitle": "Keep reading",
+      "allNewsLabel": "See all news",
+      "relatedPublications": {
+        "desktop": [
+          {
+            "categoryDate": "Events, Thursdays in October",
+            "title": "Alcorta Sessions with María Cher",
+            "href": "/en/novedades/evento/alcorta-sessions"
           },
           {
-            "title": "Upload your receipts",
-            "description": {
-              "desktop": "At least 3 receipts from Alcorta stores, totaling $2,000,000 or more. Scan the store's QR code or upload them through Benefits.",
-              "mobile": "At least 3 receipts totaling $2,000,000 or more, using the store's QR code or the Benefits section."
-            }
+            "categoryDate": "Wednesday promotions",
+            "title": "Santander: up to 25% off and 6 installments",
+            "href": "#"
           },
           {
-            "title": "Earn entries",
-            "description": {
-              "desktop": "Every peso earns 1 entry. At Magma On The Road, every peso earns 2.",
-              "mobile": "Every peso earns 1 entry; at Magma On The Road, 2."
-            }
+            "categoryDate": "Fashion, October 16",
+            "title": "Lacoste activation",
+            "href": "#"
+          }
+        ],
+        "mobile": [
+          {
+            "categoryDate": "October events",
+            "title": "Alcorta Sessions with María Cher",
+            "href": "/en/novedades/evento/alcorta-sessions"
+          },
+          {
+            "categoryDate": "Wednesday promotions",
+            "title": "Santander: up to 25% off and 6 installments",
+            "href": "#"
+          },
+          {
+            "categoryDate": "Fashion, October 16",
+            "title": "Lacoste activation",
+            "href": "#"
           }
         ]
-      },
-      "closing": {
-        "desktop": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: find out how in the legal terms.",
-        "mobile": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: see the legal terms."
-      },
-      "prize": {
-        "title": "The prize: a complete Magma On The Road look",
-        "products": [
-          "Black Airstep boots",
-          "Blue Anine Bing sweatshirt",
-          "Blue Anine Bing shirt",
-          "Sand khaki Mesdemoiselles trousers",
-          "Mesdemoiselles Balma dress",
-          "Free People leather belt",
-          "Black Free People bag"
-        ]
       }
-    },
-    "promotionInfo": {
-      "title": "Promotion details",
-      "details": {
-        "validityLabel": "Validity",
-        "validity": "September 1 to 30, 2026",
-        "winnerLabel": "Winner",
-        "winner": "October 1, 12 pm, in the presence of a notary",
-        "minimumLabel": "Minimum",
-        "minimum": "3 receipts totaling $2,000,000 or more",
-        "participantsLabel": "Eligibility",
-        "participants": "Argentina residents aged 18 or over"
-      },
-      "appButtonLabel": "Upload your receipts to ¡appa!",
-      "appHref": "#",
-      "legalButtonLabel": "View legal terms"
-    },
-    "legal": {
-      "title": "Legal information",
-      "heading": "Terms and conditions",
-      "content": "Promotion: “Wish Box Alcorta”, with no purchase necessary. Organizer: IRSA Inversiones y Representaciones S.A., CUIT 30-52532274-9, with registered address at Carlos Della Paolera 261, 8th floor, Autonomous City of Buenos Aires (the “Organizer”). Validity: from September 1, 2026 through September 30, 2026 inclusive, at Alcorta Shopping, Jerónimo Salguero 3172, CABA. Participants: individuals over 18 years of age, residing in the Argentine Republic and users of the ¡appa! application, who during the promotion period upload at least 3 purchase receipts issued by shopping center stores for a minimum total amount of $2,000,000; the Organizer may request presentation of an ID to verify age. Mechanics: each peso of the final amount of each uploaded receipt will grant 1 (one) entry; purchases made at Magma On The Road will grant 2 (two) entries for each peso. Receipts must be uploaded by scanning the store's QR code through ¡appa! or entering them in the “Benefits” section. Each receipt may be uploaded only once. Only receipts issued by shopping center stores during the promotion period and uploaded at the time of purchase will be valid; Carrefour and Megatlon receipts are excluded. Participation without purchase: people who do not make purchases may visit the shopping center administration between 2 pm and 4 pm with a colored drawing of the shopping center logo, provide their first and last name, ID number, email address and telephone number, and follow the shopping center's social media accounts; they will receive 1 (one) entry, once per person per day. Winner selection: on October 1, 2026 at 12 pm, at the shopping center administration and in the presence of a public notary, the accumulated entries will be counted and the participant with the highest number of entries will be declared the winner. Previous Wish Box winners are not eligible to win. Prize: a complete Magma On The Road look consisting of black Airstep boots (code lml01a0322100), blue Aninebing sweatshirt (code L0200410801), sand khaki Mesdemoiselles trousers (code lml0210114307), blue Aninebing shirt (code L0220011800), Mesdemoiselles Balma dress (code LML0250007301), Freepeople leather belt (code L01A2609100) and black Freepeople bag (code L0112609100). The prize is personal and non-transferable; any related expenses and taxes will be borne by the winner. Size, model or color exchanges will be made for the value of the garment and within one month of receiving the prize. Any prize not claimed within the established period will remain the property of the Organizer. Notification and delivery: the winner will be notified by email within 7 business days following the count and must present the receipts uploaded by October 15, 2026, correctly answer a general knowledge question, present their ID to verify their age and sign the prize receipt; if they do not answer correctly, they will forfeit the right to the prize. Liability: the Organizer shall not be liable for damages or losses related to participation, collection or use of the prize, and the winner releases the Organizer from all liability in this regard. Personal data and image: data may be incorporated into IRSA's database and used for promotional purposes with the data subject's consent, under the terms of Law 25,326. Participants authorize the use of their name, type and number of identification document, and image (photography and video) for one year, without compensation. Data subjects may exercise their rights of access, rectification and deletion by writing to clientes@irsacp.com.ar; the Agency for Access to Public Information, the supervisory authority under Law 25,326, handles complaints and claims. Organizer's powers: the Organizer may modify the promotion or replace the prize with another of equal or similar value, or suspend it for reasons beyond its control, without any right to claim or compensation; its decisions on unforeseen situations will be final. Exclusions: persons under 18, non-residents of the Argentine Republic, employees of the Organizer, shopping center tenants and their employees, personnel of associated advertising agencies, and their direct first-degree relatives may not participate. Governing law and jurisdiction: the promotion is governed by the laws of the Argentine Republic and any dispute will be submitted to the National Commercial Courts of the Autonomous City of Buenos Aires."
-    },
-    "relatedTitle": "Keep reading",
-    "allNewsLabel": "See all news",
-    "relatedPublications": {
-      "desktop": [
-        {
-          "categoryDate": "Events, Thursdays in October",
-          "title": "Alcorta Sessions with María Cher",
-          "href": "/en/novedades/evento/alcorta-sessions"
-        },
-        {
-          "categoryDate": "Wednesday promotions",
-          "title": "Santander: up to 25% off and 6 installments",
-          "href": "#"
-        },
-        {
-          "categoryDate": "Fashion, October 16",
-          "title": "Lacoste activation",
-          "href": "#"
-        }
-      ],
-      "mobile": [
-        {
-          "categoryDate": "October events",
-          "title": "Alcorta Sessions with María Cher",
-          "href": "/en/novedades/evento/alcorta-sessions"
-        },
-        {
-          "categoryDate": "Wednesday promotions",
-          "title": "Santander: up to 25% off and 6 installments",
-          "href": "#"
-        },
-        {
-          "categoryDate": "Fashion, October 16",
-          "title": "Lacoste activation",
-          "href": "#"
-        }
-      ]
     }
-  }
-
-
   },
   "eventInfo": {
     "title": "Event details",

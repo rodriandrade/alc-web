@@ -10,6 +10,9 @@ import {
   ChevronRight,
   Share,
   Link as LinkIcon,
+  Download,
+  Star,
+  Tag as TagIcon,
 } from "@carbon/icons-react";
 
 import type { ComponentType, SVGProps } from "react";
@@ -26,6 +29,9 @@ const iconMap = {
   "chevron-right": ChevronRight,
   share: Share,
   link: LinkIcon,
+  download: Download,
+  star: Star,
+  tag: TagIcon,
 } satisfies Record<string, ComponentType<SVGProps<SVGSVGElement>>>;
 
 type IconProps = {

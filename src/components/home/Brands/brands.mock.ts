@@ -1,0 +1,72 @@
+
+import type { Brand } from "./types";
+
+export const mockBrands: Brand[] = [
+  {
+    id: "vision",
+    name: "+Visión",
+    logo: "",
+    level: "3",
+    category: "personal-care",
+    audiences: [],
+  },
+  {
+    id: "47-street",
+    name: "47 Street",
+    logo: "",
+    level: "2",
+    category: "fashion",
+    audiences: [],
+  },
+  {
+    id: "721-jewelry",
+    name: "721 Jewelry",
+    logo: "",
+    level: "2",
+    category: "fashion",
+    audiences: [],
+    gondola: true,
+  },
+  {
+    id: "adidas",
+    name: "Adidas",
+    logo: "",
+    level: "3",
+    category: "fashion",
+    audiences: [],
+  },
+  {
+    id: "akiabara",
+    name: "Akiabara",
+    logo: "",
+    level: "1",
+    category: "fashion",
+    audiences: [],
+  },
+  {
+    id: "all-covers",
+    name: "All Covers",
+    logo: "",
+    level: "2",
+    category: "fashion",
+    audiences: [],
+    gondola: true,
+  },
+  {
+    id: "allo-martinez",
+    name: "Allô Martínez",
+    logo: "",
+    level: "1",
+    category: "fashion",
+    audiences: [],
+  },
+  {
+    id: "almendra",
+    name: "Almendra",
+    logo: "",
+    level: "3",
+    category: "fashion",
+    audiences: [],
+    gondola: true,
+  },
+];

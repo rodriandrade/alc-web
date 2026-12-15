@@ -13,15 +13,108 @@
       "brands": "Descubrí las marcas",
       "directions": "Cómo llegar"
     },
+"brands": {
+  "title": "Encontrá tu marca",
+  "description": "Filtrá por nivel, rubro o para quién buscás",
+  "searchLabel": "Buscar",
+  "searchPlaceholder": "Buscá una marca o local",
+  "levelLabel": "Nivel",
+  "categoryLabel": "Rubro",
+  "audienceLabel": "Para quién",
+  "allLevelsLabel": "Todos",
+  "resultsLabel": "marcas",
+  "loadMoreLabel": "Ver todas",
+  "emptyMessage": "No encontramos marcas con esos filtros.",
+  "levels": [
+    { "label": "0", "value": "0" },
+    { "label": "1", "value": "1" },
+    { "label": "2", "value": "2" },
+    { "label": "3", "value": "3" }
+  ],
+  "categories": [
+    { "label": "Moda", "value": "fashion" },
+    { "label": "Gastronomía", "value": "gastronomy" },
+    { "label": "Autocuidado", "value": "personal-care" },
+    { "label": "Entretenimiento", "value": "entertainment" },
+    { "label": "Deco", "value": "home" },
+    { "label": "Servicios", "value": "services" },
+    { "label": "Góndolas", "value": "gondolas" }
+  ],
+  "audiences": [
+    { "label": "Mujer", "value": "women" },
+    { "label": "Hombre", "value": "men" },
+    { "label": "Niños", "value": "kids" },
+    { "label": "Unisex", "value": "unisex" }
+  ]
+},
     "news": {
       "title": "Novedades",
       "viewAll": "Ver todas las novedades"
+    },
+    "alcortaExclusive": {
+      "label": "Alcorta Exclusive × ¡appa!",
+      "title": "Cada visita suma.",
+      "description": "Sumá estrellas con lo que ya hacés en Alcorta y desbloqueá beneficios en tus marcas favoritas.",
+      "primaryButton": "Conocé Alcorta Exclusive",
+      "secondaryButton": "Descargá ¡appa!",
+      "appaUrl": "#",
+      "steps": [
+        {
+          "title": "Descargá ¡appa!",
+          "description": "Y elegí Alcorta como tu shopping.",
+          "mobileDescription": "y elegí Alcorta.",
+          "icon": "download"
+        },
+        {
+          "title": "Sumá estrellas",
+          "description": "Con tus facturas, el parking y los eventos.",
+          "mobileDescription": "con facturas, parking y eventos.",
+          "icon": "star"
+        },
+        {
+          "title": "Subí de nivel",
+          "description": "Y desbloqueá más descuentos y beneficios.",
+          "mobileDescription": "y desbloqueá beneficios.",
+          "icon": "tag"
+        }
+      ]
     },
     "newsletter": {
       "title": "Enterate primero"
     },
     "contact": {
-      "title": "Escribinos"
+      "title": "Escribinos",
+      "description": "También te atendemos en el Concierge del Nivel 1.",
+      "items": [
+        {
+          "label": "Teléfono",
+          "mobileLabel": "Teléfono",
+          "value": "0800 222 2299",
+          "mobileValue": "0800 222 2299",
+          "href": "tel:08002222299"
+        },
+        {
+          "label": "Dirección",
+          "mobileLabel": "Dirección",
+          "value": "Jerónimo Salguero 3172\nC1425, Buenos Aires",
+          "mobileValue": "Jerónimo Salguero 3172, C1425",
+          "href": ""
+        },
+        {
+          "label": "Horario comercial",
+          "mobileLabel": "Comercial",
+          "value": "Todos los días\nde 10 a 21 h",
+          "mobileValue": "Todos los días, de 10 a 21 h",
+          "href": ""
+        },
+        {
+          "label": "Gastronomía indoor y outdoor",
+          "mobileLabel": "Gastronomía",
+          "value": "Todos los días\nde 9 a 1 h",
+          "mobileValue": "Todos los días, de 9 a 1 h",
+          "href": ""
+        }
+      ]
     }
   },
   "footer": {
