@@ -13,6 +13,40 @@
       "brands": "Discover our brands",
       "directions": "How to get here"
     },
+    "brands": {
+  "title": "Find your brand",
+  "description": "Filter by level, category or who you're shopping for",
+  "searchLabel": "Search",
+  "searchPlaceholder": "Search for a brand or store",
+  "levelLabel": "Level",
+  "categoryLabel": "Category",
+  "audienceLabel": "Who it's for",
+  "allLevelsLabel": "All",
+  "resultsLabel": "brands",
+  "loadMoreLabel": "View all",
+  "emptyMessage": "We couldn't find any brands matching those filters.",
+  "levels": [
+    { "label": "0", "value": "0" },
+    { "label": "1", "value": "1" },
+    { "label": "2", "value": "2" },
+    { "label": "3", "value": "3" }
+  ],
+  "categories": [
+    { "label": "Fashion", "value": "fashion" },
+    { "label": "Food & Dining", "value": "gastronomy" },
+    { "label": "Personal Care", "value": "personal-care" },
+    { "label": "Entertainment", "value": "entertainment" },
+    { "label": "Home & Decor", "value": "home" },
+    { "label": "Services", "value": "services" },
+    { "label": "Gondolas", "value": "gondolas" }
+  ],
+  "audiences": [
+    { "label": "Women", "value": "women" },
+    { "label": "Men", "value": "men" },
+    { "label": "Kids", "value": "kids" },
+    { "label": "Unisex", "value": "unisex" }
+  ]
+},
     "news": {
       "title": "News",
       "viewAll": "View all news"
