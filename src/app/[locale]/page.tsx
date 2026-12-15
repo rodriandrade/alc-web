@@ -2,6 +2,8 @@ import { notFound } from "next/navigation";
 
 import { getDictionary, isLocale } from "@/lib/i18n";
 import { Newsletter } from "@/components/layout/Newsletter/Newsletter";
+import { AlcortaExclusive } from "@/components/home/AlcortaExclusive";
+import { Contacto } from "@/components/home/Contacto";
 
 type HomePageProps = {
   params: Promise<{
@@ -23,7 +25,8 @@ export default async function HomePage({
   return (
     <main className="min-h-screen">
       {/* Secciones de Home */}
-
+      <AlcortaExclusive content={dictionary.home.alcortaExclusive} locale={localeParam} />
+      <Contacto content={dictionary.home.contact}/>
       <Newsletter content={dictionary.newsletter} />
     </main>
   );

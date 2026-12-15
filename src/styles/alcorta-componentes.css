@@ -1244,6 +1244,265 @@
   .sello { width: 72px; height: 72px; @variant xl { width: 88px; height: 88px; } }
 
 
+/* ═══════════════════════ R5 · HOME · ALCORTA EXCLUSIVE ═══════════════════════
+ * Mobile: bloque rosa, contenido vertical y pasos agrupados en un panel blanco.
+ * Desktop: texto a la izquierda y tres tarjetas a la derecha.
+ */
+
+ .home-exclusive {
+  box-sizing: border-box;
+  width: 100%;
+  margin-bottom: 64px;
+  padding: 40px 16px;
+  background-color: var(--color-rosa);
+
+  @variant xl {
+    width: calc(100% - 80px);
+    margin: 0 auto 96px;
+    padding: 56px 48px;
+  }
+}
+
+.home-exclusive-contenido {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+
+  @variant xl {
+    display: grid;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    column-gap: 24px;
+    align-items: center;
+  }
+}
+
+.home-exclusive-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  min-width: 0;
+
+  @variant xl {
+    grid-column: span 5;
+  }
+}
+
+.home-exclusive-tag {
+  align-self: flex-start;
+}
+
+.home-exclusive-descripcion {
+  max-width: 460px;
+}
+
+.home-exclusive-acciones {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: 8px;
+
+  @variant xl {
+    flex-direction: row;
+    width: auto;
+  }
+}
+
+.home-exclusive-acciones > :last-child {
+  display: none;
+
+  @variant xl {
+    display: inline-flex;
+  }
+}
+
+.home-exclusive-pasos {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-blanco);
+
+  @variant xl {
+    grid-column: 7 / span 6;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    background-color: transparent;
+  }
+}
+
+.home-exclusive-paso {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  min-width: 0;
+
+  &:not(:last-child) {
+    border-bottom: 1px solid var(--color-linea);
+  }
+
+  & > svg {
+    width: 28px;
+    height: 28px;
+    flex-shrink: 0;
+  }
+
+  @variant xl {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    height: 273px;
+    box-sizing: border-box;
+    padding: 24px;
+    background-color: var(--color-blanco);
+  
+    &:not(:last-child) {
+      border-bottom: 0;
+    }
+  
+    &:last-child {
+      background-color: var(--color-negro);
+      color: var(--color-blanco);
+    }
+  
+    &:last-child .home-exclusive-paso-descripcion {
+      color: #E6E6E6;
+    }
+  }
+}
+
+.home-exclusive-paso-titulo {
+  display: none;
+  margin: 0;
+
+  @variant xl {
+    display: block;
+    font-size: 22px;
+    line-height: 28px;
+    font-weight: 300;
+    letter-spacing: var(--tracking-subtitulo);
+  }
+}
+
+.home-exclusive-paso-descripcion {
+  display: none;
+  margin: 0;
+  color: var(--color-tinta);
+  font-size: 14px;
+  line-height: 22px;
+
+  @variant xl {
+    display: block;
+  }
+}
+
+.home-exclusive-paso-mobile {
+  display: block;
+  margin: 0;
+  font-size: 15px;
+  line-height: 22px;
+
+  & strong {
+    font-weight: 500;
+  }
+
+  @variant xl {
+    display: none;
+  }
+}
+
+/* El título de esta sección no utiliza el escalón intermedio de .t-appa */
+.home-exclusive .t-appa {
+  @variant md {
+    font-size: 40px;
+    line-height: 44px;
+  }
+
+  @variant xl {
+    font-size: 64px;
+    line-height: 64px;
+  }
+}
+
+
+/* ═══════════════════════ R5 · HOME · CONTACTO ═══════════════════════ */
+
+.home-contacto {
+  display: flex;
+  flex-direction: column;
+}
+
+.home-contacto .sec-cabecera {
+  margin-bottom: 32px;
+}
+
+.home-contacto-grilla {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 16px;
+  row-gap: 24px;
+
+  @variant xl {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    column-gap: 24px;
+    row-gap: 32px;
+  }
+}
+
+.home-contacto-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  min-width: 0;
+}
+
+.home-contacto-label {
+  display: block;
+}
+
+.home-contacto-valor {
+  display: block;
+  margin: 0;
+  color: var(--color-negro);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  text-decoration: none;
+  white-space: pre-line;
+}
+
+.home-contacto-label-mobile,
+.home-contacto-valor-mobile {
+  display: none;
+}
+
+.home-contacto-label-mobile,
+.home-contacto-valor-mobile {
+  display: none;
+}
+
+@media (max-width: 1279px) {
+  .home-contacto-label-desktop,
+  .home-contacto-valor-desktop {
+    display: none;
+  }
+
+  .home-contacto-label-mobile,
+  .home-contacto-valor-mobile {
+    display: inline;
+  }
+}
+
+@variant xl {
+  .home-contacto-label-mobile,
+  .home-contacto-valor-mobile {
+    display: none;
+  }
+}
+
+
+
 /* ═════════════════════════ FOOTER ═════════════════════════ */
 
 @layer components {
