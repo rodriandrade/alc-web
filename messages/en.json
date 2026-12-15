@@ -47,10 +47,55 @@
     { "label": "Unisex", "value": "unisex" }
   ]
 },
-    "news": {
-      "title": "News",
-      "viewAll": "View all news"
+"news": {
+  "title": "What's new",
+  "description": "Events, launches and seasonal benefits.",
+  "tabsLabel": "News categories",
+  "categories": [
+    { "label": "Offers", "href": "/news?category=promos" },
+    { "label": "Wish Box", "href": "/news?category=wishBox" },
+    { "label": "Events", "href": "/news?category=events" },
+    { "label": "Tourists", "href": "/news?category=tourists" },
+    { "label": "Alcorta Kids", "href": "/news?category=kids" },
+    { "label": "Press", "href": "/news?category=press" }
+  ],
+  "feature": {
+    "dateLabel": "Thursday in October",
+    "title": "Alcorta Sessions",
+    "image": "",
+    "imageAlt": "María Cher at Alcorta Sessions",
+    "readLabel": "Read the story",
+    "href": "/news"
+  },
+  "items": [
+    {
+      "category": "What's new",
+      "title": "PV27 — Season of Icons",
+      "image": "",
+      "imageAlt": "PV27 news",
+      "imagePosition": "50% 70%",
+      "href": "/news"
     },
+    {
+      "category": "Offers",
+      "title": "This month's bank promotions",
+      "image": "",
+      "imageAlt": "Bank promotions",
+      "imagePosition": "50% 6%",
+      "href": "/news"
+    },
+    {
+      "category": "Press",
+      "title": "More than ten international brands arrive at Alcorta",
+      "image": "",
+      "imageAlt": "International brands at Alcorta Shopping",
+      "imagePosition": "50% 45%",
+      "href": "/news"
+    }
+  ],
+  "viewAllLabel": "See all news",
+  "viewAllHref": "/news"
+},
 
     "alcortaExclusive": {
       "label": "Alcorta Exclusive × ¡appa!",

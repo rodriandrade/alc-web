@@ -6,6 +6,7 @@ import { AlcortaExclusive } from "@/components/home/AlcortaExclusive";
 import { Contacto } from "@/components/home/Contacto";
 import { Brands } from "@/components/home/Brands/Brands";
 import { mockBrands } from "@/components/home/Brands/brands.mock";
+import { News } from "@/components/home/News/News";
 
 type HomePageProps = {
   params: Promise<{
@@ -27,6 +28,7 @@ export default async function HomePage({
   return (
     <main className="min-h-screen">
       {/* Secciones de Home */}
+      <News content={dictionary.home.news}/>
       <Brands
         content={dictionary.home.brands}
         brands={mockBrands}
