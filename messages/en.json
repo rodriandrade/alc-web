@@ -370,178 +370,219 @@
           "url": "https://mercado.com.ar/protagonistas/alcorta-shopping-les-da-la-bienvenida-a-mas-de-diez-marcas-internacionales"
         }
       ]
-    }
-  },
-
-  "publications": {
-    "events": {
-      "alcortaSessions": {
-        "slug": "alcorta-sessions-maria-cher",
-        "category": "EVENTS",
-        "title": "Styling Talk: María Cher at Alcorta Sessions",
-        "description": "Alcorta Sessions is Alcorta Shopping's new series of gatherings: four Thursdays in October, four free talks with leading women in fashion and business, hosted by Nicole Marcuzzi.",
-        "date": "10/15/2026",
-        "readingTime": "3 min read",
-        "backLabel": "Back to News",
-        "shareLabel": "Share",
-        "copyLinkLabel": "Copy link",
-
-        "article": {
-          "intro": "Alcorta Sessions is Alcorta Shopping's new series of gatherings: four Thursdays in October, four free talks with leading women in fashion and business, hosted by Nicole Marcuzzi.",
-          "paragraphs": {
-            "desktop": [
-              "At one of the sessions, designer María Cher took the stage to talk about styling: how to put together a look, the role of statement pieces, and why editing your wardrobe is also a form of design. The talk explored images from her collections and her approach to blending classic and urban styles."
-            ],
-            "mobile": [
-              "At one of the sessions, designer María Cher took the stage to talk about styling: how to put together a look, the role of statement pieces, and why editing your wardrobe is also a form of design.",
-              "The talk explored images from her collections and her approach to blending classic and urban styles."
-            ]
-          },
-          "quote": "Four Thursdays, four leading voices, and one shared conversation: how a brand and a personal style are built.",
-          "videoLabel": "Excerpt from María Cher's talk",
-          "heroCaption": "Styling Talk, María Cher's talk at Alcorta Sessions.",
-          "photoAlt": "María Cher speaking into a microphone",
-          "closing": "Admission was free, with registration through ¡appa!, Alcorta's app, where attendees also earned one Alcorta Exclusive star.",
-          "finalNote": "Missed it? Follow the News agenda and turn on ¡appa! notifications to hear about upcoming sessions."
-        },
-        "eventInfo": {
-          "title": "Event details",
-          "dateLabel": "When",
-          "dateValue": "Every Thursday in October",
-          "locationLabel": "Where",
-          "locationValue": "Alcorta Shopping\nJerónimo Salguero 3172",
-          "entryLabel": "Admission",
-          "entryValue": "Free admission, with registration through ¡appa!",
-          "starsLabel": "Earn with Alcorta Exclusive",
-          "starsValue": "+1 star for attending",
-          "buttonLabel": "Download ¡appa!"
-        },
-        "relatedTitle": "Keep reading"
-      }
     },
-    "wishbox": {
-      "category": "Very Alcorta",
-      "title": "Wish Box: upload your receipts and enter to win a complete Magma On The Road look",
-      "description": "One step closer to your wish. From September 1 to 30, every receipt you upload to ¡appa! earns you entries.",
-      "date": {
-        "desktop": "September 1, 2026. Promotion valid from September 1 to 30, 2026",
-        "mobile": "Valid from September 1 to 30, 2026"
-      },
-      "backLabel": "Back to News",
-      "article": {
-        "heroCaption": "Magma On The Road, at Alcorta.",
-        "intro": "This September, Wish Box brings you one step closer to your wish: upload your receipts to ¡appa! and enter to win a complete Magma On The Road look.",
-        "participation": {
-          "title": "How to participate",
-          "steps": [
-            {
-              "title": "Download ¡appa!",
-              "description": {
-                "desktop": "Alcorta's app, available on the App Store and Google Play.",
-                "mobile": "Alcorta's app."
-              }
+    "publications": {
+      "events": {
+        "alcortaSessions": {
+          "slug": "alcorta-sessions-maria-cher",
+          "category": "EVENTS",
+          "title": "Styling Talk: María Cher at Alcorta Sessions",
+          "description": "Alcorta Sessions is Alcorta Shopping's new series of gatherings: four Thursdays in October, four free talks with leading women in fashion and business, hosted by Nicole Marcuzzi.",
+          "date": "10/15/2026",
+          "readingTime": "3 min read",
+          "backLabel": "Back to News",
+          "shareLabel": "Share",
+          "copyLinkLabel": "Copy link",
+  
+          "article": {
+            "intro": "Alcorta Sessions is Alcorta Shopping's new series of gatherings: four Thursdays in October, four free talks with leading women in fashion and business, hosted by Nicole Marcuzzi.",
+            "paragraphs": {
+              "desktop": [
+                "At one of the sessions, designer María Cher took the stage to talk about styling: how to put together a look, the role of statement pieces, and why editing your wardrobe is also a form of design. The talk explored images from her collections and her approach to blending classic and urban styles."
+              ],
+              "mobile": [
+                "At one of the sessions, designer María Cher took the stage to talk about styling: how to put together a look, the role of statement pieces, and why editing your wardrobe is also a form of design.",
+                "The talk explored images from her collections and her approach to blending classic and urban styles."
+              ]
             },
-            {
-              "title": "Upload your receipts",
-              "description": {
-                "desktop": "At least 3 receipts from Alcorta stores, totaling $2,000,000 or more. Scan the store's QR code or upload them through Benefits.",
-                "mobile": "At least 3 receipts totaling $2,000,000 or more, using the store's QR code or the Benefits section."
-              }
-            },
-            {
-              "title": "Earn entries",
-              "description": {
-                "desktop": "Every peso earns 1 entry. At Magma On The Road, every peso earns 2.",
-                "mobile": "Every peso earns 1 entry; at Magma On The Road, 2."
-              }
-            }
-          ]
-        },
-        "closing": {
-          "desktop": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: find out how in the legal terms.",
-          "mobile": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: see the legal terms."
-        },
-        "prize": {
-          "title": "The prize: a complete Magma On The Road look",
-          "products": [
-            "Black Airstep boots",
-            "Blue Anine Bing sweatshirt",
-            "Blue Anine Bing shirt",
-            "Sand khaki Mesdemoiselles trousers",
-            "Mesdemoiselles Balma dress",
-            "Free People leather belt",
-            "Black Free People bag"
-          ]
+            "quote": "Four Thursdays, four leading voices, and one shared conversation: how a brand and a personal style are built.",
+            "videoLabel": "Excerpt from María Cher's talk",
+            "heroCaption": "Styling Talk, María Cher's talk at Alcorta Sessions.",
+            "photoAlt": "María Cher speaking into a microphone",
+            "closing": "Admission was free, with registration through ¡appa!, Alcorta's app, where attendees also earned one Alcorta Exclusive star.",
+            "finalNote": "Missed it? Follow the News agenda and turn on ¡appa! notifications to hear about upcoming sessions."
+          },
+          "eventInfo": {
+            "title": "Event details",
+            "dateLabel": "When",
+            "dateValue": "Every Thursday in October",
+            "locationLabel": "Where",
+            "locationValue": "Alcorta Shopping\nJerónimo Salguero 3172",
+            "entryLabel": "Admission",
+            "entryValue": "Free admission, with registration through ¡appa!",
+            "starsLabel": "Earn with Alcorta Exclusive",
+            "starsValue": "+1 star for attending",
+            "buttonLabel": "Download ¡appa!"
+          },
+          "relatedTitle": "Keep reading",
+"allNewsLabel": "See all news",
+"relatedPublications": {
+  "desktop": [
+    {
+      "categoryDate": "Events, Thursdays in October",
+      "title": "Alcorta Sessions with María Cher",
+      "href": ""
+    },
+    {
+      "categoryDate": "Wednesday promotions",
+      "title": "Santander: up to 25% off and 6 installments",
+      "href": "#"
+    },
+    {
+      "categoryDate": "Fashion, October 16",
+      "title": "Lacoste activation",
+      "href": "#"
+    }
+  ],
+  "mobile": [
+    {
+      "categoryDate": "October events",
+      "title": "Alcorta Sessions with María Cher",
+      "href": ""
+    },
+    {
+      "categoryDate": "Wednesday promotions",
+      "title": "Santander: up to 25% off and 6 installments",
+      "href": "#"
+    },
+    {
+      "categoryDate": "Fashion, October 16",
+      "title": "Lacoste activation",
+      "href": "#"
+    }
+  ]
+}
         }
       },
-      "promotionInfo": {
-        "title": "Promotion details",
-        "details": {
-          "validityLabel": "Validity",
-          "validity": "September 1 to 30, 2026",
-          "winnerLabel": "Winner",
-          "winner": "October 1, 12 pm, in the presence of a notary",
-          "minimumLabel": "Minimum",
-          "minimum": "3 receipts totaling $2,000,000 or more",
-          "participantsLabel": "Eligibility",
-          "participants": "Argentina residents aged 18 or over"
+      "wishbox": {
+        "category": "Very Alcorta",
+        "title": "Wish Box: upload your receipts and enter to win a complete Magma On The Road look",
+        "description": "One step closer to your wish. From September 1 to 30, every receipt you upload to ¡appa! earns you entries.",
+        "date": {
+          "desktop": "September 1, 2026. Promotion valid from September 1 to 30, 2026",
+          "mobile": "Valid from September 1 to 30, 2026"
         },
-        "appButtonLabel": "Upload your receipts to ¡appa!",
-        "appHref": "#",
-        "legalButtonLabel": "View legal terms"
-      },
-      "legal": {
-        "title": "Legal information",
-        "heading": "Terms and conditions",
-        "content": "Promotion: “Wish Box Alcorta”, with no purchase necessary. Organizer: IRSA Inversiones y Representaciones S.A., CUIT 30-52532274-9, with registered address at Carlos Della Paolera 261, 8th floor, Autonomous City of Buenos Aires (the “Organizer”). Validity: from September 1, 2026 through September 30, 2026 inclusive, at Alcorta Shopping, Jerónimo Salguero 3172, CABA. Participants: individuals over 18 years of age, residing in the Argentine Republic and users of the ¡appa! application, who during the promotion period upload at least 3 purchase receipts issued by shopping center stores for a minimum total amount of $2,000,000; the Organizer may request presentation of an ID to verify age. Mechanics: each peso of the final amount of each uploaded receipt will grant 1 (one) entry; purchases made at Magma On The Road will grant 2 (two) entries for each peso. Receipts must be uploaded by scanning the store's QR code through ¡appa! or entering them in the “Benefits” section. Each receipt may be uploaded only once. Only receipts issued by shopping center stores during the promotion period and uploaded at the time of purchase will be valid; Carrefour and Megatlon receipts are excluded. Participation without purchase: people who do not make purchases may visit the shopping center administration between 2 pm and 4 pm with a colored drawing of the shopping center logo, provide their first and last name, ID number, email address and telephone number, and follow the shopping center's social media accounts; they will receive 1 (one) entry, once per person per day. Winner selection: on October 1, 2026 at 12 pm, at the shopping center administration and in the presence of a public notary, the accumulated entries will be counted and the participant with the highest number of entries will be declared the winner. Previous Wish Box winners are not eligible to win. Prize: a complete Magma On The Road look consisting of black Airstep boots (code lml01a0322100), blue Aninebing sweatshirt (code L0200410801), sand khaki Mesdemoiselles trousers (code lml0210114307), blue Aninebing shirt (code L0220011800), Mesdemoiselles Balma dress (code LML0250007301), Freepeople leather belt (code L01A2609100) and black Freepeople bag (code L0112609100). The prize is personal and non-transferable; any related expenses and taxes will be borne by the winner. Size, model or color exchanges will be made for the value of the garment and within one month of receiving the prize. Any prize not claimed within the established period will remain the property of the Organizer. Notification and delivery: the winner will be notified by email within 7 business days following the count and must present the receipts uploaded by October 15, 2026, correctly answer a general knowledge question, present their ID to verify their age and sign the prize receipt; if they do not answer correctly, they will forfeit the right to the prize. Liability: the Organizer shall not be liable for damages or losses related to participation, collection or use of the prize, and the winner releases the Organizer from all liability in this regard. Personal data and image: data may be incorporated into IRSA's database and used for promotional purposes with the data subject's consent, under the terms of Law 25,326. Participants authorize the use of their name, type and number of identification document, and image (photography and video) for one year, without compensation. Data subjects may exercise their rights of access, rectification and deletion by writing to clientes@irsacp.com.ar; the Agency for Access to Public Information, the supervisory authority under Law 25,326, handles complaints and claims. Organizer's powers: the Organizer may modify the promotion or replace the prize with another of equal or similar value, or suspend it for reasons beyond its control, without any right to claim or compensation; its decisions on unforeseen situations will be final. Exclusions: persons under 18, non-residents of the Argentine Republic, employees of the Organizer, shopping center tenants and their employees, personnel of associated advertising agencies, and their direct first-degree relatives may not participate. Governing law and jurisdiction: the promotion is governed by the laws of the Argentine Republic and any dispute will be submitted to the National Commercial Courts of the Autonomous City of Buenos Aires."
-      },
-      "relatedTitle": "Keep reading",
-      "allNewsLabel": "See all news",
-      "relatedPublications": {
-        "desktop": [
-          {
-            "categoryDate": "Events, Thursdays in October",
-            "title": "Alcorta Sessions with María Cher",
-            "href": "/en/novedades/evento/alcorta-sessions"
+        "backLabel": "Back to News",
+        "article": {
+          "heroCaption": "Magma On The Road, at Alcorta.",
+          "intro": "This September, Wish Box brings you one step closer to your wish: upload your receipts to ¡appa! and enter to win a complete Magma On The Road look.",
+          "participation": {
+            "title": "How to participate",
+            "steps": [
+              {
+                "title": "Download ¡appa!",
+                "description": {
+                  "desktop": "Alcorta's app, available on the App Store and Google Play.",
+                  "mobile": "Alcorta's app."
+                }
+              },
+              {
+                "title": "Upload your receipts",
+                "description": {
+                  "desktop": "At least 3 receipts from Alcorta stores, totaling $2,000,000 or more. Scan the store's QR code or upload them through Benefits.",
+                  "mobile": "At least 3 receipts totaling $2,000,000 or more, using the store's QR code or the Benefits section."
+                }
+              },
+              {
+                "title": "Earn entries",
+                "description": {
+                  "desktop": "Every peso earns 1 entry. At Magma On The Road, every peso earns 2.",
+                  "mobile": "Every peso earns 1 entry; at Magma On The Road, 2."
+                }
+              }
+            ]
           },
-          {
-            "categoryDate": "Wednesday promotions",
-            "title": "Santander: up to 25% off and 6 installments",
-            "href": "#"
+          "closing": {
+            "desktop": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: find out how in the legal terms.",
+            "mobile": "On October 1 at 12 pm, in the presence of a notary, entries will be counted and the participant with the most entries will win. You can also participate without making a purchase: see the legal terms."
           },
-          {
-            "categoryDate": "Fashion, October 16",
-            "title": "Lacoste activation",
-            "href": "#"
+          "prize": {
+            "title": "The prize: a complete Magma On The Road look",
+            "products": [
+              "Black Airstep boots",
+              "Blue Anine Bing sweatshirt",
+              "Blue Anine Bing shirt",
+              "Sand khaki Mesdemoiselles trousers",
+              "Mesdemoiselles Balma dress",
+              "Free People leather belt",
+              "Black Free People bag"
+            ]
           }
-        ],
-        "mobile": [
-          {
-            "categoryDate": "October events",
-            "title": "Alcorta Sessions with María Cher",
-            "href": "/en/novedades/evento/alcorta-sessions"
+        },
+        "promotionInfo": {
+          "title": "Promotion details",
+          "details": {
+            "validityLabel": "Validity",
+            "validity": "September 1 to 30, 2026",
+            "winnerLabel": "Winner",
+            "winner": "October 1, 12 pm, in the presence of a notary",
+            "minimumLabel": "Minimum",
+            "minimum": "3 receipts totaling $2,000,000 or more",
+            "participantsLabel": "Eligibility",
+            "participants": "Argentina residents aged 18 or over"
           },
-          {
-            "categoryDate": "Wednesday promotions",
-            "title": "Santander: up to 25% off and 6 installments",
-            "href": "#"
-          },
-          {
-            "categoryDate": "Fashion, October 16",
-            "title": "Lacoste activation",
-            "href": "#"
-          }
-        ]
-      }
-    }
+          "appButtonLabel": "Upload your receipts to ¡appa!",
+          "appHref": "#",
+          "legalButtonLabel": "View legal terms"
+        },
+"legal": {
+  "title": {
+    "desktop": "Wish Box Alcorta Legal Information",
+    "mobile": "Legal"
   },
-  "eventInfo": {
-    "title": "Event details",
-    "dateLabel": "When",
-    "dateValue": "Every Thursday in October",
-    "entryLabel": "Admission",
-    "entryValue": "Free admission",
-    "starsLabel": "Stars",
-    "starsValue": "1 Alcorta Exclusive star for attending"
+  "heading": "Terms and conditions",
+  "openLabel": "View legal terms",
+  "closeLabel": "Close",
+  "content": "..."
+},
+        "relatedTitle": "Keep reading",
+        "allNewsLabel": "See all news",
+        "relatedPublications": {
+          "desktop": [
+            {
+              "categoryDate": "Events, Thursdays in October",
+              "title": "Alcorta Sessions with María Cher",
+              "href": "/en/novedades/evento/alcorta-sessions"
+            },
+            {
+              "categoryDate": "Wednesday promotions",
+              "title": "Santander: up to 25% off and 6 installments",
+              "href": "#"
+            },
+            {
+              "categoryDate": "Fashion, October 16",
+              "title": "Lacoste activation",
+              "href": "#"
+            }
+          ],
+          "mobile": [
+            {
+              "categoryDate": "October events",
+              "title": "Alcorta Sessions with María Cher",
+              "href": "/en/novedades/evento/alcorta-sessions"
+            },
+            {
+              "categoryDate": "Wednesday promotions",
+              "title": "Santander: up to 25% off and 6 installments",
+              "href": "#"
+            },
+            {
+              "categoryDate": "Fashion, October 16",
+              "title": "Lacoste activation",
+              "href": "#"
+            }
+          ]
+        }
+      }
+    },
+    "eventInfo": {
+      "title": "Event details",
+      "dateLabel": "When",
+      "dateValue": "Every Thursday in October",
+      "entryLabel": "Admission",
+      "entryValue": "Free admission",
+      "starsLabel": "Stars",
+      "starsValue": "1 Alcorta Exclusive star for attending"
+    }
   }
 }

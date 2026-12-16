@@ -3,14 +3,14 @@ import { Button } from "@/components/ui/Button";
 import { Icon } from "@/components/ui/Icon";
 import { Tag } from "@/components/ui/Tag";
 
-type ExclusiveStep = {
+export type ExclusiveStep = {
   title: string;
   description: string;
   mobileDescription: string;
   icon: "download" | "star" | "tag";
 };
 
-type AlcortaExclusiveContent = {
+export type AlcortaExclusiveContent = {
   label: string;
   title: string;
   description: string;
