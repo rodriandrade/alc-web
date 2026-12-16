@@ -6,6 +6,7 @@ import { RelatedPublications } from "../shared/RelatedPublications";
 import { EventInfo } from "./EventInfo";
 
 type EventArticleProps = {
+  homeLabel: string;
   content: {
     category: string;
     title: string;
@@ -56,10 +57,12 @@ type EventArticleProps = {
   backHref: string;
 };
 
-export function EventArticle({ content, backHref }: EventArticleProps) {
+export function EventArticle({ content, backHref, homeLabel }: EventArticleProps) {
   return (
     <article>
       <PublicationHeader
+        homeLabel={homeLabel}
+        homeHref={`/${backHref.split("/")[1]}`}
         backLabel={content.backLabel}
         backHref={backHref}
         category={content.category}

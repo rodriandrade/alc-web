@@ -59,9 +59,11 @@ type WishBoxArticleProps = {
     };
 
     legal: {
-      title: string;
+      title: ResponsiveContent;
       heading: string;
       content: string;
+      openLabel: string;
+      closeLabel: string;
     };
 
     relatedTitle: string;
@@ -188,6 +190,8 @@ export function WishBoxArticle({
         title={content.legal.title}
         heading={content.legal.heading}
         content={content.legal.content}
+        openLabel={content.legal.openLabel}
+        closeLabel={content.legal.closeLabel}
       />
 
       {/* Publicaciones relacionadas */}

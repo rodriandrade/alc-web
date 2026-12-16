@@ -1,4 +1,3 @@
-
 import { notFound } from "next/navigation";
 
 import { getDictionary, isLocale } from "@/lib/i18n";
@@ -23,8 +22,7 @@ export default async function EventPublicationPage({
 
   const dictionary = getDictionary(localeParam);
 
-  const publication =
-    dictionary.newsPage.publications.events.alcortaSessions;
+  const publication = dictionary.newsPage.publications.events.alcortaSessions;
 
   if (publication.slug !== slug) {
     notFound();
@@ -32,7 +30,11 @@ export default async function EventPublicationPage({
 
   return (
     <main>
-      <EventArticle content={publication} backHref={`/${localeParam}/novedades`} />
+      <EventArticle
+        content={publication}
+        backHref={`/${localeParam}/novedades`}
+        homeLabel={dictionary.breadcrumb.home}
+      />
       <Newsletter content={dictionary.newsletter} />
     </main>
   );

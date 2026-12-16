@@ -1,6 +1,8 @@
 
 import es from "../../messages/es.json";
 import en from "../../messages/en.json";
+import type { BrandsContent } from "@/components/home/Brands/types";
+import type { AlcortaExclusiveContent } from "@/components/home/AlcortaExclusive";
 
 export const locales = ["es", "en"] as const;
 
