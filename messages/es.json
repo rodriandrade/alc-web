@@ -584,5 +584,47 @@
       "starsLabel": "Estrellas",
       "starsValue": "1 estrella de Alcorta Exclusive por asistir"
     }
+  },
+  "about": {
+    "title": "Sobre nosotros",
+    "intro": "Desde 1992, Alcorta Shopping es un referente de la moda y las tendencias en Buenos Aires. Reconocido por su exclusiva propuesta de marcas, combina propuestas premium y mainstream en una cuidada selección que inspira, marca estilo y sorprende en cada visita.",
+    "images": {
+      "eventAlt": "Invitadas en un evento de Alcorta",
+      "fashionAlt": "Bolsa de Kosiuko y botas bordó"
+    },
+    "statement": "A través de una propuesta diferencial de servicios, experiencias y eventos, buscamos ir más allá de las compras y generar nuevas formas de conectar con nuestro público.",
+    "pillars": {
+      "title": "Tres pilares",
+      "description": {
+        "desktop": "Desde 2022, evolucionamos hacia un concepto Lifestyle, consolidándonos sobre tres grandes pilares: Moda, Gastronomía y Beauty. Tres universos que conviven en un mismo espacio y dan lugar a una experiencia integral, donde las tendencias, los encuentros y el disfrute son protagonistas.",
+        "mobile": "Desde 2022, evolucionamos hacia un concepto Lifestyle, consolidándonos sobre tres grandes pilares: Moda, Gastronomía y Beauty. Tres universos que conviven en un mismo espacio y dan lugar a una experiencia integral."
+      },
+      "items": [
+        {
+          "title": "Moda",
+          "imageAlt": "Carteras de Zadig & Voltaire en Alcorta",
+          "linkLabel": "Ver marcas"
+        },
+        {
+          "title": "Gastronomía",
+          "imageAlt": "Pasta y spritz en Casa Paradiso",
+          "linkLabel": "Ver gastronomía"
+        },
+        {
+          "title": "Beauty",
+          "imageAlt": "Maquillaje frente al espejo",
+          "linkLabel": "Ver beauty"
+        }
+      ]
+    },
+    "closing": {
+      "title": "No es un paseo, es un destino.",
+      "description": "Porque creemos que hay lugares que trascienden su propósito y se convierten en parte de un estilo de vida.",
+      "buttonLabel": "Descubrí Alcorta",
+      "images": {
+        "fashionAlt": "Bolsa de Kosiuko y botas bordó",
+        "gastronomyAlt": "Helado de Vasalissa"
+      }
+    }
   }
 }

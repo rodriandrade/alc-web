@@ -584,5 +584,47 @@
       "starsLabel": "Stars",
       "starsValue": "1 Alcorta Exclusive star for attending"
     }
+  },
+  "about": {
+    "title": "About us",
+    "intro": "Since 1992, Alcorta Shopping has been a leading destination for fashion and trends in Buenos Aires. Recognized for its exclusive brand offering, it brings together premium and mainstream labels in a carefully curated selection that inspires, sets trends and surprises with every visit.",
+    "images": {
+      "eventAlt": "Guests at an Alcorta event",
+      "fashionAlt": "Kosiuko shopping bag and burgundy boots"
+    },
+    "statement": "Through a distinctive offering of services, experiences and events, we aim to go beyond shopping and create new ways to connect with our audience.",
+    "pillars": {
+      "title": "Three pillars",
+      "description": {
+        "desktop": "Since 2022, we have evolved towards a Lifestyle concept built around three main pillars: Fashion, Dining and Beauty. Three worlds that come together in one space to create a complete experience where trends, connections and enjoyment take center stage.",
+        "mobile": "Since 2022, we have evolved towards a Lifestyle concept built around three main pillars: Fashion, Dining and Beauty. Three worlds that come together in one space to create a complete experience."
+      },
+      "items": [
+        {
+          "title": "Fashion",
+          "imageAlt": "Zadig & Voltaire handbags at Alcorta",
+          "linkLabel": "Explore brands"
+        },
+        {
+          "title": "Dining",
+          "imageAlt": "Pasta and spritz at Casa Paradiso",
+          "linkLabel": "Explore dining"
+        },
+        {
+          "title": "Beauty",
+          "imageAlt": "Makeup in front of a mirror",
+          "linkLabel": "Explore beauty"
+        }
+      ]
+    },
+    "closing": {
+      "title": "It's not just a stroll, it's a destination.",
+      "description": "Because we believe some places go beyond their purpose and become part of a lifestyle.",
+      "buttonLabel": "Discover Alcorta",
+      "images": {
+        "fashionAlt": "Kosiuko shopping bag and burgundy boots",
+        "gastronomyAlt": "Vasalissa ice cream"
+      }
+    }
   }
 }
