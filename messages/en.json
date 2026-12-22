@@ -626,5 +626,46 @@
         "gastronomyAlt": "Vasalissa ice cream"
       }
     }
-  }
+  },
+"gastronomyPage": {
+  "title": "Dining",
+  "description": "Every day, from 9 am to 1 am.",
+  "tabsLabel": "Dining categories",
+  "categories": {
+    "all": "All",
+    "restaurants": "Restaurants",
+    "coffee": "Coffee & sweets",
+    "delicatessen": "Delicatessen",
+    "fastFood": "Fast food"
+  },
+  "restaurants": [
+    {
+      "category": "restaurants",
+      "eyebrow": "ITALIAN MARKET AND RESTAURANT",
+      "name": "Casa Paradiso",
+      "description": "Chef Donato De Santis's Italian market: imported products, twelve fresh food stations and the Cucina Paradiso restaurant.",
+      "image": "",
+      "imageAlt": "Cocktails at Casa Paradiso",
+      "href": ""
+    },
+    {
+      "category": "restaurants",
+      "eyebrow": "FUSION CUISINE RESTAURANT",
+      "name": "Selvática",
+      "description": "Fine Asian cuisine with Latin American flavors, in a cosmopolitan designer setting.",
+      "image": "",
+      "imageAlt": "Fusion cuisine dish at Selvática",
+      "href": ""
+    },
+    {
+      "category": "coffee",
+      "eyebrow": "RESTAURANT AND CAFÉ",
+      "name": "Salvador",
+      "description": "Recipes from around the world for any time of day: premium coffee, pastries and carefully prepared dishes.",
+      "image": "",
+      "imageAlt": "Pastries at Salvador",
+      "href": ""
+    }
+  ]
+}
 }

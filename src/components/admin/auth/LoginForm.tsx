@@ -2,6 +2,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link"
 
 import { Button } from "@/components/ui/Button";
 import { Input } from "@/components/ui/Input";
@@ -58,12 +59,12 @@ export function LoginForm() {
           Ingresar
         </Button>
 
-        <a
+        <Link
           href="/admin/recuperar-contrasena"
           className="self-center text-sm leading-6 underline-offset-4 hover:underline"
         >
           ¿Olvidaste tu contraseña?
-        </a>
+        </Link>
       </div>
     </form>
   );
