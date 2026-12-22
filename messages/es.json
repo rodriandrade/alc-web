@@ -626,5 +626,46 @@
         "gastronomyAlt": "Helado de Vasalissa"
       }
     }
-  }
+  },
+  "gastronomyPage": {
+  "title": "Gastronomía",
+  "description": "Todos los días, de 9 a 1 h.",
+  "tabsLabel": "Categorías gastronómicas",
+  "categories": {
+    "all": "Todo",
+    "restaurants": "Restaurantes",
+    "coffee": "Café y dulces",
+    "delicatessen": "Delicatessen",
+    "fastFood": "Comida rápida"
+  },
+  "restaurants": [
+    {
+      "category": "restaurants",
+      "eyebrow": "MERCADO ITALIANO Y RESTAURANTE",
+      "name": "Casa Paradiso",
+      "description": "El mercado italiano del chef Donato De Santis: almacén de importados, doce estaciones de comida fresca y el restaurante Cucina Paradiso.",
+      "image": "",
+      "imageAlt": "Cócteles en Casa Paradiso",
+      "href": ""
+    },
+    {
+      "category": "restaurants",
+      "eyebrow": "RESTAURANTE DE COCINA FUSIÓN",
+      "name": "Selvática",
+      "description": "Alta cocina asiática con sabores latinoamericanos, en un ambiente de diseño cosmopolita.",
+      "image": "",
+      "imageAlt": "Plato de cocina fusión de Selvática",
+      "href": ""
+    },
+    {
+      "category": "coffee",
+      "eyebrow": "RESTAURANTE Y CAFETERÍA",
+      "name": "Salvador",
+      "description": "Recetas del mundo para cualquier momento del día: cafetería premium, pastelería y platos elaborados.",
+      "image": "",
+      "imageAlt": "Pastelería de Salvador",
+      "href": ""
+    }
+  ]
+}
 }
