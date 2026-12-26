@@ -1,0 +1,10 @@
+/*
+ * Hoja de entrada del panel. Se importa SOLO en el layout del panel, en lugar de
+ * globals.css: así los estilos del CMS no viajan con la web.
+ * Las piezas de la web se cargan para que "Así se ve" salga igual que el sitio.
+ */
+@import "tailwindcss";
+@import "./alcorta-tokens.css";
+@import "./alcorta-componentes.css";
+@import "./panel-tokens.css";
+@import "./panel-componentes.css";

@@ -6,6 +6,7 @@ import { poppins } from "../fonts";
 import { isLocale } from "@/lib/i18n";
 
 import "../../styles/globals.css";
+
 import { Header } from "@/components/layout/Header/Header";
 import { Footer } from "@/components/layout/Footer/Footer";
 
@@ -32,12 +33,10 @@ export default async function LocaleLayout({
   }
 
   return (
-    <html lang={locale} className={poppins.variable}>
-      <body>
-        <Header locale={locale} />
-        {children}
-        <Footer locale={locale} />
-      </body>
-    </html>
+    <div className={poppins.variable}>
+      <Header locale={locale} />
+      {children}
+      <Footer locale={locale} />
+    </div>
   );
 }

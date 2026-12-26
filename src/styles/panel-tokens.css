@@ -1,0 +1,62 @@
+/*
+ * Alcorta · tokens del panel del CMS (v2, 23/12/2026)
+ * Tailwind CSS v4. Se suman a alcorta-tokens.css, no lo reemplazan.
+ *
+ * El panel es neutro a propósito: no usa el rosa, la rampa ni Poppins.
+ * Todos llevan "pnl" en el nombre para no mezclarse con los de la web.
+ *
+ * Cada token genera su utilidad:
+ *   --color-pnl-tinta → bg-pnl-tinta, text-pnl-tinta, border-pnl-tinta
+ *   --radius-pnl      → rounded-pnl
+ *   --text-pnl-h1     → text-pnl-h1
+ */
+@theme {
+  /* ── Superficies y texto ── */
+  --color-pnl-fondo: #F4F5F6;           /* fondo de página, hover de filas y menú */
+  --color-pnl-papel: #FFFFFF;           /* tarjetas, menú lateral, campos */
+  --color-pnl-tinta: #16191D;           /* texto y botón principal */
+  --color-pnl-tinta-hover: #333A42;     /* hover del botón principal */
+  --color-pnl-gris: #5C646D;            /* texto secundario, ayudas, íconos */
+  --color-pnl-linea: #DFE2E6;           /* divisores y borde de tarjetas */
+  --color-pnl-borde: #8A929B;           /* borde de campos y botones */
+  --color-pnl-vista: #E8EAED;           /* fondo de "Así se ve" */
+  --color-pnl-velo: rgb(15 18 22 / 0.5);
+
+  /* ── Acento: selección, foco y sección actual. No va en botones ── */
+  --color-pnl-acento: #1A56DB;
+  --color-pnl-acento-suave: #EAF0FD;
+
+  /* ── Estados ── */
+  --color-pnl-exito: #146C43;           /* publicado */
+  --color-pnl-exito-suave: #E3F3EA;
+  --color-pnl-alerta: #8A5300;          /* borrador */
+  --color-pnl-alerta-suave: #FDF1DC;
+  --color-pnl-error: #B42318;           /* errores, borrar */
+  --color-pnl-error-borde: #DBA29D;
+
+  /* ── Tipografía: la del sistema ── */
+  --font-pnl: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --text-pnl-h1: 26px;
+  --text-pnl-h1--line-height: 1.2;
+  --text-pnl-h2: 17px;
+  --text-pnl-h2--line-height: 1.35;
+  --text-pnl-base: 15px;
+  --text-pnl-base--line-height: 1.5;
+  --text-pnl-sm: 14px;                  /* submenú, etiquetas, botón chico */
+  --text-pnl-sm--line-height: 1.5;
+  --text-pnl-xs: 13px;                  /* ayudas, errores, estados. Nada más chico */
+  --text-pnl-xs--line-height: 1.5;
+
+  /* ── Radios ── */
+  --radius-pnl-sm: 6px;                 /* miniaturas */
+  --radius-pnl: 8px;                    /* botones, campos, ítems del menú */
+  --radius-pnl-lg: 12px;                /* tarjetas */
+  --radius-pnl-xl: 14px;                /* ventanas */
+
+  /* ── Medidas ── */
+  --spacing-pnl-lateral: 272px;         /* menú lateral */
+  --spacing-pnl-control: 44px;          /* alto de botones y campos */
+  --spacing-pnl-control-sm: 36px;       /* alto del botón chico */
+  --container-pnl: 1280px;              /* ancho máximo del contenido */
+  --shadow-pnl: 0 24px 64px rgb(0 0 0 / 0.25);
+}
